@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>School Map</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        #map {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        /* Search Box */
+        #searchBox {
+            position: absolute;
+            top: 15px;
+            left: 60px;
+            z-index: 3000;
+        }
+
+        .search-wrapper {
+            position: relative;
+            width: 320px;
+        }
+
+        #searchInput {
+            width: 100%;
+            box-sizing: border-box;
+            
+            padding: 10px 40px 10px 12px; 
+
+            border: 1px solid #ddd;
+            border-radius: 10px;
+
+            outline: none;
+            font-size: 14px;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .1);
+        }
+
+        #clearSearch {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+
+            cursor: pointer;
+            font-size: 16px;
+            color: #888;
+
+            display: none;
+            user-select: none;
+
+            line-height: 1;
+        }
+
+        #clearSearch:hover {
+            color: #000;
+        }
+
+        /* Eye Button */
+        #toggleSchools {
+            position: absolute;
+            top: 35px;
+            right: 5px;
+
+            background: white;
+            border-radius: 30px;
+
+            z-index: 3000;
+
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+            padding: 10px 16px;
+
+            cursor: pointer;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .25);
+
+            user-select: none;
+        }
+
+        #toggleText {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        #toggleSchools:hover {
+            transform: scale(1.05);
+        }
+
+        /* Bottom Info Panel */
+        #infoPanel {
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            width: 360px;
+            height: 100vh;
+
+            background: white;
+            z-index: 2500;
+
+            padding: 40px;
+
+            box-shadow: 2px 0 12px rgba(0, 0, 0, .25);
+
+            transform: translateX(-100%);
+            transition: transform 0.25s cubic-bezier(.2,.8,.2,1);
+
+            overflow-y: auto;
+        }
+
+        #infoPanel.show {
+            transform: translateX(0);
+        }
+
+        #infoName {
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .info-row {
+            margin-bottom: 12px;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+
+        .leaflet-control-layers {
+            font-size: 16px;
+            padding: 8px;
+        }
+
+        .selected-marker {
+            filter:
+                drop-shadow(0 0 4px #d93025)
+                drop-shadow(0 0 10px #d93025)
+                drop-shadow(0 0 16px rgba(217,48,37,0.7));
+        }
+
+        .bounce-marker {
+            animation: bounceMarker 0.4s ease;
+        }
+
+        @keyframes bounceMarker {
+            0% {
+                transform: translateY(-20px);
+            }
+            50% {
+                transform: translateY(0px);
+            }
+            75% {
+                transform: translateY(-8px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .school-marker {
+            transition: transform 0.25s cubic-bezier(.2,.8,.2,1), filter 0.25s ease;
+            transform-origin: bottom center;
+        }
+
+        .school-marker.selected {
+            transform: scale(1.6);
+            filter:
+                drop-shadow(0 0 6px #b71c1c)
+                drop-shadow(0 0 14px #d50000);
+            z-index: 1000;
+        }
+
+        .school-marker.selected img {
+            filter:
+                brightness(0)
+                saturate(100%)
+                invert(16%)
+                sepia(93%)
+                saturate(7496%)
+                hue-rotate(356deg)
+                brightness(92%)
+                contrast(110%);
+        }
+
+        .leaflet-control-locate {
+            background: white;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+            cursor: pointer;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .leaflet-control-locate:hover {
+            transform: scale(1.05);
+        }
+
+        .leaflet-control-locate svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .locating {
+            animation: pulseLocate 1s infinite;
+        }
+
+        @keyframes pulseLocate {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.15); opacity: 0.6; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        #searchResults {
+            position: absolute;
+            top: 45px;
+            left: 0;
+
+            width: 100%;
+            background: white;
+
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+            max-height: 220px;
+            overflow-y: auto;
+
+            z-index: 4000;
+
+            display: none;
+        }
+
+        .result-item {
+            padding: 10px 12px;
+            cursor: pointer;
+            font-size: 14px;
+
+            border-bottom: 1px solid #eee;
+        }
+
+        .result-item:hover {
+            background: #f5f5f5;
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="searchBox">
+        <div class="search-wrapper">
+            <input id="searchInput" placeholder="Tìm trường học..." />
+            <div id="searchResults"></div>
+            <span id="clearSearch">✕</span>
+        </div>
+    </div>
+
+    <div id="toggleSchools">
+        <span id="toggleIcon"></span>
+        <span id="toggleText">Hide icon</span>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="infoPanel" class="hidden">
+
+        <h2 id="infoName">School Name</h2>
+
+        <div class="info-row">
+            <span class="label">📍 Địa chỉ:</span>
+            <span id="infoAddress">No info</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">🏙️ Quận/Huyện:</span>
+            <span id="infoDistrict">No info</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">🌐 Website:</span>
+            <span id="infoWebsite">No info</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">📞 Điện thoại:</span>
+            <span id="infoPhone">No info</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">ℹ️ Mô tả:</span>
+            <div id="infoDesc">
+                No information available
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>

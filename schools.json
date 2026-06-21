@@ -1,0 +1,8187 @@
+[
+  {
+    "name": "Unknown School",
+    "lat": 10.7937895,
+    "lon": 106.7105251
+  },
+  {
+    "name": "Trung Tâm Dạy Nghề Bình Thạnh",
+    "lat": 10.8118404,
+    "lon": 106.6959099
+  },
+  {
+    "name": "Trường Tiểu học Ngô Quyền",
+    "lat": 11.2703159,
+    "lon": 106.3622387
+  },
+  {
+    "name": "Trường Tiểu Học Ngọc Hồi",
+    "lat": 10.7778588,
+    "lon": 106.6533203
+  },
+  {
+    "name": "Trường Tiểu Học Đức Trí",
+    "lat": 10.7780154,
+    "lon": 106.6552935
+  },
+  {
+    "name": "Khoa Y Tế Công Cộng ĐH Y Dược Thành phố Hồ Chí Minh",
+    "lat": 10.7495992,
+    "lon": 106.6792934
+  },
+  {
+    "name": "Trường Trung Cấp Nghiệp Vụ Nam Sài Gòn",
+    "lat": 10.7355146,
+    "lon": 106.6806299
+  },
+  {
+    "name": "Trường Tiểu Học Phù Đổng",
+    "lat": 10.7930619,
+    "lon": 106.7081317
+  },
+  {
+    "name": "Renaissance International School SaiGon RISS",
+    "lat": 10.7817518,
+    "lon": 106.6869549
+  },
+  {
+    "name": "Trường Cao Đẳng An Ninh Mạng ISPACE",
+    "lat": 10.7954204,
+    "lon": 106.6954845
+  },
+  {
+    "name": "Trường Mầm Non Bình Trưng Đông",
+    "lat": 10.7894062,
+    "lon": 106.7721717
+  },
+  {
+    "name": "Trường Tiểu Học Phạm Văn Chiêu",
+    "lat": 10.859483,
+    "lon": 106.686998
+  },
+  {
+    "name": "Trường Mầm Non Bông Hồng",
+    "lat": 10.8597359,
+    "lon": 106.6875934
+  },
+  {
+    "name": "Trường Trung học cơ sở An Phú Đông",
+    "lat": 10.8601785,
+    "lon": 106.6872125
+  },
+  {
+    "name": "Trường Mầm Non Long Trường",
+    "lat": 10.8049713,
+    "lon": 106.8168636
+  },
+  {
+    "name": "Trường Tiểu học Phú Hữu",
+    "lat": 10.7900361,
+    "lon": 106.7991275
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Hữu",
+    "lat": 10.7916433,
+    "lon": 106.7985642
+  },
+  {
+    "name": "Trường Tiểu Học Phước Thạnh",
+    "lat": 10.805133,
+    "lon": 106.8174953
+  },
+  {
+    "name": "Trường Tiểu Học Hướng Dương",
+    "lat": 10.8424969,
+    "lon": 106.6388848
+  },
+  {
+    "name": "Trường Đại học Khoa học xã hội & Nhân văn",
+    "lat": 10.8702524,
+    "lon": 106.8009562
+  },
+  {
+    "name": "Đại Học An Ninh Nhân Dân",
+    "lat": 10.8735187,
+    "lon": 106.8069778
+  },
+  {
+    "name": "Trường Tiểu Học - Trung học cơ sở - Trung học phổ thông Ngô Thời Nhiệm",
+    "lat": 11.0531492,
+    "lon": 106.6896385
+  },
+  {
+    "name": "Anh Văn Hội Việt Mỹ VUS",
+    "lat": 10.8003844,
+    "lon": 106.6847488
+  },
+  {
+    "name": "Trung Tâm Ngoại Ngữ Dương Minh",
+    "lat": 10.8020839,
+    "lon": 106.6830617
+  },
+  {
+    "name": "Trường Trung học cơ sở Văn Lang",
+    "lat": 10.7929112,
+    "lon": 106.6878489
+  },
+  {
+    "name": "Trường Đại Học Quốc Tế Sài Gòn",
+    "lat": 10.8054975,
+    "lon": 106.7322973
+  },
+  {
+    "name": "Trường PTTH Nguyễn Đình Chiểu",
+    "lat": 10.9993115,
+    "lon": 106.6474029
+  },
+  {
+    "name": "Trường Đại Học Kinh Tế - Luật",
+    "lat": 10.8480623,
+    "lon": 106.7520175
+  },
+  {
+    "name": "Trường ĐH Tài chính - Marketing",
+    "lat": 10.7516426,
+    "lon": 106.7204588
+  },
+  {
+    "name": "Trường Ngoại Ngữ Cao Trung",
+    "lat": 10.9149811,
+    "lon": 106.6720922
+  },
+  {
+    "name": "Cao Trung Language Class",
+    "lat": 10.9132622,
+    "lon": 106.6725165
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7471386,
+    "lon": 106.6592205
+  },
+  {
+    "name": "Trung Tâm Anh Ngữ Việt Mỹ",
+    "lat": 10.7946233,
+    "lon": 106.6768275
+  },
+  {
+    "name": "Trường Tiểu Học Lê Hoàn - Cơ Sở 2",
+    "lat": 10.8519469,
+    "lon": 106.6664309
+  },
+  {
+    "name": "Trường Tiểu Học Lê Hoàn",
+    "lat": 10.8487452,
+    "lon": 106.6684144
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.8063708,
+    "lon": 106.6224214
+  },
+  {
+    "name": "Trường Ngoại Ngữ Quốc Tế Thiên Hà Xanh",
+    "lat": 10.8072882,
+    "lon": 106.6237854
+  },
+  {
+    "name": "Trường Tiểu Học Trương Minh Giang",
+    "lat": 10.7883395,
+    "lon": 106.6772651
+  },
+  {
+    "name": "Đại học Bách Khoa - Cơ sở Dĩ An",
+    "lat": 10.8797358,
+    "lon": 106.8061911
+  },
+  {
+    "name": "Trường Mẫu Giáo Ánh Mặt Trời",
+    "lat": 10.8686745,
+    "lon": 106.6421022
+  },
+  {
+    "name": "trường tiểu học Trương Văn Ngài",
+    "lat": 10.8942715,
+    "lon": 106.5951991
+  },
+  {
+    "name": "Học Viện Quốc Tế Mỹ",
+    "lat": 10.8052363,
+    "lon": 106.7472376
+  },
+  {
+    "name": "Trường Quốc Tế Đức Tại Việt Nam",
+    "lat": 10.8054768,
+    "lon": 106.7480311
+  },
+  {
+    "name": "Trường Tiểu Học Trung học cơ sở&Trung học phổ thông Tuệ Đức - Cơ sở Tân Thới Nhất 17, Quận 12",
+    "lat": 10.824936,
+    "lon": 106.6249762
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn hữu cầu (mới)",
+    "lat": 10.868878,
+    "lon": 106.6152211
+  },
+  {
+    "name": "Trường Tiểu Học Phan Huy Thực",
+    "lat": 10.7472946,
+    "lon": 106.7049273
+  },
+  {
+    "name": "Xuất Khẩu Lao Động Esuhai",
+    "lat": 10.8015515,
+    "lon": 106.6420298
+  },
+  {
+    "name": "Trường CĐ Nghề Thủ Thiêm - Cơ Sở 2",
+    "lat": 10.7619965,
+    "lon": 106.7848994
+  },
+  {
+    "name": "Trường Trung học cơ sở lê thị trung",
+    "lat": 11.0752586,
+    "lon": 106.7892561
+  },
+  {
+    "name": "Trường dạy lái Hải Vân",
+    "lat": 10.5090753,
+    "lon": 107.1251309
+  },
+  {
+    "name": "Trường Cao Đẳng Kinh Tế Thành phố Hồ Chí Minh",
+    "lat": 10.7647624,
+    "lon": 106.6720089
+  },
+  {
+    "name": "Viện nghiên cứu Công nghệ Sinh học và Môi trường",
+    "lat": 10.8739763,
+    "lon": 106.7939959
+  },
+  {
+    "name": "Học viện chính trị",
+    "lat": 10.8493464,
+    "lon": 106.7859409
+  },
+  {
+    "name": "Trung Tâm Nhật Ngữ Yaruki",
+    "lat": 10.7881755,
+    "lon": 106.7026429
+  },
+  {
+    "name": "Trường Tiểu Học & Trung học cơ sở Quốc Tế Mỹ AIS",
+    "lat": 10.6578526,
+    "lon": 106.7256113
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Hoa Sen",
+    "lat": 10.8417202,
+    "lon": 106.773795
+  },
+  {
+    "name": "LTĐH Thiên Phúc",
+    "lat": 10.5060776,
+    "lon": 107.1753639
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Công Trứ",
+    "lat": 10.8383217,
+    "lon": 106.6535126
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi",
+    "lat": 10.8545196,
+    "lon": 106.6608752
+  },
+  {
+    "name": "Trường Trung học phổ thông Lý Thái Tổ",
+    "lat": 10.8458193,
+    "lon": 106.6430253
+  },
+  {
+    "name": "Trường Trung học cơ sở &Trung học phổ thông Bạch Đằng",
+    "lat": 10.8319703,
+    "lon": 106.6377767
+  },
+  {
+    "name": "Trường Tiểu Học, Trung học cơ sở&Trung học phổ thông Hermann Gmeiner",
+    "lat": 10.8382911,
+    "lon": 106.6464842
+  },
+  {
+    "name": "Trường Trung học phổ thông Thăng Long",
+    "lat": 10.8434933,
+    "lon": 106.6370117
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Hồng Hà",
+    "lat": 10.8287154,
+    "lon": 106.6731667
+  },
+  {
+    "name": "Trường Trung học cơ sở Trường Sơn",
+    "lat": 10.8222276,
+    "lon": 106.6866215
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Cao Vân",
+    "lat": 10.8246514,
+    "lon": 106.6910975
+  },
+  {
+    "name": "Trường Trung học cơ sở Gò Vấp 2",
+    "lat": 10.8252545,
+    "lon": 106.6855736
+  },
+  {
+    "name": "Trường Trung học cơ sở Trường Sơn",
+    "lat": 10.8171855,
+    "lon": 106.6823699
+  },
+  {
+    "name": "Trường Trung học phổ thông TRẦN CAO VÂN",
+    "lat": 10.8246672,
+    "lon": 106.6909976
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Tự Trọng",
+    "lat": 10.8461223,
+    "lon": 106.6710066
+  },
+  {
+    "name": "Trường Trung học phổ thông PHÙNG HƯNG",
+    "lat": 10.8450967,
+    "lon": 106.6640483
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Việt Anh",
+    "lat": 10.7980244,
+    "lon": 106.6706619
+  },
+  {
+    "name": "Trường Đại Học Sư Phạm Kỹ Thuật VGU",
+    "lat": 10.7981036,
+    "lon": 106.6694566
+  },
+  {
+    "name": "Trường Trung học phổ thông Quốc Tế TIS",
+    "lat": 10.7980979,
+    "lon": 106.6698481
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Đăng Khoa",
+    "lat": 10.7945733,
+    "lon": 106.669519
+  },
+  {
+    "name": "Trường Đại Học Y Dược Thành phố Hồ Chí Minh",
+    "lat": 10.8000745,
+    "lon": 106.670766
+  },
+  {
+    "name": "Trường Quốc Tế Việt Úc VAS",
+    "lat": 10.8011395,
+    "lon": 106.6695261
+  },
+  {
+    "name": "TT Giáo Dục Thường Xuyên Phú Nhuận",
+    "lat": 10.8039339,
+    "lon": 106.6857306
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Đức Trí",
+    "lat": 10.8086076,
+    "lon": 106.6793531
+  },
+  {
+    "name": "Trường Cao Đẳng Đại Việt",
+    "lat": 10.8086782,
+    "lon": 106.67369
+  },
+  {
+    "name": "Trường ĐH Mở (CN Bình Dương)",
+    "lat": 10.9881564,
+    "lon": 106.6741092
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Hoà",
+    "lat": 10.9659705,
+    "lon": 106.6402305
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Bắc Sơn",
+    "lat": 10.8371216,
+    "lon": 106.6293516
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Mỹ Việt",
+    "lat": 10.8283796,
+    "lon": 106.6196586
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Hoa Lư",
+    "lat": 10.8296882,
+    "lon": 106.6153372
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Ảnh Thủ",
+    "lat": 10.8308068,
+    "lon": 106.613212
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Nam Việt",
+    "lat": 10.8340354,
+    "lon": 106.6087194
+  },
+  {
+    "name": "Trường Trung học cơ sở tô ký",
+    "lat": 10.8829711,
+    "lon": 106.6049199
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn An Khương",
+    "lat": 10.8887056,
+    "lon": 106.5858499
+  },
+  {
+    "name": "Trường Trung học cơ sở lý chính thắng 1",
+    "lat": 10.8929094,
+    "lon": 106.5815642
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Xuân",
+    "lat": 10.8673296,
+    "lon": 106.5985651
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Chí Thanh",
+    "lat": 10.8778896,
+    "lon": 106.6344142
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Lạc Hồng",
+    "lat": 10.8496928,
+    "lon": 106.6253129
+  },
+  {
+    "name": "Trường Tiểu Học Quốc Tế APU",
+    "lat": 10.7740283,
+    "lon": 106.6476885
+  },
+  {
+    "name": "Trung Tâm Giáo Dục Thường Xuyên",
+    "lat": 10.7692687,
+    "lon": 106.6452454
+  },
+  {
+    "name": "TT Kỹ Thuật Tổng Hợp Hướng Nghiệp Quận 11",
+    "lat": 10.7729401,
+    "lon": 106.6462051
+  },
+  {
+    "name": "Hệ Thống Trường Việt Mỹ",
+    "lat": 10.7650159,
+    "lon": 106.6423509
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Quốc Tuấn",
+    "lat": 10.7612712,
+    "lon": 106.6472346
+  },
+  {
+    "name": "Trường Trung học phổ thông Hai Bà Trưng",
+    "lat": 10.7701273,
+    "lon": 106.6529753
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Minh Hoàng",
+    "lat": 10.7623326,
+    "lon": 106.6598712
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Tri Phương",
+    "lat": 10.7630667,
+    "lon": 106.6629232
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Ngọc Thạch",
+    "lat": 10.7736525,
+    "lon": 106.6486847
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Thường Kiệt",
+    "lat": 10.7725315,
+    "lon": 106.6139739
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Hưng Hoà",
+    "lat": 10.8149279,
+    "lon": 106.6006516
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Việt Anh",
+    "lat": 10.8109417,
+    "lon": 106.5932093
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Bác Ái",
+    "lat": 10.776963,
+    "lon": 106.6485112
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Nguyễn Khuyến Cơ Sở 2",
+    "lat": 10.8059847,
+    "lon": 106.6432939
+  },
+  {
+    "name": "Trường Trung học phổ thông Việt Thanh",
+    "lat": 10.8022055,
+    "lon": 106.6446433
+  },
+  {
+    "name": "Trung Tâm Tin Học Trường ĐH Khoa Học Tự Nhiên",
+    "lat": 10.7635279,
+    "lon": 106.6760741
+  },
+  {
+    "name": "Trường Trung học phổ thông Hoà Bình",
+    "lat": 10.76092,
+    "lon": 106.6707985
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoàng Văn Thụ",
+    "lat": 10.7629745,
+    "lon": 106.6681518
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Diên Hồng",
+    "lat": 10.7697961,
+    "lon": 106.6660804
+  },
+  {
+    "name": "Trường Đại Học Ngoại Ngữ Tin Học",
+    "lat": 10.7759696,
+    "lon": 106.6670189
+  },
+  {
+    "name": "Trường Quốc Tế Á Châu",
+    "lat": 10.7749228,
+    "lon": 106.6750119
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Du",
+    "lat": 10.7792362,
+    "lon": 106.6624564
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Hoà Bình",
+    "lat": 10.774753,
+    "lon": 106.6359706
+  },
+  {
+    "name": "Trường Trung học phổ thông Nhân Việt",
+    "lat": 10.7780711,
+    "lon": 106.6364579
+  },
+  {
+    "name": "Trường Trung học phổ thông Thành Nhân",
+    "lat": 10.798656,
+    "lon": 106.6294359
+  },
+  {
+    "name": "Trường Đại Học CNTT Gia Định",
+    "lat": 10.8027601,
+    "lon": 106.6284398
+  },
+  {
+    "name": "Trường Trung học phổ thông Nhân Văn",
+    "lat": 10.803713,
+    "lon": 106.6279046
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Khai Minh",
+    "lat": 10.7994028,
+    "lon": 106.6188883
+  },
+  {
+    "name": "Trường Cao đẳng Việt Mỹ",
+    "lat": 10.739315,
+    "lon": 106.6913595
+  },
+  {
+    "name": "Trường Cao Đẳng Nghề Thủ Thiêm",
+    "lat": 10.7820745,
+    "lon": 106.7697684
+  },
+  {
+    "name": "Trường Tiểu Học Quốc Tế Hồ Chí Minh",
+    "lat": 10.8057797,
+    "lon": 106.7468714
+  },
+  {
+    "name": "Trường Song Ngữ Horizon",
+    "lat": 10.8061092,
+    "lon": 106.729341
+  },
+  {
+    "name": "Trường Cao Đẳng Phát Thanh Truyền Hình 2",
+    "lat": 10.7602821,
+    "lon": 106.6752665
+  },
+  {
+    "name": "Trung Tâm Giáo dục thường xuyên Quận 10",
+    "lat": 10.7663286,
+    "lon": 106.6750192
+  },
+  {
+    "name": "Trường Trung Cấp Phương Nam",
+    "lat": 10.7834817,
+    "lon": 106.6406037
+  },
+  {
+    "name": "Trường Trung học phổ thông Quốc Văn Sài Gòn",
+    "lat": 10.7728047,
+    "lon": 106.6239844
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Thường Kiệt",
+    "lat": 10.7764892,
+    "lon": 106.6540131
+  },
+  {
+    "name": "Trường Trung học cơ sở Đoàn Kết",
+    "lat": 10.7591948,
+    "lon": 106.6284874
+  },
+  {
+    "name": "Trường Trung Cấp Phương Nam",
+    "lat": 10.768337,
+    "lon": 106.6303588
+  },
+  {
+    "name": "Trường Trung Cấp Tây Nam Á",
+    "lat": 10.749066,
+    "lon": 106.6425078
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Nhân Tông",
+    "lat": 10.7603947,
+    "lon": 106.6239435
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Dân Lập Đào Duy Anh",
+    "lat": 10.7506496,
+    "lon": 106.6351937
+  },
+  {
+    "name": "Trường Trung học phổ thông Nam Việt",
+    "lat": 10.8087247,
+    "lon": 106.6268702
+  },
+  {
+    "name": "Trường Trung học phổ thông Tư Thục Đinh Tiên Hoàng",
+    "lat": 10.8112784,
+    "lon": 106.6271079
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7798781,
+    "lon": 106.774328
+  },
+  {
+    "name": "Trường Trung học phổ thông Quốc Trí",
+    "lat": 10.7497039,
+    "lon": 106.6352856
+  },
+  {
+    "name": "Trung Tâm Hướng Nghiệp Quận 6",
+    "lat": 10.7461189,
+    "lon": 106.6510907
+  },
+  {
+    "name": "Trường Mầm Non Vầng Dương",
+    "lat": 10.8737046,
+    "lon": 106.7688245
+  },
+  {
+    "name": "Trung Tâm Ngoại Ngữ Thế Hệ Mới SAS",
+    "lat": 10.7731576,
+    "lon": 106.6449122
+  },
+  {
+    "name": "Trung Tâm Ngoại Ngữ",
+    "lat": 10.7485432,
+    "lon": 106.6894028
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.9151241,
+    "lon": 106.6500686
+  },
+  {
+    "name": "Đại Học Kinh Tế Tài Chính",
+    "lat": 10.7989905,
+    "lon": 106.7068081
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Du",
+    "lat": 10.8480783,
+    "lon": 106.6357885
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Khuyến",
+    "lat": 10.8505433,
+    "lon": 106.6383083
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn An Ninh",
+    "lat": 10.8491656,
+    "lon": 106.6167544
+  },
+  {
+    "name": "ILA Bình Dương #1",
+    "lat": 10.973979,
+    "lon": 106.659198
+  },
+  {
+    "name": "tập lái xe",
+    "lat": 10.9943959,
+    "lon": 106.6620494
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7924,
+    "lon": 106.6935816
+  },
+  {
+    "name": "Trung Tâm Học Tiếng Nhật",
+    "lat": 10.7672307,
+    "lon": 106.6671167
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7460882,
+    "lon": 106.6738506
+  },
+  {
+    "name": "Trung tâm bồi dưỡng chính trị Q9",
+    "lat": 10.8464436,
+    "lon": 106.7913771
+  },
+  {
+    "name": "Trường Mầm Non Học Viện Sài Gòn",
+    "lat": 10.853454,
+    "lon": 106.7679645
+  },
+  {
+    "name": "Trường Mầm non Chuyện Nhỏ",
+    "lat": 10.7244938,
+    "lon": 106.7122992
+  },
+  {
+    "name": "Mr Les",
+    "lat": 10.3626574,
+    "lon": 107.0899348
+  },
+  {
+    "name": "Hoang Anh",
+    "lat": 10.3573784,
+    "lon": 107.083437
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.3629521,
+    "lon": 107.089051
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7261633,
+    "lon": 106.7205301
+  },
+  {
+    "name": "Trường Trung Cấp Việt Khoa",
+    "lat": 10.8392245,
+    "lon": 106.612554
+  },
+  {
+    "name": "Trung Tâm Anh Văn Hội Việt Mỹ - VUS",
+    "lat": 10.7592636,
+    "lon": 106.698595
+  },
+  {
+    "name": "Trường Trung học cơ sở Lạc Hồng B",
+    "lat": 10.7702594,
+    "lon": 106.6685783
+  },
+  {
+    "name": "Trường Trung học cơ sở Lạc Hồng",
+    "lat": 10.7690118,
+    "lon": 106.6682579
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7864397,
+    "lon": 106.6979676
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7853291,
+    "lon": 106.6911385
+  },
+  {
+    "name": "Học viện Nghệ thuật Biểu diễn & Âm nhạc Soul",
+    "lat": 10.7835066,
+    "lon": 106.6931601
+  },
+  {
+    "name": "Trung Tâm Đào Tạo Quản Trị Nhà Hàng Khách Sạn Á Âu",
+    "lat": 10.7873703,
+    "lon": 106.6923927
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.8451627,
+    "lon": 106.6390187
+  },
+  {
+    "name": "Trường Tiểu Học Duy Tân",
+    "lat": 11.1251402,
+    "lon": 106.6117003
+  },
+  {
+    "name": "Trường Trung học phổ thông Chuyên Lê Hồng Phong",
+    "lat": 10.7640152,
+    "lon": 106.6820293
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7941241,
+    "lon": 106.7436743
+  },
+  {
+    "name": "Trường Tiểu Học Triệu Thị Trinh",
+    "lat": 10.7782124,
+    "lon": 106.6735798
+  },
+  {
+    "name": "Trường Tiểu Học Bán Trú - Nội Trú Nhật Tân",
+    "lat": 10.8442408,
+    "lon": 106.6564324
+  },
+  {
+    "name": "Trung Tâm Tiếng Anh Yola",
+    "lat": 10.7440495,
+    "lon": 106.6122495
+  },
+  {
+    "name": "Trường Ngoại Ngữ Thần Đồng",
+    "lat": 10.7527587,
+    "lon": 106.6330513
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7670868,
+    "lon": 106.6159858
+  },
+  {
+    "name": "Trung Tâm Tư Vấn Du Học Quốc Tế",
+    "lat": 10.7785962,
+    "lon": 106.6723967
+  },
+  {
+    "name": "Trung Tâm Dạy Học Tiếng Anh Apollo",
+    "lat": 10.7628678,
+    "lon": 106.6571439
+  },
+  {
+    "name": "Trường Tiểu Học Kim Đồng",
+    "lat": 10.6292571,
+    "lon": 107.4484485
+  },
+  {
+    "name": "Trường Trung học cơ sở Châu Văn Liêm",
+    "lat": 10.8034054,
+    "lon": 106.6877845
+  },
+  {
+    "name": "THọc-Trung Học Minh Thạnh-Tổ 1- Ấp Lò Gạch- Minh Thạnh- Dầu Tiếng- Bình Dương-0274545064",
+    "lat": 11.4280137,
+    "lon": 106.5253158
+  },
+  {
+    "name": "THọc-Tiểu Học Minh Thạnh-Tổ 1- Ấp Lò Gạch- Minh Thạnh- Dầu Tiếng- Bình Dương",
+    "lat": 11.4265374,
+    "lon": 106.5136817
+  },
+  {
+    "name": "THọc-Trung Học& Phổ Thông-DH749B-Ấp Hoà Cường-Xã Minh Hoà-Huyện Dầu Tiếng-Bình Dương-02743548578",
+    "lat": 11.4395147,
+    "lon": 106.4784907
+  },
+  {
+    "name": "THọc-Tiểu Học Long Hoà-DT749B-Ấp Thị Tính- Long Hoà- Dầu Tiếng- Bình Dương",
+    "lat": 11.3157906,
+    "lon": 106.4889951
+  },
+  {
+    "name": "THọc-Tiểu Học Minh Tân-Ấp Tân Thanh- Minh Tân- Dầu Tiếng",
+    "lat": 11.4163788,
+    "lon": 106.4601209
+  },
+  {
+    "name": "THọc-Trung Học Minh Tân-Ấp Tân Đức- Minh Tân- Dầu Tiếng",
+    "lat": 11.4060796,
+    "lon": 106.4496686
+  },
+  {
+    "name": "THọc-Tiểu Học Định An-Ấp Bình Thới-Định An-Dầu Tiếng",
+    "lat": 11.3677456,
+    "lon": 106.4375974
+  },
+  {
+    "name": "THọc-Trung Học Định An-Ấp Bình Thới-Định An-Dầu Tiếng",
+    "lat": 11.3462988,
+    "lon": 106.4180209
+  },
+  {
+    "name": "THọc-Tiểu Học Dầu Tiếng- D6 -KP2-TT.Dầu Tiếng-Bình Dương",
+    "lat": 11.2947489,
+    "lon": 106.36367
+  },
+  {
+    "name": "THọc-Tiểu Học Ngô Quyền-Độc Lập-KP1-TT.Dầu Tiếng-Bình Dương",
+    "lat": 11.2700805,
+    "lon": 106.3622905
+  },
+  {
+    "name": "THọc-Tiểu Học Thanh Tân--Thanh Tân- Thanh An-TT.Dầu Tiếng-Bình Dương",
+    "lat": 11.2281709,
+    "lon": 106.4122326
+  },
+  {
+    "name": "THọc- Trung Học Thanh An-DT74– Cần Giang- Thanh An-TT.Dầu Tiếng-Bình Dương",
+    "lat": 11.2008957,
+    "lon": 106.3998615
+  },
+  {
+    "name": "THọc- Tiểu Học Thanh An-DT74– Cần Giang- Thanh An-TT.Dầu Tiếng-Bình Dương",
+    "lat": 11.1990114,
+    "lon": 106.3999006
+  },
+  {
+    "name": "THọc-Tiểu Học Bến Súc-DT744- Chợ- Thanh Tuyền-TT.Dầu Tiếng-Bình Dương-",
+    "lat": 11.1626687,
+    "lon": 106.4447972
+  },
+  {
+    "name": "THọc-Phổ Thông Thanh Tuyền-DT744- Chợ- Thanh Tuyền-TT.Dầu Tiếng-Bình Dương-",
+    "lat": 11.1634873,
+    "lon": 106.444782
+  },
+  {
+    "name": "THọc-Trung Học An Lập-DT748-Ấp Bầu Khai- An Lập- Dầu Tiếng-Bình Dương",
+    "lat": 11.2336879,
+    "lon": 106.4888088
+  },
+  {
+    "name": "THọc-Tiểu Học Hố Cạn-DT74- Hồ Cạn- An Lập- Dầu Tiếng-Bình Dương",
+    "lat": 11.2050498,
+    "lon": 106.5130966
+  },
+  {
+    "name": "THọc-Trung Học Định Hiệp-Ấp Định Thọ- Định Hiệp- Dầu Tiếng-Bình Dương",
+    "lat": 11.3091619,
+    "lon": 106.4446357
+  },
+  {
+    "name": "THọc-Trung Học Nguyễn Bĩnh Khiêm -DT750-TT.Dầu Tiếng-Bình Dương",
+    "lat": 11.2864989,
+    "lon": 106.3916805
+  },
+  {
+    "name": "THọc-Trung Học Long Hoà-DT750-Ấp Thị Tính- Long Hoà- Dầu Tiếng- Bình Dương-",
+    "lat": 11.3251354,
+    "lon": 106.4797842
+  },
+  {
+    "name": "THọc-Tiểu Học Long Hoà- sau Chợ Long Hoà-Ấp Long Điền- Long Hoà- Dầu Tiếng- Bình Dương-",
+    "lat": 11.3149361,
+    "lon": 106.4913996
+  },
+  {
+    "name": "THọc-Phổ Thông Long Hoà-DT749A-Ấp Long Điền- Long Hoà- Dầu Tiếng- Bình Dương-",
+    "lat": 11.3064711,
+    "lon": 106.5032274
+  },
+  {
+    "name": "THọc-Tiểu Học Long Tân-DT749A-Ấp Long Chiểu- Long Tân- Dầu Tiếng- Bình Dương-",
+    "lat": 11.2711472,
+    "lon": 106.5512276
+  },
+  {
+    "name": "Trường Ngoại Ngữ Pixar - Cơ Sở 2",
+    "lat": 10.8564217,
+    "lon": 106.6540901
+  },
+  {
+    "name": "THọc-Trung Học An Bình - -Dt741 -Ấp Nước Vàng-An Bình-huyện phú giáo",
+    "lat": 11.3287798,
+    "lon": 106.8208226
+  },
+  {
+    "name": "Trường Tiểu Học 1 Tháng 6",
+    "lat": 10.7534089,
+    "lon": 106.7093692
+  },
+  {
+    "name": "THọc-Tiểu Học An Bình 2 - -Dt741 -Ấp An Bình-An Bình-huyện phú giáo",
+    "lat": 11.3500439,
+    "lon": 106.8196491
+  },
+  {
+    "name": "Lớp Học Nhạc - Hoạ Trí",
+    "lat": 10.7675613,
+    "lon": 106.6523359
+  },
+  {
+    "name": "THọc-Tiểu và Trung Học cơ sở Tam Lập - - Tam Lập- Phú Giáo",
+    "lat": 11.2839264,
+    "lon": 106.8562526
+  },
+  {
+    "name": "THọc-Tiểu Học Phước Vĩnh - - Phước Vĩnh- Phú Giáo",
+    "lat": 11.2922194,
+    "lon": 106.7936105
+  },
+  {
+    "name": "THọc-Trung học Vĩnh Hoà - -Xã Vĩnh Hoà-Phú Giáo",
+    "lat": 11.2784365,
+    "lon": 106.7889341
+  },
+  {
+    "name": "THọc-Tiểu Học Vĩnh Hoà - -Xã Vĩnh Hoà-Phú Giáo",
+    "lat": 11.2787154,
+    "lon": 106.7885358
+  },
+  {
+    "name": "THọc-Tiểu Học An Linh - -An Linh-Phú Giáo-Bình Dương",
+    "lat": 11.3539432,
+    "lon": 106.7268039
+  },
+  {
+    "name": "THọc-Trung Học An Linh - -An Linh-Phú Giáo-Bình Dương",
+    "lat": 11.3686093,
+    "lon": 106.7249534
+  },
+  {
+    "name": "THọc-Tiểu Học Vĩnh Hoà B - -Tân hiệp- phú giáo-Bình dương",
+    "lat": 11.281299,
+    "lon": 106.7683238
+  },
+  {
+    "name": "THọc-Tiểu Học Tân Hiệp - -Tân hiệp- phú giáo-Bình dương",
+    "lat": 11.3149664,
+    "lon": 106.7498349
+  },
+  {
+    "name": "THọc-Tiểu Học Phước Sang - -Phước Sang- phú giáo-Bình dương",
+    "lat": 11.3620646,
+    "lon": 106.7732151
+  },
+  {
+    "name": "THọc-Trung Học Cơ Sở Bùi Thị Xuân - -Tân Long- phú giáo-Bình dương",
+    "lat": 11.3285548,
+    "lon": 106.6767303
+  },
+  {
+    "name": "THọc-Tiểu Học Tân Long - -Tân Long- phú giáo-Bình dương",
+    "lat": 11.3270609,
+    "lon": 106.6746408
+  },
+  {
+    "name": "THọc-Phổ Thông Tây Sơn - -Tân Long- phú giáo-Bình dương",
+    "lat": 11.3267808,
+    "lon": 106.674253
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Văn Kip",
+    "lat": 10.8193364,
+    "lon": 106.6332392
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Phú Trung",
+    "lat": 10.9393958,
+    "lon": 106.5405869
+  },
+  {
+    "name": "UEH-ISB Viện Đào Tạo Quốc Tế",
+    "lat": 10.7778944,
+    "lon": 106.6917901
+  },
+  {
+    "name": "Trường Tiểu Học Lê Lợi",
+    "lat": 10.8212062,
+    "lon": 106.6880912
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Phan Bội Châu Thành phố Hồ Chí Minh",
+    "lat": 10.7507647,
+    "lon": 106.6409969
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Dân Lập Đào Duy Anh Cơ Sở 2",
+    "lat": 10.7737982,
+    "lon": 106.6562959
+  },
+  {
+    "name": "Trường Tiểu Học Rạch Ông",
+    "lat": 10.745167,
+    "lon": 106.6889853
+  },
+  {
+    "name": "Trường Tiểu Học Lê Văn Tám",
+    "lat": 10.7199825,
+    "lon": 106.7334466
+  },
+  {
+    "name": "Trường Tiểu Học Dương Minh Châu",
+    "lat": 10.7628721,
+    "lon": 106.6639876
+  },
+  {
+    "name": "Trườn Quốc tế Anh Quốc",
+    "lat": 10.8102355,
+    "lon": 106.7306232
+  },
+  {
+    "name": "Trường Trung học phổ thông Hồng Đức",
+    "lat": 10.8064632,
+    "lon": 106.6334577
+  },
+  {
+    "name": "Trường Trung Học Phổ Thông Phan Văn Trị",
+    "lat": 10.8293493,
+    "lon": 106.6864159
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Hoa Sen",
+    "lat": 10.8408048,
+    "lon": 106.7700446
+  },
+  {
+    "name": "Trường Tiểu học Lê Anh Xuân",
+    "lat": 10.7316956,
+    "lon": 106.7366431
+  },
+  {
+    "name": "Trường Tiểu Học Đinh Bộ Lĩnh",
+    "lat": 10.737731,
+    "lon": 106.7084703
+  },
+  {
+    "name": "Trường Trung Học Phổ Thông Nguyễn Thị Định",
+    "lat": 10.7249371,
+    "lon": 106.6220847
+  },
+  {
+    "name": "Trường Quốc Tế Singapore",
+    "lat": 10.7367224,
+    "lon": 106.6921957
+  },
+  {
+    "name": "Trường Quốc tế Hàn Quốc",
+    "lat": 10.7220355,
+    "lon": 106.7322514
+  },
+  {
+    "name": "Trường Song Ngữ Quốc Tế EMASI Nam Long",
+    "lat": 10.7448751,
+    "lon": 106.734707
+  },
+  {
+    "name": "Trường Trung học phổ thông Ngô Thời Nhiệm",
+    "lat": 10.8239464,
+    "lon": 106.7642689
+  },
+  {
+    "name": "European International School HCMC",
+    "lat": 10.8055241,
+    "lon": 106.7346208
+  },
+  {
+    "name": "Đại Học Tài Chính & Marketing - Quận 9",
+    "lat": 10.8477668,
+    "lon": 106.791702
+  },
+  {
+    "name": "Trường Tiểu Học Hiệp Thành",
+    "lat": 11.0025107,
+    "lon": 106.661469
+  },
+  {
+    "name": "Trường Tiểu Học Thuận Giao",
+    "lat": 10.9608258,
+    "lon": 106.7160416
+  },
+  {
+    "name": "Trường Trung Học Phổ Thông Bến Cát",
+    "lat": 11.1525718,
+    "lon": 106.609957
+  },
+  {
+    "name": "Nhà Sách Fahasa Cây Gõ",
+    "lat": 10.6739988,
+    "lon": 106.5801879
+  },
+  {
+    "name": "Trường Tiểu học Trung học cơ sở Trung học phổ thông Phan Chu Trinh",
+    "lat": 10.9127395,
+    "lon": 106.7646785
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Đức Trí",
+    "lat": 10.9497438,
+    "lon": 106.7200299
+  },
+  {
+    "name": "Trường Trung học cơ sở Trung học phổ thông Đinh Thiện Lý",
+    "lat": 10.7218027,
+    "lon": 106.7103347
+  },
+  {
+    "name": "Trường Quốc Tế Anh Việt BVIS",
+    "lat": 10.7194599,
+    "lon": 106.6856812
+  },
+  {
+    "name": "Trường Tiểu Học Vạn Tường",
+    "lat": 10.793025,
+    "lon": 106.6764739
+  },
+  {
+    "name": "Trường Ngoại Ngữ Tin Học HUFLIT",
+    "lat": 10.8654655,
+    "lon": 106.6010124
+  },
+  {
+    "name": "Trung Tâm Ngoại Ngữ Quốc Tế Mỹ - Việt Nam",
+    "lat": 10.7543812,
+    "lon": 106.6987558
+  },
+  {
+    "name": "Viện Thánh Kinh Thần Học",
+    "lat": 10.781199,
+    "lon": 106.7742326
+  },
+  {
+    "name": "Trường Đại học Fulbright Việt Nam",
+    "lat": 10.7268338,
+    "lon": 106.7205839
+  },
+  {
+    "name": "Fulbright University Vietnam",
+    "lat": 10.7270847,
+    "lon": 106.7202112
+  },
+  {
+    "name": "Trường Tiểu học Vàm Cỏ Đông",
+    "lat": 10.7442983,
+    "lon": 106.6743412
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.8418079,
+    "lon": 106.6502555
+  },
+  {
+    "name": "Trường Tiểu học Hồng Đức",
+    "lat": 10.7399824,
+    "lon": 106.6471956
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở Khai Nguyên - Cơ sở Quận Tân Bình",
+    "lat": 10.7979358,
+    "lon": 106.6417585
+  },
+  {
+    "name": "Trường Trung học cơ sở Inspire - Khai Nguyên - Cơ sở Quận 8",
+    "lat": 10.738285,
+    "lon": 106.665681
+  },
+  {
+    "name": "Trường Tiểu học Inspire - Khai Nguyên - Cơ sở Quận 8",
+    "lat": 10.7387313,
+    "lon": 106.6696696
+  },
+  {
+    "name": "Trường Trung học cơ sở Khai Nguyên - Cơ sở Man Thiện - Thành phố Thủ Đức",
+    "lat": 10.8522608,
+    "lon": 106.7887983
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Khai Nguyên - Vũng Tàu",
+    "lat": 10.3763562,
+    "lon": 107.0888716
+  },
+  {
+    "name": "Trường Tiểu học Inspire - Khai Nguyên - Cơ sở Tú Xương - Thành phố Thủ Đức",
+    "lat": 10.8402931,
+    "lon": 106.772104
+  },
+  {
+    "name": "Kidzone Campus 2",
+    "lat": 10.8048259,
+    "lon": 106.7454798
+  },
+  {
+    "name": "Trường Trung học cơ sở Châu Văn Liêm",
+    "lat": 10.8827283,
+    "lon": 106.696974
+  },
+  {
+    "name": "Trường Tiểu Học Vĩnh Phú",
+    "lat": 10.8827582,
+    "lon": 106.6962331
+  },
+  {
+    "name": "Trường liên cấp Vin School Cơ sở 2",
+    "lat": 10.8359532,
+    "lon": 106.8439328
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở Lương Định Của, Thành phố Thủ Đức",
+    "lat": 10.7880584,
+    "lon": 106.7352007
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Phú Cường, Thành phố Thủ Đức",
+    "lat": 10.795478,
+    "lon": 106.7365254
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Bông Sao, Quận 8",
+    "lat": 10.7367374,
+    "lon": 106.6610655
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.8024965,
+    "lon": 106.7372632
+  },
+  {
+    "name": "Trường Trung học phổ thông Đông Dương",
+    "lat": 10.8567747,
+    "lon": 106.6792755
+  },
+  {
+    "name": "Trường Mầm Non Anh Duy",
+    "lat": 10.7966803,
+    "lon": 106.5152942
+  },
+  {
+    "name": "Trường Trung học cơ sở Long Bình",
+    "lat": 10.8665454,
+    "lon": 106.8396056
+  },
+  {
+    "name": "Trường THCS Nguyễn An Ninh",
+    "lat": 10.8484423,
+    "lon": 106.6159438
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Mười",
+    "lat": 10.8656006,
+    "lon": 106.5899256
+  },
+  {
+    "name": "Trường Quân sự Thành Phố Hồ Chí Minh",
+    "lat": 10.7778902,
+    "lon": 106.6760282
+  },
+  {
+    "name": "Trường BDVH 218 Lý Tự Trọng",
+    "lat": 10.7725053,
+    "lon": 106.6948796
+  },
+  {
+    "name": "Châu Văn Liêm",
+    "lat": 10.7482499,
+    "lon": 106.6460198
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Bửu",
+    "lat": 10.5396333,
+    "lon": 107.4111257
+  },
+  {
+    "name": "Trường Trung học phổ thông Xuyên Mộc",
+    "lat": 10.5389887,
+    "lon": 107.4088621
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Phú",
+    "lat": 10.36175,
+    "lon": 107.0818603
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Du",
+    "lat": 10.4897159,
+    "lon": 107.1867429
+  },
+  {
+    "name": "Trường Trung học phổ thông Bà Rịa",
+    "lat": 10.5024343,
+    "lon": 107.181859
+  },
+  {
+    "name": "International School UK Academy",
+    "lat": 10.4994845,
+    "lon": 107.174447
+  },
+  {
+    "name": "Trường Mầm Non",
+    "lat": 10.8088784,
+    "lon": 106.6796487
+  },
+  {
+    "name": "Trường Trung học phổ thông Phú Nhuận",
+    "lat": 10.809478,
+    "lon": 106.6758254
+  },
+  {
+    "name": "Trường Tiểu Học Hồ Văn Huê",
+    "lat": 10.8085407,
+    "lon": 106.6742964
+  },
+  {
+    "name": "Trường Trung học phổ thông Hoàng Hoa Thám",
+    "lat": 10.8041648,
+    "lon": 106.6928537
+  },
+  {
+    "name": "Trường Trung học cơ sở Độc Lập",
+    "lat": 10.8060739,
+    "lon": 106.6820518
+  },
+  {
+    "name": "Trường Tiểu học Võ Thị Sáu",
+    "lat": 10.4825304,
+    "lon": 107.2746059
+  },
+  {
+    "name": "Trường Trung học phổ thông Võ Thị Sáu",
+    "lat": 10.4723533,
+    "lon": 107.2740084
+  },
+  {
+    "name": "Trường Trung học phổ thông chuyên Lê Hồng Phong",
+    "lat": 10.7637673,
+    "lon": 106.6813739
+  },
+  {
+    "name": "Trường Trung học Thực hành Sài Gòn",
+    "lat": 10.7613384,
+    "lon": 106.6806006
+  },
+  {
+    "name": "Trường Tiểu học Ngọc Hồi",
+    "lat": 10.7784426,
+    "lon": 106.655578
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Gia Thiều",
+    "lat": 10.7811999,
+    "lon": 106.6556069
+  },
+  {
+    "name": "Trường Hàn Quốc HCMC Korean School",
+    "lat": 10.7220084,
+    "lon": 106.7324771
+  },
+  {
+    "name": "Trường Quốc tế Đài Loan",
+    "lat": 10.7238317,
+    "lon": 106.7313436
+  },
+  {
+    "name": "Trường Nhật Bản Thành phố Hồ Chí Minh",
+    "lat": 10.7257601,
+    "lon": 106.7301083
+  },
+  {
+    "name": "Trường BC Nam Sài Gòn",
+    "lat": 10.7245535,
+    "lon": 106.722992
+  },
+  {
+    "name": "Trường Trung học phổ thông Ngô Quyền",
+    "lat": 10.7129172,
+    "lon": 106.7363572
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoàng Quốc Việt",
+    "lat": 10.7147768,
+    "lon": 106.7329869
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Bá Ngọc",
+    "lat": 10.8076855,
+    "lon": 106.68582
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.722361,
+    "lon": 106.7086939
+  },
+  {
+    "name": "Trường Đinh Thiện Lý",
+    "lat": 10.721699,
+    "lon": 106.7103843
+  },
+  {
+    "name": "Trường Tiểu học Lý Nhơn",
+    "lat": 10.7615695,
+    "lon": 106.6991169
+  },
+  {
+    "name": "Trường Tiểu học Đặng Trần Côn",
+    "lat": 10.7607181,
+    "lon": 106.6973627
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Trỗi",
+    "lat": 10.7632821,
+    "lon": 106.701541
+  },
+  {
+    "name": "Trường Tiểu học Đoàn Thị Điểm",
+    "lat": 10.756599,
+    "lon": 106.6937438
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Huệ",
+    "lat": 10.7545286,
+    "lon": 106.6950675
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Chu Văn An",
+    "lat": 10.4975048,
+    "lon": 107.1755163
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thái Học",
+    "lat": 10.7679865,
+    "lon": 106.6959868
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bỉnh Khiêm",
+    "lat": 10.7883753,
+    "lon": 106.704128
+  },
+  {
+    "name": "Trường Trung học phổ thông Marie Curie",
+    "lat": 10.7823955,
+    "lon": 106.6907796
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Thảo",
+    "lat": 10.7820576,
+    "lon": 106.6949077
+  },
+  {
+    "name": "Trường Tiểu học Khai Minh",
+    "lat": 10.7691717,
+    "lon": 106.7003974
+  },
+  {
+    "name": "Trường Trung học cơ sở Vân Đồn",
+    "lat": 10.7614926,
+    "lon": 106.7016596
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Trãi",
+    "lat": 10.7595277,
+    "lon": 106.7120719
+  },
+  {
+    "name": "Trường Trung học cơ sở Khánh Hội A",
+    "lat": 10.7551578,
+    "lon": 106.7169418
+  },
+  {
+    "name": "Trường Tiểu học Vĩnh Hội",
+    "lat": 10.7537927,
+    "lon": 106.703997
+  },
+  {
+    "name": "Trường Trung học cơ sở Hồng Bàng",
+    "lat": 10.7556958,
+    "lon": 106.6607437
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Tây",
+    "lat": 10.7471441,
+    "lon": 106.6515404
+  },
+  {
+    "name": "ILA - Nguyễn Đình Chiểu",
+    "lat": 10.7827867,
+    "lon": 106.6937657
+  },
+  {
+    "name": "Trường Trung học phố thông Nguyễn Thị Minh Khai",
+    "lat": 10.7789486,
+    "lon": 106.6872398
+  },
+  {
+    "name": "Trường Tiểu Học Hồng Hà",
+    "lat": 10.7984628,
+    "lon": 106.7105255
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Mỹ",
+    "lat": 10.7921536,
+    "lon": 106.7120583
+  },
+  {
+    "name": "Trường Trung Cấp Nghề TT Quản lý Khách Sạn Việt Úc",
+    "lat": 10.7840622,
+    "lon": 106.6989378
+  },
+  {
+    "name": "International School Saigon Pearl",
+    "lat": 10.7901426,
+    "lon": 106.7196584
+  },
+  {
+    "name": "Trường Tiểu học Hoà Bình",
+    "lat": 10.7789211,
+    "lon": 106.6989877
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.8104384,
+    "lon": 106.6644367
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Tuấn",
+    "lat": 10.8013192,
+    "lon": 106.649118
+  },
+  {
+    "name": "Trường Tiểu hoc, Trung học cơ sở & Trung học phổ thông Thanh Bình",
+    "lat": 10.7973713,
+    "lon": 106.653458
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoàng Hoa Thám",
+    "lat": 10.8035438,
+    "lon": 106.6468311
+  },
+  {
+    "name": "Trường Tiểu học Tân Sơn Nhất",
+    "lat": 10.8063942,
+    "lon": 106.6617878
+  },
+  {
+    "name": "Trường Trung học phổ thông Trưng Vương",
+    "lat": 10.7853216,
+    "lon": 106.7064314
+  },
+  {
+    "name": "Trường Mầm non 12",
+    "lat": 10.7879774,
+    "lon": 106.6720138
+  },
+  {
+    "name": "Trường Trung học cơ sở Ngô Tất Tố",
+    "lat": 10.7966134,
+    "lon": 106.6703453
+  },
+  {
+    "name": "Trường Trung học cơ sở Châu Thành",
+    "lat": 10.3467246,
+    "lon": 107.0765776
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thái Học",
+    "lat": 10.3536428,
+    "lon": 107.0823654
+  },
+  {
+    "name": "Trường Tiểu học Lý Tự Trọng",
+    "lat": 10.3548654,
+    "lon": 107.08838
+  },
+  {
+    "name": "Trường Tiểu học Bàu Sen",
+    "lat": 10.3475095,
+    "lon": 107.0798616
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thái Bình",
+    "lat": 10.3795074,
+    "lon": 107.1130167
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Sao Việt",
+    "lat": 10.7431821,
+    "lon": 106.6991785
+  },
+  {
+    "name": "Trường Mầm non Ngôi Sao Tuổi Thơ - Tiểu học - Trung học cơ sở - Trung học phổ thông Hoàng Gia",
+    "lat": 10.7324849,
+    "lon": 106.7112071
+  },
+  {
+    "name": "Trường Quốc Tế Renaissance",
+    "lat": 10.7384865,
+    "lon": 106.724678
+  },
+  {
+    "name": "Trường Tiểu học Hạ Long",
+    "lat": 10.3441366,
+    "lon": 107.0779635
+  },
+  {
+    "name": "Trường Tiểu học Đoàn Kết",
+    "lat": 10.3507912,
+    "lon": 107.077231
+  },
+  {
+    "name": "Trường Trung học cơ sở Duy Tân",
+    "lat": 10.3586349,
+    "lon": 107.074492
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn An Ninh",
+    "lat": 10.367396,
+    "lon": 107.0894596
+  },
+  {
+    "name": "Trường Tiểu học Trưng Vương",
+    "lat": 10.3677499,
+    "lon": 107.088963
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Nguyên Hãn",
+    "lat": 10.3691664,
+    "lon": 107.0852843
+  },
+  {
+    "name": "Trường Tiểu học Vỗ Thị Sáu",
+    "lat": 10.7335066,
+    "lon": 106.7109827
+  },
+  {
+    "name": "Trường Trung học phổ thông Đinh Tiên Hoàng",
+    "lat": 10.3411414,
+    "lon": 107.0858741
+  },
+  {
+    "name": "Trường Tiểu học Thắng Tam",
+    "lat": 10.338525,
+    "lon": 107.088211
+  },
+  {
+    "name": "Trường Trung học phổ thông Dân lập Lê Hồng Phong",
+    "lat": 10.3581752,
+    "lon": 107.0929938
+  },
+  {
+    "name": "Trường PT Dân Lập Văn Hiến",
+    "lat": 10.7531106,
+    "lon": 106.7074371
+  },
+  {
+    "name": "Singapore International School",
+    "lat": 10.7366678,
+    "lon": 106.6923772
+  },
+  {
+    "name": "High School of North America",
+    "lat": 10.7379835,
+    "lon": 106.6909458
+  },
+  {
+    "name": "Trường Trung học cơ sở Trung Sơn",
+    "lat": 10.7340085,
+    "lon": 106.692189
+  },
+  {
+    "name": "Trường Quốc Tế American",
+    "lat": 10.7576091,
+    "lon": 106.6852339
+  },
+  {
+    "name": "Trường Quốc tế Á Châu",
+    "lat": 10.7994757,
+    "lon": 106.6534973
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Thạnh Tây",
+    "lat": 10.9880123,
+    "lon": 106.5666357
+  },
+  {
+    "name": "Trường Trung học cơ sở Thị Trấn 2",
+    "lat": 10.9758961,
+    "lon": 106.494478
+  },
+  {
+    "name": "Trường Trung học phổ thông Củ Chi",
+    "lat": 10.9717184,
+    "lon": 106.4901381
+  },
+  {
+    "name": "Trường Tiểu học Lương Định Của",
+    "lat": 10.7707152,
+    "lon": 106.6822786
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Huệ",
+    "lat": 10.395938,
+    "lon": 107.1164006
+  },
+  {
+    "name": "Trường Trung học cơ sở Ngô Sĩ Liên",
+    "lat": 10.3948929,
+    "lon": 107.1168029
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Viết Xuân",
+    "lat": 10.3770569,
+    "lon": 107.1075043
+  },
+  {
+    "name": "Trường Tiểu học Trương Công Định",
+    "lat": 10.3584306,
+    "lon": 107.094519
+  },
+  {
+    "name": "Trường Trung học phổ thông Vũng Tàu",
+    "lat": 10.3514118,
+    "lon": 107.0964371
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Hữu Huân",
+    "lat": 10.8485662,
+    "lon": 106.7678768
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Thọ",
+    "lat": 10.8459216,
+    "lon": 106.7689112
+  },
+  {
+    "name": "Trường Tiểu học Hải Nam",
+    "lat": 10.4198598,
+    "lon": 107.1543706
+  },
+  {
+    "name": "Trường Trung học phổ thông chuyên Lê Quý Đôn",
+    "lat": 10.3899508,
+    "lon": 107.1349503
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Thắng",
+    "lat": 10.4102848,
+    "lon": 107.1354568
+  },
+  {
+    "name": "Trường Tiểu học Phước Thắng",
+    "lat": 10.4098367,
+    "lon": 107.1359115
+  },
+  {
+    "name": "Trường Trung học cơ sở Kim Đồng",
+    "lat": 10.4986704,
+    "lon": 107.1691072
+  },
+  {
+    "name": "Trường Trung học phổ thông Châu Thành",
+    "lat": 10.4992678,
+    "lon": 107.1692963
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thanh Đằng",
+    "lat": 10.4964472,
+    "lon": 107.1707023
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bá Ngọc",
+    "lat": 10.503974,
+    "lon": 107.1733522
+  },
+  {
+    "name": "Trường Tiểu học Trường Sơn",
+    "lat": 10.4989984,
+    "lon": 107.1827568
+  },
+  {
+    "name": "Trường Tiểu học Lê Thành Duy",
+    "lat": 10.4905017,
+    "lon": 107.1748529
+  },
+  {
+    "name": "Trường cấp 1-2 Tân Sơn",
+    "lat": 10.8370249,
+    "lon": 106.6425305
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Nguyên",
+    "lat": 10.4931569,
+    "lon": 107.1848058
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Bỉnh Khiêm",
+    "lat": 10.5085766,
+    "lon": 107.1907933
+  },
+  {
+    "name": "Trường Nuôi dạy trẻ Khuyết tật",
+    "lat": 10.5076964,
+    "lon": 107.1903186
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Quang Cường",
+    "lat": 10.5090589,
+    "lon": 107.1921055
+  },
+  {
+    "name": "Trường Tiểu học Lê Lợi",
+    "lat": 10.5114834,
+    "lon": 107.1890494
+  },
+  {
+    "name": "Trường Tiểu học Long Hương",
+    "lat": 10.5000371,
+    "lon": 107.1646319
+  },
+  {
+    "name": "Trường Tiểu học Phan Bội Châu",
+    "lat": 10.5029998,
+    "lon": 107.1519847
+  },
+  {
+    "name": "Trường Tiểu học Kim Dinh",
+    "lat": 10.5057342,
+    "lon": 107.131558
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi",
+    "lat": 10.5024184,
+    "lon": 107.1626876
+  },
+  {
+    "name": "Trường Tiểu học Điện Biên",
+    "lat": 10.4925328,
+    "lon": 107.194289
+  },
+  {
+    "name": "Trường Trung học cơ sở Long Toàn",
+    "lat": 10.4913154,
+    "lon": 107.1914086
+  },
+  {
+    "name": "Trường Trung học cơ sở Bạch Đằng",
+    "lat": 10.464919,
+    "lon": 107.0869522
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Đình Hổ",
+    "lat": 10.745309,
+    "lon": 106.6492043
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Huệ",
+    "lat": 10.7467058,
+    "lon": 106.6517769
+  },
+  {
+    "name": "The British International School, AP1 Campus",
+    "lat": 10.8112424,
+    "lon": 106.7316367
+  },
+  {
+    "name": "Australian International School",
+    "lat": 10.7893796,
+    "lon": 106.7500765
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Hữu Chí",
+    "lat": 10.4668377,
+    "lon": 107.2162116
+  },
+  {
+    "name": "Trường Tiểu học Cao Văn Ngọc",
+    "lat": 10.4658675,
+    "lon": 107.217189
+  },
+  {
+    "name": "Trường Trung học cơ sở Huỳnh Tịnh Của",
+    "lat": 10.4830503,
+    "lon": 107.2063572
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Văn Quan",
+    "lat": 10.483019,
+    "lon": 107.204988
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Hồng Phong",
+    "lat": 10.5070739,
+    "lon": 107.1132378
+  },
+  {
+    "name": "Trường Tiểu học Chu Hải",
+    "lat": 10.5041437,
+    "lon": 107.1191372
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Đại Nghĩa",
+    "lat": 10.5082757,
+    "lon": 107.1293244
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.4202268,
+    "lon": 107.2183849
+  },
+  {
+    "name": "Trường Trung học phổ thông Minh Đạm",
+    "lat": 10.4145285,
+    "lon": 107.215134
+  },
+  {
+    "name": "Trường Tiểu học Lê Lợi",
+    "lat": 10.4086164,
+    "lon": 107.2291186
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Công Trứ",
+    "lat": 10.4028183,
+    "lon": 107.2302449
+  },
+  {
+    "name": "Trường Tiểu học Phạm Ngũ Lão",
+    "lat": 10.4020801,
+    "lon": 107.2283458
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Hồng Thái",
+    "lat": 10.3942194,
+    "lon": 107.2315448
+  },
+  {
+    "name": "Trường Trung học cơ sở Huỳnh Khương Ninh",
+    "lat": 10.342248,
+    "lon": 107.0901472
+  },
+  {
+    "name": "Trường Tiểu học Bùi Thị Xuân",
+    "lat": 10.3577388,
+    "lon": 107.074508
+  },
+  {
+    "name": "Trường Tiểu học Thắng Nhì",
+    "lat": 10.3711641,
+    "lon": 107.0760707
+  },
+  {
+    "name": "Trường Tiểu học Lê Lợi",
+    "lat": 10.3671905,
+    "lon": 107.0766506
+  },
+  {
+    "name": "Trường Tiểu học Phước Hải 2",
+    "lat": 10.4211702,
+    "lon": 107.2853386
+  },
+  {
+    "name": "Trường Trung học cơ sở Văn Lương",
+    "lat": 10.4871701,
+    "lon": 107.2140457
+  },
+  {
+    "name": "Trường Tiểu học Tam Phước",
+    "lat": 10.4665442,
+    "lon": 107.22922
+  },
+  {
+    "name": "Trường Trung học cơ sở Mạc Đĩnh Chi",
+    "lat": 10.4676006,
+    "lon": 107.2292073
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Nguyên Hãn",
+    "lat": 10.4044922,
+    "lon": 107.1885281
+  },
+  {
+    "name": "Trường tiểu học Tân Quy",
+    "lat": 10.7410152,
+    "lon": 106.7042121
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.7462206,
+    "lon": 106.710659
+  },
+  {
+    "name": "Trường Trung học phổ thông Lê Thánh Tôn",
+    "lat": 10.7452836,
+    "lon": 106.7106819
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Định",
+    "lat": 10.7429923,
+    "lon": 106.7162446
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Hữu Thọ",
+    "lat": 10.7481046,
+    "lon": 106.7150098
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Du",
+    "lat": 10.7728045,
+    "lon": 106.6939713
+  },
+  {
+    "name": "Trường Quốc tế Á Châu",
+    "lat": 10.7743785,
+    "lon": 106.6751307
+  },
+  {
+    "name": "Trường Tiểu học Kết Đoàn",
+    "lat": 10.7684715,
+    "lon": 106.6885068
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Hữu Thọ",
+    "lat": 10.767327,
+    "lon": 106.7047253
+  },
+  {
+    "name": "Trường Tiểu học Bạch Đằng",
+    "lat": 10.7653886,
+    "lon": 106.7033996
+  },
+  {
+    "name": "Trường Tiểu học Tăng Bạt Hổ B",
+    "lat": 10.754553,
+    "lon": 106.7099666
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Du",
+    "lat": 10.9810059,
+    "lon": 106.6545046
+  },
+  {
+    "name": "Trường Trung học phổ thông Phú Cường",
+    "lat": 10.9789914,
+    "lon": 106.6568937
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Minh Khai",
+    "lat": 10.9597454,
+    "lon": 106.6711621
+  },
+  {
+    "name": "Trường Trung học cơ sở Chánh Nghĩa",
+    "lat": 10.9612459,
+    "lon": 106.6567713
+  },
+  {
+    "name": "Trường Tiểu học Chánh Mỹ",
+    "lat": 10.9878287,
+    "lon": 106.6405015
+  },
+  {
+    "name": "Trung tâm Giáo dục thường xuyên và Bồi dưỡng nghiệp vụ tỉnh Bình Dương",
+    "lat": 10.9669783,
+    "lon": 106.6686405
+  },
+  {
+    "name": "Trường Trung học cơ sở Hùng Vương",
+    "lat": 10.5097546,
+    "lon": 107.0984629
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Toản",
+    "lat": 10.5111801,
+    "lon": 107.0968809
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Hưng Đạo",
+    "lat": 10.5021344,
+    "lon": 107.1023548
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Mỹ",
+    "lat": 10.5838742,
+    "lon": 107.0612179
+  },
+  {
+    "name": "Trường Tiểu học Quang Trung",
+    "lat": 10.5860926,
+    "lon": 107.061167
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Định",
+    "lat": 10.5644878,
+    "lon": 107.061106
+  },
+  {
+    "name": "Trường Trung học phổ thông Phú Mỹ",
+    "lat": 10.5959341,
+    "lon": 107.0617386
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Chu Trinh",
+    "lat": 10.6226018,
+    "lon": 107.0561982
+  },
+  {
+    "name": "Trường Tiểu học Mỹ Xuân",
+    "lat": 10.6283561,
+    "lon": 107.0597786
+  },
+  {
+    "name": "Trường Tiểu học Lý Thường Kiệt",
+    "lat": 10.5487753,
+    "lon": 107.0736502
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Hòa",
+    "lat": 10.542063,
+    "lon": 107.0704437
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Minh Khai",
+    "lat": 10.5388724,
+    "lon": 107.0861003
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Trường Toản",
+    "lat": 10.3707338,
+    "lon": 107.0843292
+  },
+  {
+    "name": "Trường Quốc tế Singapore",
+    "lat": 10.3749692,
+    "lon": 107.0872176
+  },
+  {
+    "name": "Trường Tiểu học Quang Trung",
+    "lat": 10.3692549,
+    "lon": 107.0864299
+  },
+  {
+    "name": "Trường Tiểu học Thắng Nhất",
+    "lat": 10.3920284,
+    "lon": 107.1026868
+  },
+  {
+    "name": "Trường Trung học cơ sở Thắng Nhất",
+    "lat": 10.3919135,
+    "lon": 107.1035224
+  },
+  {
+    "name": "Trường Trung học cơ sở Hắc Dịch",
+    "lat": 10.6432833,
+    "lon": 107.1244082
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Du",
+    "lat": 10.6407366,
+    "lon": 107.1171809
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Công Trứ",
+    "lat": 10.6404863,
+    "lon": 107.0868382
+  },
+  {
+    "name": "Trường Trung học cơ sở Tóc Tiên",
+    "lat": 10.6022423,
+    "lon": 107.1241133
+  },
+  {
+    "name": "Trường Tiểu học Long Liên",
+    "lat": 10.4902038,
+    "lon": 107.2124343
+  },
+  {
+    "name": "Trường Tiểu học Long Liên (cơ sở 2)",
+    "lat": 10.4889737,
+    "lon": 107.2187638
+  },
+  {
+    "name": "Trường Tiểu học Đặng Văn Dực",
+    "lat": 10.4879483,
+    "lon": 107.2451689
+  },
+  {
+    "name": "Trường Tiểu học Trần Quang Diệu",
+    "lat": 10.7234367,
+    "lon": 107.1544736
+  },
+  {
+    "name": "Trường Trung học cơ sở Trương Công Định",
+    "lat": 10.5835284,
+    "lon": 107.1517087
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Quan",
+    "lat": 10.5263853,
+    "lon": 107.1725455
+  },
+  {
+    "name": "Trường Tiểu học An Khánh",
+    "lat": 10.788439,
+    "lon": 106.7434256
+  },
+  {
+    "name": "Trường Trung học phổ thông Hàn Thuyên",
+    "lat": 10.7941348,
+    "lon": 106.6700932
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Tri Phương",
+    "lat": 10.7628848,
+    "lon": 106.6633469
+  },
+  {
+    "name": "Trường Trung học cơ sở Châu Đức",
+    "lat": 10.6526633,
+    "lon": 107.2478877
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Trãi",
+    "lat": 10.6511648,
+    "lon": 107.2447136
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Bội Châu",
+    "lat": 10.654264,
+    "lon": 107.2419681
+  },
+  {
+    "name": "Trường Tiểu học Lộc An",
+    "lat": 10.4590454,
+    "lon": 107.33188
+  },
+  {
+    "name": "Trường Tiểu học Trương Quyền",
+    "lat": 10.7853438,
+    "lon": 106.6776188
+  },
+  {
+    "name": "British Vietnamese International School",
+    "lat": 10.7194398,
+    "lon": 106.6856871
+  },
+  {
+    "name": "Trường Trung học phổ thông Tân Phong",
+    "lat": 10.7266928,
+    "lon": 106.6928184
+  },
+  {
+    "name": "Trường Phổ thông Năng Khiếu - cơ sở 2",
+    "lat": 10.8780996,
+    "lon": 106.7992751
+  },
+  {
+    "name": "Trường Tiểu học Tạ Uyên",
+    "lat": 10.8833063,
+    "lon": 106.8208289
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Thắng",
+    "lat": 10.892787,
+    "lon": 106.8087627
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Khuyến",
+    "lat": 10.8964641,
+    "lon": 106.8178669
+  },
+  {
+    "name": "Trường Trung học cơ sở Đông Hòa",
+    "lat": 10.8898069,
+    "lon": 106.785665
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Trường Toản",
+    "lat": 10.8936148,
+    "lon": 106.7664585
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bỉnh Khiêm",
+    "lat": 10.8889937,
+    "lon": 106.7797586
+  },
+  {
+    "name": "Trường Tiểu học Bình An",
+    "lat": 10.8910522,
+    "lon": 106.7850747
+  },
+  {
+    "name": "Trường Tiểu học Bình An",
+    "lat": 10.9004756,
+    "lon": 106.7923831
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Khuyến",
+    "lat": 10.8974834,
+    "lon": 106.8319523
+  },
+  {
+    "name": "Trường Tiểu học Đông Hòa",
+    "lat": 10.899563,
+    "lon": 106.7830046
+  },
+  {
+    "name": "Trường Trung học cơ sở Đông Hòa",
+    "lat": 10.89903,
+    "lon": 106.7839632
+  },
+  {
+    "name": "Trường Tiểu học Tân Phú",
+    "lat": 10.8659356,
+    "lon": 106.8081997
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Minh Quang",
+    "lat": 10.8625155,
+    "lon": 106.8146828
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Phú",
+    "lat": 10.8588137,
+    "lon": 106.8015221
+  },
+  {
+    "name": "Trường Tiểu học Trương Văn Hải",
+    "lat": 10.8660029,
+    "lon": 106.7477067
+  },
+  {
+    "name": "Trường Trung học cơ sở Thái Văn Lung",
+    "lat": 10.8663809,
+    "lon": 106.7468962
+  },
+  {
+    "name": "Trường Trung học phổ thông Tam Phú",
+    "lat": 10.8651039,
+    "lon": 106.7460388
+  },
+  {
+    "name": "Trường Tiểu học An Bình B",
+    "lat": 10.8741718,
+    "lon": 106.7546342
+  },
+  {
+    "name": "Trường Trung học cơ sở An Bình",
+    "lat": 10.8730319,
+    "lon": 106.7557271
+  },
+  {
+    "name": "Trường Tiểu học An Bình",
+    "lat": 10.8764094,
+    "lon": 106.7573053
+  },
+  {
+    "name": "SHTP Training Center",
+    "lat": 10.8551097,
+    "lon": 106.7862631
+  },
+  {
+    "name": "Trường Trung học cơ sở Linh Trung",
+    "lat": 10.8635837,
+    "lon": 106.7622634
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Triết",
+    "lat": 10.8582781,
+    "lon": 106.763895
+  },
+  {
+    "name": "Cao Đẳng Kinh Tế Kỹ Thuật Thủ Đức",
+    "lat": 10.854285,
+    "lon": 106.7654553
+  },
+  {
+    "name": "TT Bồi Dưỡng Chính trị Quận Thủ Đức",
+    "lat": 10.8541668,
+    "lon": 106.7662887
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Huệ",
+    "lat": 10.8451749,
+    "lon": 106.8187018
+  },
+  {
+    "name": "Trường Trung học cơ sở Lam Sơn",
+    "lat": 10.7996975,
+    "lon": 106.7000976
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Quý Đôn",
+    "lat": 10.8514565,
+    "lon": 106.7653462
+  },
+  {
+    "name": "Arena Multimedia (Aptech)",
+    "lat": 10.8493293,
+    "lon": 106.7676558
+  },
+  {
+    "name": "Trường tiểu học Vĩnh Lộc B",
+    "lat": 10.7683648,
+    "lon": 106.5651182
+  },
+  {
+    "name": "Trường Trung học phổ thông Vĩnh Lộc B",
+    "lat": 10.7675372,
+    "lon": 106.5661245
+  },
+  {
+    "name": "Trường tiểu học Võ Văn Vân",
+    "lat": 10.7672692,
+    "lon": 106.560351
+  },
+  {
+    "name": "Trường Trung học Tư thục Nguyễn Khuyến (Cơ sở 4)",
+    "lat": 10.8392011,
+    "lon": 106.7125937
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoa Lư",
+    "lat": 10.838565,
+    "lon": 106.7736475
+  },
+  {
+    "name": "Trường Tiểu học Đinh Tiên Hoàng",
+    "lat": 10.844326,
+    "lon": 106.7736556
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Trung Trực",
+    "lat": 10.8518855,
+    "lon": 106.7551478
+  },
+  {
+    "name": "Trường Tiểu học Yên Thế",
+    "lat": 10.8013045,
+    "lon": 106.6428748
+  },
+  {
+    "name": "Trường Trung học cơ sở Quang Trung",
+    "lat": 10.5748024,
+    "lon": 107.209192
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Du",
+    "lat": 10.5935225,
+    "lon": 107.2062839
+  },
+  {
+    "name": "Trường Tiểu học Suối Nghệ",
+    "lat": 10.5921953,
+    "lon": 107.2164327
+  },
+  {
+    "name": "Trường Trung học phổ thông Ngô Quyền",
+    "lat": 10.5833594,
+    "lon": 107.228326
+  },
+  {
+    "name": "Trường Tiểu học Láng Dài",
+    "lat": 10.5060142,
+    "lon": 107.3406447
+  },
+  {
+    "name": "Trường Trung học cơ sở Láng Dài",
+    "lat": 10.5056973,
+    "lon": 107.3398291
+  },
+  {
+    "name": "Trường Trung học cơ sở Châu Văn Biếc",
+    "lat": 10.4476177,
+    "lon": 107.2854203
+  },
+  {
+    "name": "Trường Trung học phổ thông Dương Bạch Mai",
+    "lat": 10.440347,
+    "lon": 107.289832
+  },
+  {
+    "name": "Trường Tiểu học Phước Hải 1",
+    "lat": 10.4287047,
+    "lon": 107.2944863
+  },
+  {
+    "name": "Trường Tiểu học Đinh Tiên Hoàng",
+    "lat": 10.7893829,
+    "lon": 106.6979822
+  },
+  {
+    "name": "Trường Tiểu Học Phước Bình",
+    "lat": 10.8154751,
+    "lon": 106.7721699
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Bình",
+    "lat": 10.814922,
+    "lon": 106.7722309
+  },
+  {
+    "name": "Trường Mẫu giáo Phước Bình",
+    "lat": 10.8152306,
+    "lon": 106.7732954
+  },
+  {
+    "name": "Phân Viện Phật Học Miền Nam",
+    "lat": 10.8159734,
+    "lon": 106.7736402
+  },
+  {
+    "name": "Trường Tiểu học An Phong",
+    "lat": 10.7031747,
+    "lon": 106.6212767
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Văn Linh",
+    "lat": 10.7023048,
+    "lon": 106.6214246
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Lợi",
+    "lat": 10.7786598,
+    "lon": 106.6821278
+  },
+  {
+    "name": "Trường Trung học cơ sở Colette",
+    "lat": 10.7759017,
+    "lon": 106.6865471
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Thánh Tông",
+    "lat": 10.747795,
+    "lon": 106.6737035
+  },
+  {
+    "name": "Trường Trung học cơ sở An Phú",
+    "lat": 10.8078341,
+    "lon": 106.7516169
+  },
+  {
+    "name": "Trường Tiểu học Phan Chu Trinh",
+    "lat": 10.900878,
+    "lon": 106.7051829
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Toản",
+    "lat": 10.9049778,
+    "lon": 106.7004281
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Tiết",
+    "lat": 10.9088475,
+    "lon": 106.6948694
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Tiết",
+    "lat": 10.9162603,
+    "lon": 106.7101576
+  },
+  {
+    "name": "Trường Tiểu học Lái Thiêu",
+    "lat": 10.9185843,
+    "lon": 106.7083982
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Trãi",
+    "lat": 10.917248,
+    "lon": 106.7110024
+  },
+  {
+    "name": "Trường Trung học phổ thông Huỳnh Văn Nghệ",
+    "lat": 11.0623474,
+    "lon": 106.7980074
+  },
+  {
+    "name": "Trường Trung học cơ sở Kim Long",
+    "lat": 10.7094547,
+    "lon": 107.2416197
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Tuấn",
+    "lat": 10.7212064,
+    "lon": 107.2505378
+  },
+  {
+    "name": "Trường Tiểu học Kim Long",
+    "lat": 10.7030282,
+    "lon": 107.2433874
+  },
+  {
+    "name": "Trường Trung học cơ sở Xà Bang",
+    "lat": 10.721032,
+    "lon": 107.249511
+  },
+  {
+    "name": "Trường Trung học cơ sở Ngô Chí Quốc",
+    "lat": 10.8341246,
+    "lon": 106.7317585
+  },
+  {
+    "name": "Trường Tiểu học Hanh Thông",
+    "lat": 10.8210844,
+    "lon": 106.6881633
+  },
+  {
+    "name": "Trường tiểu học Nguyễn Thượng Hiền",
+    "lat": 10.8146604,
+    "lon": 106.6856712
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Định",
+    "lat": 10.7378177,
+    "lon": 106.6302738
+  },
+  {
+    "name": "Trường Tiểu học Phú Định",
+    "lat": 10.7358889,
+    "lon": 106.6328817
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Hưng Đạo",
+    "lat": 10.8770623,
+    "lon": 106.6810806
+  },
+  {
+    "name": "Trường Tiểu học Hà Huy Giáp",
+    "lat": 10.8780424,
+    "lon": 106.6802223
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi",
+    "lat": 10.8556004,
+    "lon": 106.6568951
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Thới Hiệp",
+    "lat": 10.8746319,
+    "lon": 106.644964
+  },
+  {
+    "name": "Trường Trung học phổ thông Võ Trường Toản",
+    "lat": 10.8724729,
+    "lon": 106.6453394
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.8651129,
+    "lon": 106.6580969
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Trãi",
+    "lat": 10.874164,
+    "lon": 106.648215
+  },
+  {
+    "name": "Australian International School Lotus Campus",
+    "lat": 10.8070057,
+    "lon": 106.735163
+  },
+  {
+    "name": "Australian International School Sports Center",
+    "lat": 10.8050057,
+    "lon": 106.7368742
+  },
+  {
+    "name": "Tiểu học Hiệp Bình Phước",
+    "lat": 10.8525485,
+    "lon": 106.7213543
+  },
+  {
+    "name": "Trường Tiểu học Long Thạnh Mỹ",
+    "lat": 10.8432346,
+    "lon": 106.8268303
+  },
+  {
+    "name": "Trường Tiểu Học Phan Chu Trinh",
+    "lat": 10.7779862,
+    "lon": 106.626666
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Bỉnh Khiêm",
+    "lat": 10.6896054,
+    "lon": 106.7425132
+  },
+  {
+    "name": "Mẫu Giáo Hoa lan",
+    "lat": 10.8213687,
+    "lon": 106.6882802
+  },
+  {
+    "name": "Schulgelände",
+    "lat": 10.8054817,
+    "lon": 106.748162
+  },
+  {
+    "name": "Trường Trung học phổ thông Lương Văn Can",
+    "lat": 10.7401453,
+    "lon": 106.6696616
+  },
+  {
+    "name": "Trường Tiểu học Cổ Loa",
+    "lat": 10.8052925,
+    "lon": 106.6806414
+  },
+  {
+    "name": "Trường Trung học cơ sở Ngô Sĩ Liên",
+    "lat": 10.798245,
+    "lon": 106.6646795
+  },
+  {
+    "name": "Trường Trung học cơ sở Đào Duy Anh",
+    "lat": 10.7916241,
+    "lon": 106.6796043
+  },
+  {
+    "name": "Trường tiểu học Nguyễn Đình Chính",
+    "lat": 10.7929143,
+    "lon": 106.6791226
+  },
+  {
+    "name": "Trường Tiểu học Đống Đa",
+    "lat": 10.8087297,
+    "lon": 106.7162459
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Quý Đôn",
+    "lat": 10.7684628,
+    "lon": 106.6423958
+  },
+  {
+    "name": "Trường Tiểu học Phú Thọ",
+    "lat": 10.7605117,
+    "lon": 106.6525662
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Thọ",
+    "lat": 10.7602243,
+    "lon": 106.6527178
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Thị Diệu",
+    "lat": 10.7893181,
+    "lon": 106.6888968
+  },
+  {
+    "name": "Trường Tiểu học Nhị Xuân",
+    "lat": 10.8717427,
+    "lon": 106.538966
+  },
+  {
+    "name": "Trường Tiểu học xã Xuyên Mộc",
+    "lat": 10.5626367,
+    "lon": 107.4227937
+  },
+  {
+    "name": "Trường Trung học phổ thông Phước Bửu",
+    "lat": 10.5364236,
+    "lon": 107.4143816
+  },
+  {
+    "name": "Trường Trung học cơ sở Lương Định Của",
+    "lat": 10.7770364,
+    "lon": 106.7530006
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Định",
+    "lat": 10.7711141,
+    "lon": 106.7693489
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Thái Bình",
+    "lat": 10.7799919,
+    "lon": 106.6551813
+  },
+  {
+    "name": "Trường tiểu học Đống Đa",
+    "lat": 10.7814492,
+    "lon": 106.6560093
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Nghi",
+    "lat": 10.8218995,
+    "lon": 106.6914505
+  },
+  {
+    "name": "Trường Tiểu học Trung Nhất",
+    "lat": 10.7963467,
+    "lon": 106.6805971
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Thượng Hiền",
+    "lat": 10.7932995,
+    "lon": 106.6548591
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Toản",
+    "lat": 10.7927467,
+    "lon": 106.6438985
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Sỹ",
+    "lat": 10.7986466,
+    "lon": 106.6670127
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Nguyễn Khuyến Cơ Sở 3A",
+    "lat": 10.8065433,
+    "lon": 106.6436778
+  },
+  {
+    "name": "Trươờng Tiểu học Lê Thị Hồng Gấm",
+    "lat": 10.7851695,
+    "lon": 106.6442546
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Nguyễn Khuyến (cơ sở 3B)",
+    "lat": 10.8073669,
+    "lon": 106.6431599
+  },
+  {
+    "name": "Trường Tiểu học Duy Tân",
+    "lat": 10.7743932,
+    "lon": 106.6299694
+  },
+  {
+    "name": "Trường Mầm Non Mặt Trời Bé Con",
+    "lat": 10.7422863,
+    "lon": 106.709828
+  },
+  {
+    "name": "Trường Tiểu Học & Trung học phổ thông Thái Bình Dương",
+    "lat": 10.815582,
+    "lon": 106.6732822
+  },
+  {
+    "name": "Trường Tiểu học Phước Long A",
+    "lat": 10.8228219,
+    "lon": 106.7643847
+  },
+  {
+    "name": "Trường Tư thục Ngô Thời Nhiệm",
+    "lat": 10.8236913,
+    "lon": 106.7648848
+  },
+  {
+    "name": "Trường Trung học cơ sở Điện Biên",
+    "lat": 10.7995275,
+    "lon": 106.7092013
+  },
+  {
+    "name": "Trường Trung học cơ sở Trường Chinh",
+    "lat": 10.7963491,
+    "lon": 106.6476134
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Thạnh",
+    "lat": 10.5014518,
+    "lon": 107.2654223
+  },
+  {
+    "name": "Trường Trung học cơ sở Đất Đỏ",
+    "lat": 10.4770295,
+    "lon": 107.2707966
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Hoa",
+    "lat": 10.5010039,
+    "lon": 107.2664948
+  },
+  {
+    "name": "Trường Trung học cơ sở Vũng Tàu",
+    "lat": 10.3468276,
+    "lon": 107.0772332
+  },
+  {
+    "name": "Trường Tiểu học Lê Hồng Phong",
+    "lat": 10.4052305,
+    "lon": 107.1912076
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Toản",
+    "lat": 10.4093763,
+    "lon": 107.1972318
+  },
+  {
+    "name": "Trường Tiểu học Võ Văn Kiệt",
+    "lat": 10.4081318,
+    "lon": 107.1950894
+  },
+  {
+    "name": "Trường Trung học cơ sở Ba Đình",
+    "lat": 10.7566925,
+    "lon": 106.682201
+  },
+  {
+    "name": "Trường Trung học phổ thông Phan Đăng Lưu",
+    "lat": 10.8058147,
+    "lon": 106.6864065
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7350614,
+    "lon": 106.6254238
+  },
+  {
+    "name": "Trường Trung học cơ sở Lam Sơn",
+    "lat": 10.7464641,
+    "lon": 106.6304529
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Phú",
+    "lat": 10.7354988,
+    "lon": 106.6275544
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Tất Thành",
+    "lat": 10.747166,
+    "lon": 106.6361592
+  },
+  {
+    "name": "Trường Tiểu học Phù Đổng",
+    "lat": 10.7438101,
+    "lon": 106.6295109
+  },
+  {
+    "name": "Trường Tiểu học Lê Đình Chinh",
+    "lat": 10.7487322,
+    "lon": 106.6569382
+  },
+  {
+    "name": "Trường Trung học cơ sở Sương Nguyệt Ánh",
+    "lat": 10.7358218,
+    "lon": 106.6581004
+  },
+  {
+    "name": "Trường Trung học phổ thông Tạ Quang Bửu",
+    "lat": 10.7336058,
+    "lon": 106.6605318
+  },
+  {
+    "name": "Trường Tiểu học Bình Hưng",
+    "lat": 10.7266354,
+    "lon": 106.6527599
+  },
+  {
+    "name": "Trường Tiểu học Bông Sao",
+    "lat": 10.7391013,
+    "lon": 106.6578966
+  },
+  {
+    "name": "Trung Tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên Quận 8",
+    "lat": 10.7430475,
+    "lon": 106.67171
+  },
+  {
+    "name": "Trường Trung học cơ sở Chi Lăng",
+    "lat": 10.7627685,
+    "lon": 106.7009667
+  },
+  {
+    "name": "Trường Trung học cơ sở Chánh Hưng",
+    "lat": 10.7421753,
+    "lon": 106.6666169
+  },
+  {
+    "name": "Trường Tiểu học Hoàng Minh Đạo",
+    "lat": 10.7372277,
+    "lon": 106.662517
+  },
+  {
+    "name": "Trường Tiểu học Thái Hưng",
+    "lat": 10.7377151,
+    "lon": 106.6724617
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7466077,
+    "lon": 106.6675653
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoàng Lê Kha",
+    "lat": 10.752482,
+    "lon": 106.641267
+  },
+  {
+    "name": "Trường Trung học cơ sở Hậu Giang",
+    "lat": 10.7548378,
+    "lon": 106.6486886
+  },
+  {
+    "name": "Trường Trung học cơ sở Hậu Giang",
+    "lat": 10.7509811,
+    "lon": 106.6442335
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Anh Xuân",
+    "lat": 10.7577258,
+    "lon": 106.6398447
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Đức Cảnh",
+    "lat": 10.7536932,
+    "lon": 106.6433547
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Danh Ninh",
+    "lat": 10.7513084,
+    "lon": 106.6809927
+  },
+  {
+    "name": "Trường Trung học cơ sở Tùng Thiện Vương",
+    "lat": 10.7450773,
+    "lon": 106.6598533
+  },
+  {
+    "name": "Trường Trung học phổ thông Mạc Đĩnh Chi",
+    "lat": 10.754956,
+    "lon": 106.6347191
+  },
+  {
+    "name": "Trường Trung học phổ thông Võ Văn Kiệt",
+    "lat": 10.7444779,
+    "lon": 106.653475
+  },
+  {
+    "name": "Trường Tiểu học Bình Tiên",
+    "lat": 10.7476044,
+    "lon": 106.6420968
+  },
+  {
+    "name": "Trường Tiểu học Chi Lăng",
+    "lat": 10.7509259,
+    "lon": 106.6453542
+  },
+  {
+    "name": "Trường Tiểu học Châu Văn Liêm",
+    "lat": 10.7482497,
+    "lon": 106.6460131
+  },
+  {
+    "name": "Trường Tiểu học Hùng Vương",
+    "lat": 10.7392943,
+    "lon": 106.6363525
+  },
+  {
+    "name": "Trường Tiểu học Hưng Phú A",
+    "lat": 10.745995,
+    "lon": 106.6715236
+  },
+  {
+    "name": "Trường Tiểu học Hưng Việt",
+    "lat": 10.7580314,
+    "lon": 106.6374025
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Tám",
+    "lat": 10.7511281,
+    "lon": 106.6418824
+  },
+  {
+    "name": "Trường Tiểu học Lê Đình Chinh",
+    "lat": 10.755759,
+    "lon": 106.6501401
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bá Ngọc",
+    "lat": 10.759729,
+    "lon": 106.6433698
+  },
+  {
+    "name": "Trường Tiểu học Phú Lâm",
+    "lat": 10.7551561,
+    "lon": 106.634301
+  },
+  {
+    "name": "Trường Tiểu học Phạm Văn Chí",
+    "lat": 10.740969,
+    "lon": 106.6390971
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Bá Ngọc",
+    "lat": 10.7592288,
+    "lon": 106.6434937
+  },
+  {
+    "name": "Trường Tiểu học Trần Nguyên Hãn",
+    "lat": 10.7465681,
+    "lon": 106.6584168
+  },
+  {
+    "name": "Trường Tiểu học Tuy Lý Vương",
+    "lat": 10.7449867,
+    "lon": 106.6592883
+  },
+  {
+    "name": "Trường Tiểu học Võ Văn Tần",
+    "lat": 10.7517897,
+    "lon": 106.6491858
+  },
+  {
+    "name": "Trường Tiểu học Đinh Công Tráng",
+    "lat": 10.7442077,
+    "lon": 106.6631919
+  },
+  {
+    "name": "Trường Tiểu học Lý Thái Tổ",
+    "lat": 10.7485442,
+    "lon": 106.6620141
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Tân Phú",
+    "lat": 10.7829655,
+    "lon": 106.6401278
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Bội Châu",
+    "lat": 10.7916017,
+    "lon": 106.6342173
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Văn Chính",
+    "lat": 10.7803167,
+    "lon": 106.6388838
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Huệ",
+    "lat": 10.7725763,
+    "lon": 106.6457411
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Ngọc Thạch",
+    "lat": 10.7740575,
+    "lon": 106.6491492
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Quang Khải",
+    "lat": 10.7690599,
+    "lon": 106.6426416
+  },
+  {
+    "name": "Trường Trung học phổ thông Tư thục Trương Vĩnh Ký",
+    "lat": 10.774247,
+    "lon": 106.6458527
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Ơn",
+    "lat": 10.7732102,
+    "lon": 106.6472021
+  },
+  {
+    "name": "Trường Trung học cơ sở Phong Phú",
+    "lat": 10.6934442,
+    "lon": 106.6530724
+  },
+  {
+    "name": "Trường Tiểu học Phong Phú",
+    "lat": 10.6905116,
+    "lon": 106.6548969
+  },
+  {
+    "name": "Trường Trung học phổ thông Võ Mình Đức",
+    "lat": 10.9606782,
+    "lon": 106.6637067
+  },
+  {
+    "name": "Trường Trung học phổ thông An Lạc",
+    "lat": 10.7315151,
+    "lon": 106.6121963
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Cừ",
+    "lat": 10.9822836,
+    "lon": 106.6358281
+  },
+  {
+    "name": "Trường Tiểu học Trần Bình Trọng - Khu B",
+    "lat": 10.7575172,
+    "lon": 106.6812922
+  },
+  {
+    "name": "Trường Tiểu học Trần Bình Trọng - Khu A",
+    "lat": 10.7569407,
+    "lon": 106.6812712
+  },
+  {
+    "name": "Trường mẫu giáo Vàng Anh",
+    "lat": 10.7460252,
+    "lon": 106.6696772
+  },
+  {
+    "name": "Trường Tiểu học Trần Danh Lâm",
+    "lat": 10.7511074,
+    "lon": 106.6814492
+  },
+  {
+    "name": "Trường tiểu học Rạch Ông",
+    "lat": 10.745,
+    "lon": 106.6889355
+  },
+  {
+    "name": "Trường Trung học cơ sở Dương Bá Trạc",
+    "lat": 10.74779,
+    "lon": 106.6880785
+  },
+  {
+    "name": "Trường Tiểu Học Âu Dương Lân",
+    "lat": 10.7469347,
+    "lon": 106.6830604
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Bán Trú Nội Trú Hồng Hà - Cơ Sở 4",
+    "lat": 10.8292469,
+    "lon": 106.673356
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Tân",
+    "lat": 10.7687805,
+    "lon": 106.6247933
+  },
+  {
+    "name": "Trường Trung học cơ sở Chu Văn An",
+    "lat": 10.7622332,
+    "lon": 106.650534
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Hiền",
+    "lat": 10.7616187,
+    "lon": 106.6503431
+  },
+  {
+    "name": "Trường Tiểu học Lạc Long Quân",
+    "lat": 10.7618576,
+    "lon": 106.6508856
+  },
+  {
+    "name": "Trường Tiểu học Quyết Thắng",
+    "lat": 10.7663423,
+    "lon": 106.6525883
+  },
+  {
+    "name": "Trường Trung học cơ sở Lữ Gia",
+    "lat": 10.7718606,
+    "lon": 106.654184
+  },
+  {
+    "name": "Trường Tiểu học Trưng Trắc",
+    "lat": 10.7742875,
+    "lon": 106.6533376
+  },
+  {
+    "name": "Trung tâm Dạy nghề Quận 11",
+    "lat": 10.7733974,
+    "lon": 106.653605
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Phan Châu Trinh",
+    "lat": 10.7541923,
+    "lon": 106.612835
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.746408,
+    "lon": 106.6162566
+  },
+  {
+    "name": "Trường Tiểu học Đại Thành",
+    "lat": 10.7702766,
+    "lon": 106.6498627
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Thới Hòa",
+    "lat": 10.7658597,
+    "lon": 106.6260037
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Tân",
+    "lat": 10.7689551,
+    "lon": 106.624802
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Tân",
+    "lat": 10.7687692,
+    "lon": 106.6247962
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Nhỏ",
+    "lat": 10.7697181,
+    "lon": 106.6534744
+  },
+  {
+    "name": "Trường Tiểu học Phùng Hưng",
+    "lat": 10.7645471,
+    "lon": 106.642703
+  },
+  {
+    "name": "Trung tâm Giáo dục Thường xuyên Quận 11",
+    "lat": 10.7693367,
+    "lon": 106.6453085
+  },
+  {
+    "name": "Trường Tiểu học Bình Trị Đông",
+    "lat": 10.76446,
+    "lon": 106.6221402
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Cao Vân",
+    "lat": 10.7694019,
+    "lon": 106.6273676
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Anh Xuân",
+    "lat": 10.7864102,
+    "lon": 106.6301155
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Phú",
+    "lat": 10.7870476,
+    "lon": 106.6255153
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Phú",
+    "lat": 10.7618423,
+    "lon": 106.6396873
+  },
+  {
+    "name": "Trường Trung học phổ thông Tân Túc",
+    "lat": 10.6904663,
+    "lon": 106.5759502
+  },
+  {
+    "name": "Trường Tiểu học Tân Túc",
+    "lat": 10.6890905,
+    "lon": 106.5757647
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Túc",
+    "lat": 10.6894235,
+    "lon": 106.5766812
+  },
+  {
+    "name": "Trường Tiểu học Hàn Hải Nguyên",
+    "lat": 10.759197,
+    "lon": 106.645782
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Du",
+    "lat": 10.7788438,
+    "lon": 106.6619491
+  },
+  {
+    "name": "Trường Trung học phổ thông Tân Bình",
+    "lat": 10.7987761,
+    "lon": 106.6283555
+  },
+  {
+    "name": "Trường Mầm non Hoạ Mi 2",
+    "lat": 10.7573742,
+    "lon": 106.6613209
+  },
+  {
+    "name": "Trường Tiểu học Trần Hưng Đạo",
+    "lat": 10.7615566,
+    "lon": 106.689139
+  },
+  {
+    "name": "Trường Tiểu học Đề Thám",
+    "lat": 10.7586781,
+    "lon": 106.6595248
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Quý Đôn",
+    "lat": 10.7791723,
+    "lon": 106.6936402
+  },
+  {
+    "name": "Trường cấp 1 Phan Văn Hân",
+    "lat": 10.7736535,
+    "lon": 106.6869078
+  },
+  {
+    "name": "Trường Trung học cơ sở Kiến Thiết",
+    "lat": 10.7732902,
+    "lon": 106.6863427
+  },
+  {
+    "name": "Trường Trung học phổ thông Bùi Thị Xuân",
+    "lat": 10.7690548,
+    "lon": 106.6881729
+  },
+  {
+    "name": "Trường Trung học phổ thông Lê Quý Đôn",
+    "lat": 10.7796522,
+    "lon": 106.6940912
+  },
+  {
+    "name": "Trường Trung học phổ thông Hàm Nghi",
+    "lat": 10.7211554,
+    "lon": 106.6027699
+  },
+  {
+    "name": "Trường Tiểu học Lưu Hữu Phước",
+    "lat": 10.7187915,
+    "lon": 106.62845
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Công Trứ",
+    "lat": 10.7181393,
+    "lon": 106.6247274
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Đông",
+    "lat": 10.7172007,
+    "lon": 106.625935
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Lợi",
+    "lat": 10.7062909,
+    "lon": 106.628169
+  },
+  {
+    "name": "Trường Tiểu học An Phong",
+    "lat": 10.7088953,
+    "lon": 106.6204305
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Trung Ngạn",
+    "lat": 10.7106769,
+    "lon": 106.6278746
+  },
+  {
+    "name": "Trường Tiểu học An Phú Tây",
+    "lat": 10.6855338,
+    "lon": 106.6026196
+  },
+  {
+    "name": "Trường Tiểu học An Phú Tây",
+    "lat": 10.6828905,
+    "lon": 106.6142041
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Linh",
+    "lat": 10.6842568,
+    "lon": 106.6151553
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7533068,
+    "lon": 106.5973853
+  },
+  {
+    "name": "Trường Tiểu học Bình Tân",
+    "lat": 10.7518581,
+    "lon": 106.5978561
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Viết Xuân",
+    "lat": 10.8262691,
+    "lon": 106.6933743
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Trỗi",
+    "lat": 10.8172501,
+    "lon": 106.6818964
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Ơn",
+    "lat": 10.8167766,
+    "lon": 106.6814888
+  },
+  {
+    "name": "Trường Trung học phổ thông Gò Vấp",
+    "lat": 10.8161653,
+    "lon": 106.6808745
+  },
+  {
+    "name": "Trường Tiểu học Vĩnh Lộc 2",
+    "lat": 10.8310105,
+    "lon": 106.5672015
+  },
+  {
+    "name": "Trường Trung học cơ sở Đồng Đen",
+    "lat": 10.8141567,
+    "lon": 106.5776003
+  },
+  {
+    "name": "Trường Trung học cơ sở Vĩnh Lộc A",
+    "lat": 10.8150882,
+    "lon": 106.5785891
+  },
+  {
+    "name": "Trường Tiểu học Vĩnh Lộc A",
+    "lat": 10.8148734,
+    "lon": 106.5774484
+  },
+  {
+    "name": "Trường Tiểu Học Trần Quốc Toản",
+    "lat": 10.8062978,
+    "lon": 106.5730158
+  },
+  {
+    "name": "Trường Tiểu học Trí Tuệ Việt",
+    "lat": 10.8040126,
+    "lon": 106.590547
+  },
+  {
+    "name": "Trường Tiểu học Ngô Quyền",
+    "lat": 10.8035999,
+    "lon": 106.592174
+  },
+  {
+    "name": "Trường Trung học phổ thông Vĩnh Lộc",
+    "lat": 10.8098219,
+    "lon": 106.5920433
+  },
+  {
+    "name": "Trường Trung học cơ sở Huỳnh Văn Nghệ",
+    "lat": 10.8111195,
+    "lon": 106.5922992
+  },
+  {
+    "name": "Trường Tiểu học Lê Trọng Tấn",
+    "lat": 10.8067767,
+    "lon": 106.6043921
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Hưng Hòa",
+    "lat": 10.8077614,
+    "lon": 106.6044817
+  },
+  {
+    "name": "Trường Trung học phổ thông Dân Lập Trí Đức 1",
+    "lat": 10.8058614,
+    "lon": 106.611554
+  },
+  {
+    "name": "Trường Tiểu học Nhị Xuân",
+    "lat": 10.8722202,
+    "lon": 106.5708529
+  },
+  {
+    "name": "Trường Tiểu học Ngã ba Giồng",
+    "lat": 10.8626709,
+    "lon": 106.5700557
+  },
+  {
+    "name": "Trường Trung học cơ sở Xuân Thới Thượng",
+    "lat": 10.862391,
+    "lon": 106.5688526
+  },
+  {
+    "name": "Trường Tiểu học Xuân Thới Thượng",
+    "lat": 10.8579492,
+    "lon": 106.5789968
+  },
+  {
+    "name": "Trường Trung học phổ thông Phạm Văn Sáng",
+    "lat": 10.8593851,
+    "lon": 106.5792275
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Thành 2",
+    "lat": 10.9918495,
+    "lon": 106.6570036
+  },
+  {
+    "name": "Trường Tiểu học Bán trú Lê Hồng Phong",
+    "lat": 10.9907901,
+    "lon": 106.657464
+  },
+  {
+    "name": "Trường Trung học phổ thông chuyên Hùng Vương",
+    "lat": 10.9917925,
+    "lon": 106.6577451
+  },
+  {
+    "name": "Trường Tiểu học Phú Hòa 2",
+    "lat": 10.9851375,
+    "lon": 106.6866218
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Hòa",
+    "lat": 10.9834164,
+    "lon": 106.6804
+  },
+  {
+    "name": "Trường Tiểu học Phú Hòa",
+    "lat": 10.9797253,
+    "lon": 106.6763778
+  },
+  {
+    "name": "Trường Trung học cơ sở Chu Văn An",
+    "lat": 10.9846169,
+    "lon": 106.6630438
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Văn Đang",
+    "lat": 10.786781,
+    "lon": 106.6595311
+  },
+  {
+    "name": "Trường Tiểu học Bành Văn Trân",
+    "lat": 10.7880139,
+    "lon": 106.6573607
+  },
+  {
+    "name": "Trường Tiểu học Bắc Hải",
+    "lat": 10.7838552,
+    "lon": 106.6623973
+  },
+  {
+    "name": "Trường Trung học phổ thông&Trung học cơ sở Tư thục Trương Vĩnh Ký",
+    "lat": 10.7889031,
+    "lon": 106.6565287
+  },
+  {
+    "name": "Trường Tiểu học Võ Trường Toản",
+    "lat": 10.7762595,
+    "lon": 106.65934
+  },
+  {
+    "name": "Trường Tiểu Học Bình Giã",
+    "lat": 10.789127,
+    "lon": 106.6648052
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thái Bình",
+    "lat": 10.9093661,
+    "lon": 106.7257283
+  },
+  {
+    "name": "Trường Tiểu học Bình Hòa",
+    "lat": 10.9095834,
+    "lon": 106.7266377
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Bá",
+    "lat": 10.8211443,
+    "lon": 106.7755812
+  },
+  {
+    "name": "Trường Trung học phổ thông Phước Long",
+    "lat": 10.8164625,
+    "lon": 106.7757208
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Nguyễn Khuyến",
+    "lat": 11.0631883,
+    "lon": 106.6916696
+  },
+  {
+    "name": "Trường Ngô Thời Nhiệm",
+    "lat": 11.0525791,
+    "lon": 106.6895628
+  },
+  {
+    "name": "Kinderworld",
+    "lat": 11.0701536,
+    "lon": 106.6769723
+  },
+  {
+    "name": "Trường Tiểu học Lê Quý Đôn",
+    "lat": 10.9060386,
+    "lon": 106.7652456
+  },
+  {
+    "name": "Trường Tiểu học Lý Thường Kiệt",
+    "lat": 10.9084331,
+    "lon": 106.7587055
+  },
+  {
+    "name": "Trường Tiểu học Trung học Phan Chu Trinh",
+    "lat": 10.9129454,
+    "lon": 106.7646928
+  },
+  {
+    "name": "Trường Trung học cơ sở Dĩ An",
+    "lat": 10.9113375,
+    "lon": 106.7678525
+  },
+  {
+    "name": "Trường Tiểu học Dĩ An A",
+    "lat": 10.9114055,
+    "lon": 106.7693532
+  },
+  {
+    "name": "Trường Trung học phổ thông Dĩ An",
+    "lat": 10.9114409,
+    "lon": 106.7686176
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Đông Hiệp",
+    "lat": 10.9261172,
+    "lon": 106.760931
+  },
+  {
+    "name": "Trường Tiểu học Tân Bình",
+    "lat": 10.9378901,
+    "lon": 106.7668671
+  },
+  {
+    "name": "Trường Trung học An Phú",
+    "lat": 10.9464942,
+    "lon": 106.73913
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Văn Trị",
+    "lat": 10.8295307,
+    "lon": 106.6864037
+  },
+  {
+    "name": "Trường Tiểu học Lý Tự Trọng",
+    "lat": 10.9487484,
+    "lon": 106.6820552
+  },
+  {
+    "name": "Trường Trung học phổ thông Trịnh Hoài Đức",
+    "lat": 10.9502488,
+    "lon": 106.6849165
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Tự Trọng",
+    "lat": 10.9498485,
+    "lon": 106.683212
+  },
+  {
+    "name": "Trường Trung học cơ sở Trịnh Hoài Đức",
+    "lat": 10.9498642,
+    "lon": 106.6918923
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.9492164,
+    "lon": 106.6912539
+  },
+  {
+    "name": "Trường Tiểu học An Phú",
+    "lat": 10.9559045,
+    "lon": 106.7390831
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Trỗi",
+    "lat": 10.9569769,
+    "lon": 106.7390576
+  },
+  {
+    "name": "Trường Tiểu học Đức Trí",
+    "lat": 10.9497445,
+    "lon": 106.7200193
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Văn Ơn",
+    "lat": 10.9493692,
+    "lon": 106.7154474
+  },
+  {
+    "name": "Trường Tiểu học Bình Quới",
+    "lat": 10.9814999,
+    "lon": 106.7104834
+  },
+  {
+    "name": "Trường Tiểu học Bán trú Bình Chuẩn",
+    "lat": 10.9831174,
+    "lon": 106.7206362
+  },
+  {
+    "name": "Trường Tiểu học Bình Chuẩn",
+    "lat": 10.9839916,
+    "lon": 106.7203887
+  },
+  {
+    "name": "Trường Tiểu học Thuận Giao",
+    "lat": 10.9634614,
+    "lon": 106.709047
+  },
+  {
+    "name": "Trường Trung học phổ thông Thủ Đức",
+    "lat": 10.8484074,
+    "lon": 106.7616892
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Văn Việt",
+    "lat": 10.8481847,
+    "lon": 106.765205
+  },
+  {
+    "name": "Trường Tiểu học Từ Đức - Cơ sở 2",
+    "lat": 10.8470441,
+    "lon": 106.7637825
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.8456245,
+    "lon": 106.7632149
+  },
+  {
+    "name": "Trường Tiểu học Phạm Ngọc Thạch",
+    "lat": 10.7906432,
+    "lon": 106.6669968
+  },
+  {
+    "name": "Trường Trung học cơ sở Đoàn Kết",
+    "lat": 10.7583557,
+    "lon": 106.6288452
+  },
+  {
+    "name": "Trường Tiểu học Âu Cơ",
+    "lat": 10.761639,
+    "lon": 106.6309887
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoàng Diệu",
+    "lat": 10.7691171,
+    "lon": 106.6336501
+  },
+  {
+    "name": "Trường Trung cấp Phương Nam",
+    "lat": 10.7682439,
+    "lon": 106.6302915
+  },
+  {
+    "name": "Trường Trung học cơ sở Đồng Khởi",
+    "lat": 10.776717,
+    "lon": 106.6327916
+  },
+  {
+    "name": "Trường Tiểu học Hùng Vương",
+    "lat": 10.753849,
+    "lon": 106.6527184
+  },
+  {
+    "name": "Trường Tiểu học Hoàng Diệu",
+    "lat": 10.8559437,
+    "lon": 106.7732546
+  },
+  {
+    "name": "Trường Tiểu học Đỗ Tấn Phong",
+    "lat": 10.8574724,
+    "lon": 106.7763745
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Tây",
+    "lat": 10.8757182,
+    "lon": 106.7222891
+  },
+  {
+    "name": "Trường Tiểu học Bình Chiểu",
+    "lat": 10.8809257,
+    "lon": 106.7299321
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Chiểu",
+    "lat": 10.8735521,
+    "lon": 106.7335068
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Bá",
+    "lat": 10.8829933,
+    "lon": 106.7633477
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Vân",
+    "lat": 10.8755003,
+    "lon": 106.7437532
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Luông",
+    "lat": 10.7473849,
+    "lon": 106.63721
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Luông",
+    "lat": 10.7438433,
+    "lon": 106.6366645
+  },
+  {
+    "name": "Trường Trung học phổ thông Tư thục Bách Việt",
+    "lat": 10.8572499,
+    "lon": 106.7226326
+  },
+  {
+    "name": "Trường Tiểu học Đặng Thị Rành",
+    "lat": 10.8621037,
+    "lon": 106.7210794
+  },
+  {
+    "name": "La Petite École Ho Chi Minh City - French International School",
+    "lat": 10.8160432,
+    "lon": 106.7282584
+  },
+  {
+    "name": "Trường Trung học phổ thông chuyên Trần Đại Nghĩa",
+    "lat": 10.7835668,
+    "lon": 106.7377831
+  },
+  {
+    "name": "Trường Tiểu học An Khánh",
+    "lat": 10.7844878,
+    "lon": 106.7373457
+  },
+  {
+    "name": "Trường Tiểu Học Chí Linh",
+    "lat": 10.7904846,
+    "lon": 106.6683124
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Việt",
+    "lat": 10.8467543,
+    "lon": 106.787489
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Quốc Toản",
+    "lat": 10.8451816,
+    "lon": 106.7891254
+  },
+  {
+    "name": "Trường Tiểu học Võ Thị Sáu",
+    "lat": 10.7843031,
+    "lon": 106.6210751
+  },
+  {
+    "name": "Trường Tiểu học An Lạc 3",
+    "lat": 10.7388262,
+    "lon": 106.6130455
+  },
+  {
+    "name": "Trường Tiểu học An Lạc 1",
+    "lat": 10.72869,
+    "lon": 106.6100131
+  },
+  {
+    "name": "Trường Tiểu học An Lạc 2",
+    "lat": 10.7537836,
+    "lon": 106.6207957
+  },
+  {
+    "name": "Trường Trung học cơ sở An Lạc",
+    "lat": 10.7562847,
+    "lon": 106.6208264
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Khuyến",
+    "lat": 10.7696835,
+    "lon": 106.6668522
+  },
+  {
+    "name": "Trường Trung học phổ thông Vạn Hạnh",
+    "lat": 10.7721151,
+    "lon": 106.6707104
+  },
+  {
+    "name": "Trường Trung học cơ sở và Trung học phổ thông Diên Hồng",
+    "lat": 10.7705634,
+    "lon": 106.6655639
+  },
+  {
+    "name": "Trường Trung học phổ thông Phú Lâm",
+    "lat": 10.7557278,
+    "lon": 106.6307125
+  },
+  {
+    "name": "Trường Tiểu học Tân Hóa",
+    "lat": 10.763193,
+    "lon": 106.6346638
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Trị Đông A",
+    "lat": 10.764557,
+    "lon": 106.6052853
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Hữu Cảnh",
+    "lat": 10.7654801,
+    "lon": 106.6004121
+  },
+  {
+    "name": "Trường Tiểu học Bình Trị 1",
+    "lat": 10.7689879,
+    "lon": 106.6106015
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Trị Đông",
+    "lat": 10.7680934,
+    "lon": 106.6106746
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Thường Kiệt",
+    "lat": 10.7723807,
+    "lon": 106.6146624
+  },
+  {
+    "name": "Trường Quốc tế Việt Úc",
+    "lat": 10.7664798,
+    "lon": 106.6630804
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Tám",
+    "lat": 10.79225,
+    "lon": 106.6303919
+  },
+  {
+    "name": "Trường Giáo dục thường xuyên quận Tân Phú",
+    "lat": 10.7902125,
+    "lon": 106.6298563
+  },
+  {
+    "name": "Trường Tiểu Học Bình Trị 2",
+    "lat": 10.7493191,
+    "lon": 106.616933
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Tấn Bê",
+    "lat": 10.7273486,
+    "lon": 106.6143158
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Quốc Toản",
+    "lat": 10.7889975,
+    "lon": 106.6124186
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Tạo",
+    "lat": 10.761369,
+    "lon": 106.5899405
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Tân",
+    "lat": 10.7639315,
+    "lon": 106.5808114
+  },
+  {
+    "name": "Trường Trung học phổ thông Ngô Gia Tự",
+    "lat": 10.7345116,
+    "lon": 106.6377521
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình An",
+    "lat": 10.7252801,
+    "lon": 106.6368801
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thi",
+    "lat": 10.7554642,
+    "lon": 106.6438916
+  },
+  {
+    "name": "Trường Tiểu học Cần Thạnh",
+    "lat": 10.4146018,
+    "lon": 106.9724818
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Minh Xuân",
+    "lat": 10.7656579,
+    "lon": 106.5607025
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Văn Vân",
+    "lat": 10.7691475,
+    "lon": 106.5634031
+  },
+  {
+    "name": "Trường Trung học phổ thông Lê Minh Xuân",
+    "lat": 10.7682562,
+    "lon": 106.5519403
+  },
+  {
+    "name": "Trường Tiểu học Phạm Văn Hai",
+    "lat": 10.7714363,
+    "lon": 106.5510371
+  },
+  {
+    "name": "Trường Trung cấp nghề Trần Đại Nghĩa - Cơ sở 2",
+    "lat": 10.7900095,
+    "lon": 106.5151418
+  },
+  {
+    "name": "Trường Tiểu học Tân Nhựt",
+    "lat": 10.7156992,
+    "lon": 106.5512889
+  },
+  {
+    "name": "Trường Tiểu học An Hạ",
+    "lat": 10.8160628,
+    "lon": 106.5196054
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Hữu Cầu",
+    "lat": 10.8682267,
+    "lon": 106.6146736
+  },
+  {
+    "name": "Trường Trung học cơ sở Hà Huy Tập",
+    "lat": 10.8668898,
+    "lon": 106.6147653
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Quang Khải",
+    "lat": 10.8725437,
+    "lon": 106.6219117
+  },
+  {
+    "name": "Trường Tiểu học Võ Thị Sáu",
+    "lat": 10.874089,
+    "lon": 106.6335095
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thái Bình",
+    "lat": 10.8769312,
+    "lon": 106.6348047
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Chí Thanh",
+    "lat": 10.8776174,
+    "lon": 106.6352629
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Kiểu",
+    "lat": 10.7619302,
+    "lon": 106.6609735
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Thọ",
+    "lat": 10.8682938,
+    "lon": 106.6432777
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Ngôi Sao",
+    "lat": 10.7493213,
+    "lon": 106.6140692
+  },
+  {
+    "name": "Trường Tiểu học Hồ Thị Kỷ",
+    "lat": 10.7662787,
+    "lon": 106.6762998
+  },
+  {
+    "name": "Trường Tiểu học Trần Nhân Tôn",
+    "lat": 10.7626298,
+    "lon": 106.6734181
+  },
+  {
+    "name": "Trường Tiểu học Trương Định",
+    "lat": 10.7642016,
+    "lon": 106.6726289
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn An Ninh",
+    "lat": 10.7616112,
+    "lon": 106.6740817
+  },
+  {
+    "name": "Trường Trung học cơ sở và Trung học phổ thông Sương Nguyệt Anh",
+    "lat": 10.7620842,
+    "lon": 106.6712244
+  },
+  {
+    "name": "Trường Phổ thông Đặc biệt Nguyễn Đình Chiểu",
+    "lat": 10.7606187,
+    "lon": 106.6701594
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoàng Văn Thụ",
+    "lat": 10.7632091,
+    "lon": 106.6687204
+  },
+  {
+    "name": "Trường Trung học cơ sở Lạc Hồng",
+    "lat": 10.7695342,
+    "lon": 106.6687036
+  },
+  {
+    "name": "Trường Tiểu học Thiên Hộ Dương",
+    "lat": 10.7767452,
+    "lon": 106.6646869
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7476744,
+    "lon": 106.6219809
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Phú",
+    "lat": 10.7833411,
+    "lon": 106.6618959
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Huệ",
+    "lat": 10.7937708,
+    "lon": 106.6297038
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Hưng Đạo",
+    "lat": 10.8460731,
+    "lon": 106.6825006
+  },
+  {
+    "name": "Trường Tiểu học Tân Phú Trung",
+    "lat": 10.9460439,
+    "lon": 106.5348402
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Phú Trung",
+    "lat": 10.9416799,
+    "lon": 106.5408021
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn An Khương",
+    "lat": 10.888255,
+    "lon": 106.5863041
+  },
+  {
+    "name": "Trường Trung học phổ thông Lý Thường Kiệt",
+    "lat": 10.8899528,
+    "lon": 106.6010492
+  },
+  {
+    "name": "Trường Tiểu học Thới Tam",
+    "lat": 10.889972,
+    "lon": 106.6015821
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Công Hớn",
+    "lat": 10.8406933,
+    "lon": 106.5992863
+  },
+  {
+    "name": "Trường Tiểu học Lâm Văn Bền",
+    "lat": 10.6919643,
+    "lon": 106.7417532
+  },
+  {
+    "name": "Bạch Đăng",
+    "lat": 10.7851391,
+    "lon": 106.6611439
+  },
+  {
+    "name": "Trường Tiểu Học Chi Lăng",
+    "lat": 10.7846384,
+    "lon": 106.6581227
+  },
+  {
+    "name": "Trường Tiểu học Trương Định",
+    "lat": 10.8227063,
+    "lon": 106.6239195
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trung Trực",
+    "lat": 10.8757303,
+    "lon": 106.6554304
+  },
+  {
+    "name": "Trường Tiểu Học Hoàng Hoa Thám",
+    "lat": 10.9040764,
+    "lon": 106.6373248
+  },
+  {
+    "name": "Trường tiểu học Trần Văn Danh",
+    "lat": 10.9073161,
+    "lon": 106.6373507
+  },
+  {
+    "name": "Trường tiểu học Đoàn Thị Điểm",
+    "lat": 10.8023164,
+    "lon": 106.6304328
+  },
+  {
+    "name": "Trường Trung học phổ thông Trường Chinh",
+    "lat": 10.8413385,
+    "lon": 106.6252977
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Bội Châu",
+    "lat": 10.8401898,
+    "lon": 106.6288686
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Hải",
+    "lat": 10.4156132,
+    "lon": 107.2832597
+  },
+  {
+    "name": "Trường Tiểu học Phước Hải 3",
+    "lat": 10.4247228,
+    "lon": 107.2887817
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Hải 2",
+    "lat": 10.4280288,
+    "lon": 107.2876069
+  },
+  {
+    "name": "Trường Tiểu học Bình Giã",
+    "lat": 10.7925815,
+    "lon": 106.6636638
+  },
+  {
+    "name": "Trường Trung học cơ sở Hai Bà Trưng",
+    "lat": 10.788528,
+    "lon": 106.6904004
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7460987,
+    "lon": 106.6738645
+  },
+  {
+    "name": "Trường Trung học cơ sở Đặng Tấn Tài",
+    "lat": 10.8225696,
+    "lon": 106.7655078
+  },
+  {
+    "name": "Trường Tiểu học Tân Hòa",
+    "lat": 10.5145243,
+    "lon": 107.0864634
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.5211086,
+    "lon": 107.0929067
+  },
+  {
+    "name": "Trường Trung học cơ sở Long Tân",
+    "lat": 10.5342022,
+    "lon": 107.2718824
+  },
+  {
+    "name": "Trường Trung học phổ thông Long Tân",
+    "lat": 10.5308513,
+    "lon": 107.2718134
+  },
+  {
+    "name": "Trường Tiểu học Long Tân",
+    "lat": 10.5400154,
+    "lon": 107.2645299
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Hội",
+    "lat": 10.451144,
+    "lon": 107.2912228
+  },
+  {
+    "name": "Trường Tiểu học Phước Lợi",
+    "lat": 10.4673397,
+    "lon": 107.2881326
+  },
+  {
+    "name": "Trường Tiểu học Hòa Long",
+    "lat": 10.5259878,
+    "lon": 107.2064768
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Minh Khanh",
+    "lat": 10.5197616,
+    "lon": 107.199662
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thanh Đằng",
+    "lat": 10.5205356,
+    "lon": 107.2075885
+  },
+  {
+    "name": "Trường Tiểu học Lý Tự Trọng",
+    "lat": 10.4114999,
+    "lon": 107.2122583
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Minh Khai",
+    "lat": 10.412193,
+    "lon": 107.1949211
+  },
+  {
+    "name": "Trường Trung học phổ thông Long Hải Phước Tỉnh",
+    "lat": 10.4116456,
+    "lon": 107.2226096
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Huệ",
+    "lat": 10.4221085,
+    "lon": 107.2172875
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Tân",
+    "lat": 10.5479915,
+    "lon": 107.3903939
+  },
+  {
+    "name": "Trường Tiểu học Phước Tân",
+    "lat": 10.5490403,
+    "lon": 107.3918322
+  },
+  {
+    "name": "Trường Trung học cơ sở Chu Văn An",
+    "lat": 10.5732063,
+    "lon": 107.3878115
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Toản",
+    "lat": 10.5732037,
+    "lon": 107.388405
+  },
+  {
+    "name": "Trường Trung học cơ sở Chu Văn An",
+    "lat": 10.6657335,
+    "lon": 107.1450106
+  },
+  {
+    "name": "Trường Tiểu học Sông Cầu",
+    "lat": 10.5674148,
+    "lon": 107.2115602
+  },
+  {
+    "name": "Trường Tiểu học Nghĩa Thành",
+    "lat": 10.5787617,
+    "lon": 107.2077763
+  },
+  {
+    "name": "Trường Tiểu học Đinh Tiên Hoàng",
+    "lat": 10.5938856,
+    "lon": 107.2635032
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Trường Toản",
+    "lat": 10.5943397,
+    "lon": 107.273402
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Trỗi",
+    "lat": 10.6127597,
+    "lon": 107.0639187
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Huệ",
+    "lat": 10.6395403,
+    "lon": 107.0486475
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Bội Châu",
+    "lat": 10.6417796,
+    "lon": 107.0491362
+  },
+  {
+    "name": "Trường Tiểu học Hồ Văn Cường",
+    "lat": 10.7744343,
+    "lon": 106.6433693
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Gia Thiều",
+    "lat": 10.4109192,
+    "lon": 107.1497649
+  },
+  {
+    "name": "Trường tiểu học Nguyễn Văn Trỗi",
+    "lat": 10.7901193,
+    "lon": 106.7772951
+  },
+  {
+    "name": "Trường Tiểu học Long Điền",
+    "lat": 10.4825079,
+    "lon": 107.2062107
+  },
+  {
+    "name": "Trung tâm Giáo dục thường xuyên huyện Long Điền",
+    "lat": 10.4757037,
+    "lon": 107.2163953
+  },
+  {
+    "name": "Trường Tiểu học Phước Bửu",
+    "lat": 10.5341014,
+    "lon": 107.3988045
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Minh Thạnh",
+    "lat": 10.5242533,
+    "lon": 107.405616
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Hưng",
+    "lat": 10.5257644,
+    "lon": 107.1752961
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Minh Khai",
+    "lat": 10.6540826,
+    "lon": 107.2427043
+  },
+  {
+    "name": "Trung tâm Giáo dục thường xuyên huyện Châu Đức",
+    "lat": 10.6510103,
+    "lon": 107.2437945
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Du",
+    "lat": 10.6448171,
+    "lon": 107.239873
+  },
+  {
+    "name": "Trường Trung học cơ sở Hà Huy Tập",
+    "lat": 10.6443248,
+    "lon": 107.292807
+  },
+  {
+    "name": "Trường Tiểu học Chu Văn An",
+    "lat": 10.644676,
+    "lon": 107.2910589
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trường Tộ",
+    "lat": 10.6578989,
+    "lon": 107.2648471
+  },
+  {
+    "name": "Trường Tiểu học Phú Xuân",
+    "lat": 10.6627721,
+    "lon": 107.2498836
+  },
+  {
+    "name": "Trường Trung học phổ thông Dân tộc Nội trú tỉnh Bà Rịa-Vũng Tàu",
+    "lat": 10.6797439,
+    "lon": 107.2488691
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Đình Phùng",
+    "lat": 10.6810969,
+    "lon": 107.244986
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Đình Chiểu 1",
+    "lat": 10.6631865,
+    "lon": 107.1809106
+  },
+  {
+    "name": "Trường Trung học cơ sở Cao Bá Quát",
+    "lat": 10.6593519,
+    "lon": 107.1731798
+  },
+  {
+    "name": "Trường Trung học phổ thông Hòa Bình",
+    "lat": 10.6154072,
+    "lon": 107.3769312
+  },
+  {
+    "name": "Trường Tiểu học Hòa Bình",
+    "lat": 10.6162667,
+    "lon": 107.3782676
+  },
+  {
+    "name": "Trường Trung học cơ sở Quang Trung",
+    "lat": 10.6290332,
+    "lon": 107.3815761
+  },
+  {
+    "name": "Trường Tiểu học Võ Nguyên Giáp",
+    "lat": 10.6297286,
+    "lon": 107.3812723
+  },
+  {
+    "name": "Trường Tiểu học Châu Pha B",
+    "lat": 10.5984657,
+    "lon": 107.1484157
+  },
+  {
+    "name": "Trường Trung học phổ thông Hòa Hội",
+    "lat": 10.628226,
+    "lon": 107.4504357
+  },
+  {
+    "name": "Trường Trung học cơ sở Hòa Hội",
+    "lat": 10.6291671,
+    "lon": 107.4497961
+  },
+  {
+    "name": "Trường Tiểu học Chu Văn An",
+    "lat": 10.4032928,
+    "lon": 107.227742
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi",
+    "lat": 10.4254476,
+    "lon": 107.2252643
+  },
+  {
+    "name": "Trường Tiểu học Hoàng Văn Thụ",
+    "lat": 10.4255861,
+    "lon": 107.2266289
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Tám",
+    "lat": 10.6416927,
+    "lon": 107.3104204
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Văn Cừ",
+    "lat": 10.6445506,
+    "lon": 107.3109012
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Lợi",
+    "lat": 10.6448198,
+    "lon": 107.3087608
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Lâm",
+    "lat": 10.7194794,
+    "lon": 107.4038317
+  },
+  {
+    "name": "Trường Tiểu học Hòa Hiệp",
+    "lat": 10.6908608,
+    "lon": 107.5153144
+  },
+  {
+    "name": "Trường Tiểu học Hòa Hội",
+    "lat": 10.5990578,
+    "lon": 107.4361054
+  },
+  {
+    "name": "Trường Tiểu học Trần Phú",
+    "lat": 10.5856919,
+    "lon": 107.3298477
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trung Trực",
+    "lat": 10.5866761,
+    "lon": 107.3309682
+  },
+  {
+    "name": "Trường Tiểu học Lê Quý Đôn",
+    "lat": 10.7286208,
+    "lon": 107.2268454
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Đại Nghĩa",
+    "lat": 10.7296195,
+    "lon": 107.2371371
+  },
+  {
+    "name": "Trường tiểu học Láng Sim",
+    "lat": 10.5394669,
+    "lon": 107.4105795
+  },
+  {
+    "name": "Trường Mầm non Phú Mỹ",
+    "lat": 10.5849478,
+    "lon": 107.0612673
+  },
+  {
+    "name": "Trường Nuôi dạy trẻ Khiếm thị Hữu nghị",
+    "lat": 10.597814,
+    "lon": 107.060338
+  },
+  {
+    "name": "Trường Tiểu học Phan Bội Châu",
+    "lat": 10.5048836,
+    "lon": 107.1476611
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Phước",
+    "lat": 10.5671683,
+    "lon": 107.0612392
+  },
+  {
+    "name": "Trường Tiểu học Bàu Lâm",
+    "lat": 10.6898902,
+    "lon": 107.390198
+  },
+  {
+    "name": "Trường Trung học cơ sở Hòa Hưng",
+    "lat": 10.6544214,
+    "lon": 107.3802953
+  },
+  {
+    "name": "Trường Tiểu học Hòa Hưng",
+    "lat": 10.6550224,
+    "lon": 107.3802906
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Văn Kiệt",
+    "lat": 10.3734269,
+    "lon": 107.0576698
+  },
+  {
+    "name": "Trường Tiểu học Võ Nguyên Giáp",
+    "lat": 10.4268899,
+    "lon": 107.162565
+  },
+  {
+    "name": "Trường Tiểu học Sơn Cang",
+    "lat": 10.80851,
+    "lon": 106.6461123
+  },
+  {
+    "name": "Trường Trung học cơ sở Đống Đa",
+    "lat": 10.8047761,
+    "lon": 106.7179223
+  },
+  {
+    "name": "Trường Trung học phổ thông Gia Định",
+    "lat": 10.8046814,
+    "lon": 106.7186359
+  },
+  {
+    "name": "Trướng Tiểu học Tân Kiên",
+    "lat": 10.7138132,
+    "lon": 106.5893233
+  },
+  {
+    "name": "Trường Tiểu học Phong Phú 2",
+    "lat": 10.6914092,
+    "lon": 106.6463317
+  },
+  {
+    "name": "Trường Trung học cơ sở Xuyên Mộc",
+    "lat": 10.5643951,
+    "lon": 107.4223155
+  },
+  {
+    "name": "Trường Trung học phổ thông Bưng Riềng",
+    "lat": 10.5527313,
+    "lon": 107.5013105
+  },
+  {
+    "name": "Trường Tiểu học Bưng Riềng",
+    "lat": 10.5516402,
+    "lon": 107.4851583
+  },
+  {
+    "name": "Trường Tiểu học Bông Trang",
+    "lat": 10.5534194,
+    "lon": 107.4550221
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Thúc Kháng",
+    "lat": 10.715919,
+    "lon": 107.29216
+  },
+  {
+    "name": "Trường Trung học cơ sở Quảng Thành",
+    "lat": 10.6998555,
+    "lon": 107.2792921
+  },
+  {
+    "name": "Trường Tiểu học Quảng Thành",
+    "lat": 10.6971823,
+    "lon": 107.2781877
+  },
+  {
+    "name": "Trường Tiểu học Bình Châu",
+    "lat": 10.5604308,
+    "lon": 107.5404587
+  },
+  {
+    "name": "Trường Tiểu học Lê Minh Châu",
+    "lat": 10.5574597,
+    "lon": 107.5490887
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Châu",
+    "lat": 10.5606371,
+    "lon": 107.5474553
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.6594007,
+    "lon": 107.4413176
+  },
+  {
+    "name": "Trường Tiểu học Tạ Uyên",
+    "lat": 10.8921897,
+    "lon": 106.8306631
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Thắng B",
+    "lat": 10.897873,
+    "lon": 106.8177073
+  },
+  {
+    "name": "Trường Tiểu học Long Bình",
+    "lat": 10.8517192,
+    "lon": 106.8361161
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Văn Tăng",
+    "lat": 10.8516765,
+    "lon": 106.8377469
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.8986532,
+    "lon": 106.810073
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình An",
+    "lat": 10.8994861,
+    "lon": 106.808148
+  },
+  {
+    "name": "Trường Tiểu học Đoàn Thị Điểm",
+    "lat": 10.9038939,
+    "lon": 106.8046651
+  },
+  {
+    "name": "Trường Tiểu học Dĩ An B",
+    "lat": 10.9112124,
+    "lon": 106.7703536
+  },
+  {
+    "name": "Truường Tiểu học Tân Đông Hiệp",
+    "lat": 10.9189923,
+    "lon": 106.7688811
+  },
+  {
+    "name": "Trường Tiểu học Dĩ An C",
+    "lat": 10.9075152,
+    "lon": 106.7537152
+  },
+  {
+    "name": "Trường Trung học cơ sở Long Trường",
+    "lat": 10.8015886,
+    "lon": 106.8111976
+  },
+  {
+    "name": "Trường Tiểu học Long Sơn 2",
+    "lat": 10.4583715,
+    "lon": 107.0975391
+  },
+  {
+    "name": "Trường Tiểu học Long Sơn 2",
+    "lat": 10.4664452,
+    "lon": 107.0922042
+  },
+  {
+    "name": "Trường Trung học phổ thông Lê Trọng Tấn",
+    "lat": 10.8069964,
+    "lon": 106.6178461
+  },
+  {
+    "name": "Trường Trung học cơ sở Tôn Thất Tùng",
+    "lat": 10.8062557,
+    "lon": 106.6179379
+  },
+  {
+    "name": "Trường Tiểu học Tân Vĩnh Hiệp A",
+    "lat": 11.0165372,
+    "lon": 106.7197564
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Phước Khánh",
+    "lat": 10.997572,
+    "lon": 106.7302579
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Quốc Phú",
+    "lat": 11.0089368,
+    "lon": 106.7150371
+  },
+  {
+    "name": "Trường Trung học phổ thông Tân Phước Khánh",
+    "lat": 11.003729,
+    "lon": 106.7220638
+  },
+  {
+    "name": "Trường Tiểu học Tân Phước Khánh A",
+    "lat": 11.0038896,
+    "lon": 106.7209969
+  },
+  {
+    "name": "Trường Tiểu học Phú Long",
+    "lat": 10.8890238,
+    "lon": 106.7000771
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Long",
+    "lat": 10.900574,
+    "lon": 106.7040581
+  },
+  {
+    "name": "Trường Trung học cơ sở Mỹ Phước",
+    "lat": 11.1461216,
+    "lon": 106.6114965
+  },
+  {
+    "name": "Trường Trung học phổ thông Bến Cát",
+    "lat": 11.1533032,
+    "lon": 106.6092521
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Quý Đôn",
+    "lat": 11.150646,
+    "lon": 106.5988746
+  },
+  {
+    "name": "Trường Trung học phổ thông Bến Cát",
+    "lat": 11.1552716,
+    "lon": 106.5939421
+  },
+  {
+    "name": "Trường Trung Tiểu học Phù Đổng",
+    "lat": 11.1503825,
+    "lon": 106.5925366
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Tuấn",
+    "lat": 11.1514657,
+    "lon": 106.5920833
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.694908,
+    "lon": 106.60778
+  },
+  {
+    "name": "Anh Văn Hội Việt Mỹ VUS",
+    "lat": 10.8328707,
+    "lon": 106.6212628
+  },
+  {
+    "name": "Trường Tiểu học Phú Lợi",
+    "lat": 10.9865814,
+    "lon": 106.6732965
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Viết Xuân",
+    "lat": 10.9862007,
+    "lon": 106.6711266
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Thành",
+    "lat": 11.0028144,
+    "lon": 106.6615806
+  },
+  {
+    "name": "Trường Trung - Tiểu học Petrus Ký",
+    "lat": 11.0041437,
+    "lon": 106.6686295
+  },
+  {
+    "name": "Trường Tiểu học Phước Vĩnh B",
+    "lat": 11.2991662,
+    "lon": 106.8044833
+  },
+  {
+    "name": "Trường Tiểu học Phước Vĩnh A",
+    "lat": 11.292872,
+    "lon": 106.793318
+  },
+  {
+    "name": "Trường Trung học phổ thông Phước Vĩnh",
+    "lat": 11.2874536,
+    "lon": 106.7936835
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Hưng Đạo",
+    "lat": 11.2964629,
+    "lon": 106.7936238
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.5454429,
+    "lon": 107.5424958
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Nguyễn Thị Minh Khai",
+    "lat": 10.3926818,
+    "lon": 107.1161641
+  },
+  {
+    "name": "Trường Tiểu học Chí Linh",
+    "lat": 10.3847978,
+    "lon": 107.1084293
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Chí Thanh",
+    "lat": 10.8063275,
+    "lon": 106.6461194
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Văn Tần - CS1",
+    "lat": 10.7893889,
+    "lon": 106.646869
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Trỗi",
+    "lat": 10.7909674,
+    "lon": 106.6518097
+  },
+  {
+    "name": "Trung Tâm Giáo Dục Trẻ Khuyết Tật Quận 4",
+    "lat": 10.7558678,
+    "lon": 106.6936525
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Huệ 1",
+    "lat": 10.755597,
+    "lon": 106.6933508
+  },
+  {
+    "name": "Trường Tiểu học Bán trú Đống Đa",
+    "lat": 10.7537416,
+    "lon": 106.7058482
+  },
+  {
+    "name": "Trường Trung học cơ sở Quang Trung",
+    "lat": 10.7548102,
+    "lon": 106.6978093
+  },
+  {
+    "name": "Trường Trung học cơ sở Vân Đồn",
+    "lat": 10.7614769,
+    "lon": 106.7087345
+  },
+  {
+    "name": "Trường Tiểu học Bến Cảng",
+    "lat": 10.7609591,
+    "lon": 106.7098115
+  },
+  {
+    "name": "Trường Tiểu học Xóm Chiếu",
+    "lat": 10.7617209,
+    "lon": 106.7081173
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thái Bình",
+    "lat": 10.7543213,
+    "lon": 106.7171346
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.5605639,
+    "lon": 106.7611295
+  },
+  {
+    "name": "Trường Mầm Non Doi Lầu",
+    "lat": 10.558784,
+    "lon": 106.7592868
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Huệ",
+    "lat": 10.7343785,
+    "lon": 107.1819203
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Đình Chiểu",
+    "lat": 10.6710921,
+    "lon": 107.1707015
+  },
+  {
+    "name": "Trường Trung học cơ sở Cao Bá Quát",
+    "lat": 10.6713478,
+    "lon": 107.1715323
+  },
+  {
+    "name": "Trường Tiểu học Phan Chu Trinh",
+    "lat": 10.7403168,
+    "lon": 107.2016351
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.3946766,
+    "lon": 107.2321522
+  },
+  {
+    "name": "Trường Trung học cơ sở Hùng Vương",
+    "lat": 10.3876781,
+    "lon": 107.2371056
+  },
+  {
+    "name": "Trường tiểu học Giồng Ông Tố",
+    "lat": 10.7854643,
+    "lon": 106.7608644
+  },
+  {
+    "name": "Trường tiểu học Thạnh Mỹ Lợi",
+    "lat": 10.7757566,
+    "lon": 106.7661993
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Vĩnh Nghiệp",
+    "lat": 10.834595,
+    "lon": 106.6190391
+  },
+  {
+    "name": "Trường Tiểu học Phan Huy Ích",
+    "lat": 10.8305726,
+    "lon": 106.6324769
+  },
+  {
+    "name": "Trường Tiểu Học Phan Huy Ích",
+    "lat": 10.8305116,
+    "lon": 106.6326402
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7533512,
+    "lon": 106.6027577
+  },
+  {
+    "name": "University of Green",
+    "lat": 10.7441909,
+    "lon": 106.6442522
+  },
+  {
+    "name": "Trường Tiểu Học Lê Văn Thọ",
+    "lat": 10.8525524,
+    "lon": 106.6597467
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Thập",
+    "lat": 10.737744,
+    "lon": 106.7123882
+  },
+  {
+    "name": "Trường Trung học cơ sở&Trung học phổ thông Duy Tân",
+    "lat": 10.7836333,
+    "lon": 106.6627508
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Phú",
+    "lat": 10.7223605,
+    "lon": 107.2380993
+  },
+  {
+    "name": "Trường Tiểu học Lê Hồng Phong",
+    "lat": 10.6938872,
+    "lon": 107.225678
+  },
+  {
+    "name": "Trường Tiểu học Bình Ba",
+    "lat": 10.6198926,
+    "lon": 107.23948
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Hưng Đạo",
+    "lat": 10.6161266,
+    "lon": 107.2370918
+  },
+  {
+    "name": "Trường Tiểu học Suối Nghệ",
+    "lat": 10.5919827,
+    "lon": 107.2045558
+  },
+  {
+    "name": "Trường Tiểu học Bình Giã",
+    "lat": 10.6466939,
+    "lon": 107.2546995
+  },
+  {
+    "name": "Trường Tiểu học Tân Bình",
+    "lat": 10.6432809,
+    "lon": 107.3517988
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Thường Kiệt",
+    "lat": 10.6445529,
+    "lon": 107.3393729
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.6434483,
+    "lon": 107.3361448
+  },
+  {
+    "name": "Điểm trường Tiểu học Võ Thị Sáu",
+    "lat": 10.4991769,
+    "lon": 107.3132883
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Hiền",
+    "lat": 10.792514,
+    "lon": 106.7365032
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Quốc Toản",
+    "lat": 10.7929942,
+    "lon": 106.7370801
+  },
+  {
+    "name": "Trường Tiểu học Long Mỹ",
+    "lat": 10.4401741,
+    "lon": 107.274792
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bỉnh Khiêm",
+    "lat": 10.3996878,
+    "lon": 107.2339614
+  },
+  {
+    "name": "Trường Trung học cơ sở Lộc An",
+    "lat": 10.4584193,
+    "lon": 107.3284485
+  },
+  {
+    "name": "Trường Tiểu học Gò Cát",
+    "lat": 10.5162866,
+    "lon": 107.3769426
+  },
+  {
+    "name": "Trường Tiểu học Hồ Tràm",
+    "lat": 10.4769753,
+    "lon": 107.4350533
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Thuận",
+    "lat": 10.5129459,
+    "lon": 107.4024342
+  },
+  {
+    "name": "Trường Trung học cơ sở Dương Văn Mạnh",
+    "lat": 10.5241509,
+    "lon": 107.2231259
+  },
+  {
+    "name": "Trường Tiểu học Long Phước",
+    "lat": 10.5246574,
+    "lon": 107.2223434
+  },
+  {
+    "name": "TT Đào tạo sát hạch lái xe",
+    "lat": 10.4557428,
+    "lon": 107.1736184
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Linh",
+    "lat": 10.3610088,
+    "lon": 107.0889899
+  },
+  {
+    "name": "Trường Tiểu học Long Sơn 1",
+    "lat": 10.4664311,
+    "lon": 107.0746757
+  },
+  {
+    "name": "Trường Trung học cơ sở Lương Thế Vinh",
+    "lat": 10.4022852,
+    "lon": 107.130808
+  },
+  {
+    "name": "Trường Trung học nghề Bà Rịa - Vũng Tàu",
+    "lat": 10.5036691,
+    "lon": 107.1740948
+  },
+  {
+    "name": "Trường Tiểu học Châu Pha A",
+    "lat": 10.572321,
+    "lon": 107.1590117
+  },
+  {
+    "name": "Trường Tiểu học Tóc Tiên",
+    "lat": 10.590269,
+    "lon": 107.1316257
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.6089304,
+    "lon": 107.1009426
+  },
+  {
+    "name": "Trường Trung học phổ thông Hắc Dịch",
+    "lat": 10.6398297,
+    "lon": 107.1231875
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Văn Kiệt",
+    "lat": 10.6019328,
+    "lon": 107.0714872
+  },
+  {
+    "name": "Trường Tiểu học Phú Mỹ",
+    "lat": 10.6060172,
+    "lon": 107.0512372
+  },
+  {
+    "name": "Trường Tiểu học Lê Lợi",
+    "lat": 10.5961152,
+    "lon": 107.0518402
+  },
+  {
+    "name": "Trường Tiểu học Lê Lợi",
+    "lat": 10.5992709,
+    "lon": 107.0496203
+  },
+  {
+    "name": "Trường Tiểu học Phan Đình Phùng",
+    "lat": 10.6677552,
+    "lon": 107.1472999
+  },
+  {
+    "name": "Trường Trung học cơ sở Bàu Lâm",
+    "lat": 10.6805335,
+    "lon": 107.3846801
+  },
+  {
+    "name": "Trường Tiểu học Thống Nhất",
+    "lat": 10.7219092,
+    "lon": 107.4052413
+  },
+  {
+    "name": "Trường Tiểu học Ngô Quyền",
+    "lat": 10.7068865,
+    "lon": 107.3943823
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.6277864,
+    "lon": 107.3703235
+  },
+  {
+    "name": "TT Giáo dục Thường xuyên Xuyên Mộc",
+    "lat": 10.5352076,
+    "lon": 107.4136412
+  },
+  {
+    "name": "Trường Trung học cơ sở Bông Trang",
+    "lat": 10.5482189,
+    "lon": 107.4645817
+  },
+  {
+    "name": "Trường Tiểu học Trần Phú",
+    "lat": 10.6922419,
+    "lon": 107.5032103
+  },
+  {
+    "name": "Trường Trung học cơ sở Hoà Hiệp",
+    "lat": 10.6873652,
+    "lon": 107.4965711
+  },
+  {
+    "name": "Trường Tiểu học Trần Đại Nghĩa",
+    "lat": 10.6870707,
+    "lon": 107.495739
+  },
+  {
+    "name": "Trường Tiểu học Thanh Bình",
+    "lat": 10.5540082,
+    "lon": 107.5422206
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Định",
+    "lat": 10.5822698,
+    "lon": 107.5599859
+  },
+  {
+    "name": "Trường Quốc tế Việt Nam - Phần Lan",
+    "lat": 10.7324307,
+    "lon": 106.6949655
+  },
+  {
+    "name": "Trường Tiểu học Thạnh Mỹ Tây",
+    "lat": 10.7899733,
+    "lon": 106.7093021
+  },
+  {
+    "name": "Trung tâm Giáo dục Thường xuyên Huyện Côn Đảo",
+    "lat": 8.683486,
+    "lon": 106.6076188
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Hồng Phong",
+    "lat": 8.6883717,
+    "lon": 106.6126169
+  },
+  {
+    "name": "Trường Trung học phổ thông Võ Thị Sáu",
+    "lat": 8.6859874,
+    "lon": 106.6056184
+  },
+  {
+    "name": "Trường Tiểu học Cao Văn Ngọc",
+    "lat": 8.6860971,
+    "lon": 106.6066939
+  },
+  {
+    "name": "Trường Trung học phổ thông Tây Nam",
+    "lat": 11.076051,
+    "lon": 106.5685342
+  },
+  {
+    "name": "An Tây Primary School",
+    "lat": 11.0846329,
+    "lon": 106.552155
+  },
+  {
+    "name": "Trường Tiểu học Cần Thạnh 2",
+    "lat": 10.4081331,
+    "lon": 106.9492824
+  },
+  {
+    "name": "Trường Trung học cơ sở Cần Thạnh",
+    "lat": 10.4077446,
+    "lon": 106.9479681
+  },
+  {
+    "name": "Trường Chuyên biệt Cần Thạnh",
+    "lat": 10.4125564,
+    "lon": 106.9721884
+  },
+  {
+    "name": "Trường Trung học phổ thông Cần Thạnh",
+    "lat": 10.4035964,
+    "lon": 106.9495118
+  },
+  {
+    "name": "Trường Tiểu học Hoà Hiệp",
+    "lat": 10.4034676,
+    "lon": 106.9299303
+  },
+  {
+    "name": "Trung tâm Giáo dục Thường xuyên Huyện Cần Giờ",
+    "lat": 10.4088302,
+    "lon": 106.9516737
+  },
+  {
+    "name": "Trường Tiểu học Long Sơn 2 (cơ sở Gò Găng)",
+    "lat": 10.4380524,
+    "lon": 107.1384163
+  },
+  {
+    "name": "Vinschool Golden River",
+    "lat": 10.7861314,
+    "lon": 106.7116008
+  },
+  {
+    "name": "Trường Trung học phổ thông Giồng Ông Tố",
+    "lat": 10.7860545,
+    "lon": 106.7554195
+  },
+  {
+    "name": "Школа Сп Вьетсовпетро",
+    "lat": 10.3600436,
+    "lon": 107.0815326
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Hưng",
+    "lat": 10.5135563,
+    "lon": 107.1789412
+  },
+  {
+    "name": "Trường Tiểu học Song ngữ Vũng Tàu",
+    "lat": 10.3681647,
+    "lon": 107.0896776
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.7741636,
+    "lon": 106.7581307
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Khuyến BRVT",
+    "lat": 10.4104177,
+    "lon": 107.1489531
+  },
+  {
+    "name": "Trường Tiểu học Sao Mai",
+    "lat": 10.3852957,
+    "lon": 107.059707
+  },
+  {
+    "name": "Trường Tiểu học Hoà Bình",
+    "lat": 10.3810754,
+    "lon": 107.0662388
+  },
+  {
+    "name": "Trường Tiểu học Bình Minh",
+    "lat": 10.3957229,
+    "lon": 107.1135345
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú Mỹ",
+    "lat": 11.0071625,
+    "lon": 106.6825885
+  },
+  {
+    "name": "Trường Tiểu học Phước Tỉnh",
+    "lat": 10.4161053,
+    "lon": 107.1916663
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Định",
+    "lat": 10.406694,
+    "lon": 107.1961174
+  },
+  {
+    "name": "Trường tiểu học Phú Lợi 2",
+    "lat": 10.9890391,
+    "lon": 106.6884548
+  },
+  {
+    "name": "Trường tiểu học - Trung học cơ sở Pétrus Ký",
+    "lat": 10.993379,
+    "lon": 106.6514167
+  },
+  {
+    "name": "Everest English School",
+    "lat": 10.6455159,
+    "lon": 107.1211498
+  },
+  {
+    "name": "Trường Trung học cơ sở và Trung học phổ thông Trần Đại Nghĩa",
+    "lat": 10.7793284,
+    "lon": 106.7012577
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thái Bình",
+    "lat": 10.7685976,
+    "lon": 106.6995998
+  },
+  {
+    "name": "Trường Tiểu học Khai Minh",
+    "lat": 10.7702636,
+    "lon": 106.7000512
+  },
+  {
+    "name": "Trường Tiểu Học Hoà Bình",
+    "lat": 10.7715381,
+    "lon": 106.7028227
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Trường Toản",
+    "lat": 10.7861813,
+    "lon": 106.7054572
+  },
+  {
+    "name": "Trường Trung học phổ thông Ernst Thälmann",
+    "lat": 10.7689158,
+    "lon": 106.6955204
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Huệ 3",
+    "lat": 10.755154,
+    "lon": 106.6989445
+  },
+  {
+    "name": "Trường Trung học cơ sở Minh Đức",
+    "lat": 10.7663405,
+    "lon": 106.6957688
+  },
+  {
+    "name": "Trường Trung học cơ sở Đồng Khởi",
+    "lat": 10.7657756,
+    "lon": 106.6971213
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.7628258,
+    "lon": 106.6941561
+  },
+  {
+    "name": "Trường Trung học phổ thông Lương Thế Vinh",
+    "lat": 10.763297,
+    "lon": 106.6938167
+  },
+  {
+    "name": "Trường Trung học cơ sở Lương Thế Vinh",
+    "lat": 10.7848771,
+    "lon": 106.6691032
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Thành",
+    "lat": 11.1315767,
+    "lon": 106.8419316
+  },
+  {
+    "name": "Trường Tiểu học Đồng Hoà",
+    "lat": 10.3827755,
+    "lon": 106.8863712
+  },
+  {
+    "name": "Trường Trung học cơ sở Long Hoà",
+    "lat": 10.3905109,
+    "lon": 106.9109431
+  },
+  {
+    "name": "Trường Tiểu học Long Thạnh",
+    "lat": 10.389881,
+    "lon": 106.910082
+  },
+  {
+    "name": "Trường Tiểu học Đặng Thùy Trâm",
+    "lat": 10.7517712,
+    "lon": 106.7178761
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.6249126,
+    "lon": 107.431838
+  },
+  {
+    "name": "Trường Tiểu Học Lương Thế Vinh",
+    "lat": 10.6981187,
+    "lon": 106.5859985
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Đình Chiểu",
+    "lat": 10.8032422,
+    "lon": 106.6980207
+  },
+  {
+    "name": "Trường Trung học cơ sở Trương Công Định",
+    "lat": 10.8021708,
+    "lon": 106.6961556
+  },
+  {
+    "name": "Trường Trung học phổ thông Võ Thị Sáu",
+    "lat": 10.7979493,
+    "lon": 106.6957271
+  },
+  {
+    "name": "Trường Trung học cơ sở Hà Huy Tập",
+    "lat": 10.8023941,
+    "lon": 106.6940557
+  },
+  {
+    "name": "Trường Tiểu Học Đông Ba",
+    "lat": 10.8034146,
+    "lon": 106.6868269
+  },
+  {
+    "name": "Trường Tiểu học Cao Bá Quát",
+    "lat": 10.804215,
+    "lon": 106.6849726
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Tố",
+    "lat": 10.7766535,
+    "lon": 106.6608284
+  },
+  {
+    "name": "Trường Tiểu học Đặng Nguyên Cẩn",
+    "lat": 10.7534153,
+    "lon": 106.6320837
+  },
+  {
+    "name": "Trường Tiểu học Lam Sơn",
+    "lat": 10.7476732,
+    "lon": 106.6300708
+  },
+  {
+    "name": "Trường Tiểu học Lê Công Phép",
+    "lat": 10.7376635,
+    "lon": 106.6212706
+  },
+  {
+    "name": "Trường Trung học phổ thông Linh Trung",
+    "lat": 10.8619542,
+    "lon": 106.7842635
+  },
+  {
+    "name": "BIS HCMC, Early Years and Infant Campus",
+    "lat": 10.8081172,
+    "lon": 106.7326681
+  },
+  {
+    "name": "Trường Trung học cơ sở Âu Lạc",
+    "lat": 10.7935267,
+    "lon": 106.6576645
+  },
+  {
+    "name": "Trường Trung học cơ sở và Trung học phổ thông Thạnh An",
+    "lat": 10.4667498,
+    "lon": 106.9746562
+  },
+  {
+    "name": "Trường Tiểu học Thạnh An",
+    "lat": 10.4718928,
+    "lon": 106.9770554
+  },
+  {
+    "name": "Trường Tiểu học Hùng Vương",
+    "lat": 10.7866237,
+    "lon": 106.6610748
+  },
+  {
+    "name": "Montessori International School",
+    "lat": 10.8043092,
+    "lon": 106.7353132
+  },
+  {
+    "name": "Trường Tiểu học Bình Quới Tây",
+    "lat": 10.8230063,
+    "lon": 106.7330693
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Quới Tây",
+    "lat": 10.8222222,
+    "lon": 106.7337505
+  },
+  {
+    "name": "Trường Trung học phổ thông Phạm Phú Thứ",
+    "lat": 10.7432151,
+    "lon": 106.647661
+  },
+  {
+    "name": "Trường Trung học cơ sở Giồng Ông Tố",
+    "lat": 10.7881652,
+    "lon": 106.7572975
+  },
+  {
+    "name": "Trường Trung học cơ sở Đoàn Thị Điểm",
+    "lat": 10.7877195,
+    "lon": 106.6750679
+  },
+  {
+    "name": "Trường Tiểu học Trần Quang Diệu",
+    "lat": 10.7884224,
+    "lon": 106.6772536
+  },
+  {
+    "name": "Trường Quốc tế Việt Úc (VAS) - Cơ sở Sunrise",
+    "lat": 10.7385216,
+    "lon": 106.6975197
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Tám",
+    "lat": 10.7201824,
+    "lon": 106.7336092
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Bội Cơ",
+    "lat": 10.7511636,
+    "lon": 106.656937
+  },
+  {
+    "name": "Trường Trung học phổ thông tư thục Phú Lâm",
+    "lat": 10.7558269,
+    "lon": 106.6310299
+  },
+  {
+    "name": "Trường Tiểu học Vĩnh Xuyên",
+    "lat": 10.7475471,
+    "lon": 106.6528885
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thiện Thuật",
+    "lat": 10.7483297,
+    "lon": 106.6481135
+  },
+  {
+    "name": "Trường Tiểu học Nhật Tảo",
+    "lat": 10.7451627,
+    "lon": 106.6467265
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.7407147,
+    "lon": 106.6441176
+  },
+  {
+    "name": "Trường Trung học cơ sở Hồ Văn Long",
+    "lat": 10.7596487,
+    "lon": 106.5898311
+  },
+  {
+    "name": "Trường Tiểu học Tân Tạo",
+    "lat": 10.7620492,
+    "lon": 106.5892914
+  },
+  {
+    "name": "Trường Trung học cơ sở Lạc Long Quân",
+    "lat": 10.7919857,
+    "lon": 106.5992461
+  },
+  {
+    "name": "Trường Tiểu học Lạc Hồng",
+    "lat": 10.7923835,
+    "lon": 106.5999059
+  },
+  {
+    "name": "Trung tâm Giáo dục thường xuyên quận Bình Tân",
+    "lat": 10.7917186,
+    "lon": 106.5980885
+  },
+  {
+    "name": "Trường Mầm non Hoa Phượng",
+    "lat": 10.812217,
+    "lon": 106.5927192
+  },
+  {
+    "name": "Trường Tiểu học Đinh Bộ Lĩnh",
+    "lat": 10.802638,
+    "lon": 106.6218952
+  },
+  {
+    "name": "Trường Tiểu học Bùi Hữu Nghĩa",
+    "lat": 10.7544314,
+    "lon": 106.6218376
+  },
+  {
+    "name": "Trường Tiểu học Him Lam",
+    "lat": 10.7526925,
+    "lon": 106.6250676
+  },
+  {
+    "name": "Trường Trung học phổ thông Dầu Tiếng",
+    "lat": 11.281894,
+    "lon": 106.3668394
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Bỉnh Khiêm",
+    "lat": 11.287043,
+    "lon": 106.3915986
+  },
+  {
+    "name": "Trường Tiểu học Nhị Tân",
+    "lat": 10.8952495,
+    "lon": 106.5741823
+  },
+  {
+    "name": "Trường Mầm Non Hoa Sen",
+    "lat": 10.7702919,
+    "lon": 106.7616158
+  },
+  {
+    "name": "Trường Trung học phổ thông Tân Bình",
+    "lat": 11.1831988,
+    "lon": 106.7279755
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Bứa",
+    "lat": 10.8708639,
+    "lon": 106.5369337
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Chính Thắng 1",
+    "lat": 10.8927221,
+    "lon": 106.5817965
+  },
+  {
+    "name": "Trường Trung học phổ thông Thủ Thiêm",
+    "lat": 10.797291,
+    "lon": 106.7438677
+  },
+  {
+    "name": "Trường Trung học phổ thông Long Trường",
+    "lat": 10.8172078,
+    "lon": 106.8087033
+  },
+  {
+    "name": "Trường Trung học phổ thông Dương Văn Thì",
+    "lat": 10.8406233,
+    "lon": 106.7929907
+  },
+  {
+    "name": "Trường Trung học phổ thông Hiệp Bình",
+    "lat": 10.8478835,
+    "lon": 106.7222701
+  },
+  {
+    "name": "Trường Trung học phổ thông Đào Sơn Tây",
+    "lat": 10.8780072,
+    "lon": 106.7730432
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Chiểu",
+    "lat": 10.8760918,
+    "lon": 106.7415405
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Hồng Đức",
+    "lat": 10.8271658,
+    "lon": 106.7630917
+  },
+  {
+    "name": "Trường Trung học phổ thông An Dương Vương",
+    "lat": 10.8349791,
+    "lon": 106.7628429
+  },
+  {
+    "name": "Trường Trung học cơ sở Linh Đông",
+    "lat": 10.8534831,
+    "lon": 106.7470877
+  },
+  {
+    "name": "Trường Trung học cơ sở Tam Bình",
+    "lat": 10.8661448,
+    "lon": 106.7349096
+  },
+  {
+    "name": "Trường Trung học cơ sở Hiệp Bình",
+    "lat": 10.8411649,
+    "lon": 106.7184156
+  },
+  {
+    "name": "Trường Trung học cơ sở Trường Thọ",
+    "lat": 10.8435021,
+    "lon": 106.7557779
+  },
+  {
+    "name": "Trường Trung học cơ sở Xuân Trường",
+    "lat": 10.8763612,
+    "lon": 106.7659003
+  },
+  {
+    "name": "Trường Trung học cơ sở Trương Văn Ngư",
+    "lat": 10.8548605,
+    "lon": 106.753193
+  },
+  {
+    "name": "Trường Trung học cơ sở Trương Văn Ngư",
+    "lat": 10.8514941,
+    "lon": 106.7565859
+  },
+  {
+    "name": "Trường Trung học cơ sở Mạc Đĩnh Chi",
+    "lat": 10.7865706,
+    "lon": 106.6624963
+  },
+  {
+    "name": "Trường Tiểu Học Từ Đức - Cơ sở 1",
+    "lat": 10.8454482,
+    "lon": 106.7680012
+  },
+  {
+    "name": "Trường Tiểu học Bình Triệu",
+    "lat": 10.8291257,
+    "lon": 106.7153587
+  },
+  {
+    "name": "Trường Tiểu học Thái Văn Lung",
+    "lat": 10.8663661,
+    "lon": 106.7443578
+  },
+  {
+    "name": "Trường Tiểu học Tam Bình",
+    "lat": 10.8685981,
+    "lon": 106.7378526
+  },
+  {
+    "name": "Trường Tiểu học Xuân Hiệp - cơ sở chính",
+    "lat": 10.8789362,
+    "lon": 106.7682454
+  },
+  {
+    "name": "Trường Tiểu học Xuân Hiệp - cơ sở 3",
+    "lat": 10.8794046,
+    "lon": 106.7762321
+  },
+  {
+    "name": "Trường Tiểu học Xuân Hiệp - cơ sở 2",
+    "lat": 10.8831093,
+    "lon": 106.7680931
+  },
+  {
+    "name": "Trường Tiểu học Linh Tây",
+    "lat": 10.8560082,
+    "lon": 106.7546144
+  },
+  {
+    "name": "Trường Tiểu học Bình Quới",
+    "lat": 10.8543365,
+    "lon": 106.7455783
+  },
+  {
+    "name": "Trường Tiểu học Đặng Văn Bất",
+    "lat": 10.8559954,
+    "lon": 106.7479843
+  },
+  {
+    "name": "Trường Tiểu học Linh",
+    "lat": 10.8552727,
+    "lon": 106.750928
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Banh",
+    "lat": 10.8354414,
+    "lon": 106.7588525
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Văn Lịch",
+    "lat": 10.8774259,
+    "lon": 106.7697012
+  },
+  {
+    "name": "Trường Tiểu học Đào Sơn Tây",
+    "lat": 10.846073,
+    "lon": 106.7215524
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Bình Chánh",
+    "lat": 10.8318229,
+    "lon": 106.7299253
+  },
+  {
+    "name": "Trường Trung học cơ sở Hiệp Phú",
+    "lat": 10.848622,
+    "lon": 106.7803969
+  },
+  {
+    "name": "Tiểu học Hiệp Phú",
+    "lat": 10.8460822,
+    "lon": 106.7827422
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn An Ninh",
+    "lat": 10.8752758,
+    "lon": 106.7543973
+  },
+  {
+    "name": "Trường Tiểu học Linh Chiểu",
+    "lat": 10.8552373,
+    "lon": 106.7589734
+  },
+  {
+    "name": "Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên thành phố Thủ Đức",
+    "lat": 10.8515816,
+    "lon": 106.7622585
+  },
+  {
+    "name": "Tiểu học Nhị Đồng",
+    "lat": 10.8989267,
+    "lon": 106.7671352
+  },
+  {
+    "name": "Tiểu học Đông Hòa C",
+    "lat": 10.8976201,
+    "lon": 106.7886066
+  },
+  {
+    "name": "Trường Đại học Kinh tế - Luật",
+    "lat": 10.8711957,
+    "lon": 106.7784374
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Lê Thánh Tông",
+    "lat": 10.8056192,
+    "lon": 106.6212598
+  },
+  {
+    "name": "Trường Tiểu học Bình Hưng Hòa",
+    "lat": 10.8226967,
+    "lon": 106.6052453
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi",
+    "lat": 10.8215328,
+    "lon": 106.6074359
+  },
+  {
+    "name": "Trường Tiểu học Phù Đổng",
+    "lat": 10.7849899,
+    "lon": 106.5992757
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Thành Trang",
+    "lat": 10.7906849,
+    "lon": 106.6203112
+  },
+  {
+    "name": "Trường Tiểu học Tô Vĩnh Diện",
+    "lat": 10.7913298,
+    "lon": 106.6196278
+  },
+  {
+    "name": "Trường Tiểu học Tân Hương",
+    "lat": 10.7935746,
+    "lon": 106.6216469
+  },
+  {
+    "name": "Trường Tiểu học Bình Thuận",
+    "lat": 10.7898686,
+    "lon": 106.6049695
+  },
+  {
+    "name": "Trường Tiểu học Tân Thới",
+    "lat": 10.7919663,
+    "lon": 106.6168995
+  },
+  {
+    "name": "Trường Tiểu học Lê Quang Định",
+    "lat": 10.7073245,
+    "lon": 106.7077841
+  },
+  {
+    "name": "Trường Tiểu học Tạ Uyên",
+    "lat": 10.6922232,
+    "lon": 106.702035
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Quỳ",
+    "lat": 10.6912301,
+    "lon": 106.7025034
+  },
+  {
+    "name": "Trường Tiểu học Lê Lợi",
+    "lat": 10.6796547,
+    "lon": 106.7065306
+  },
+  {
+    "name": "Trường Trung học cơ sở Hai Bà Trưng",
+    "lat": 10.6802232,
+    "lon": 106.7070083
+  },
+  {
+    "name": "Trường Trung học phổ thông Long Thới",
+    "lat": 10.6562675,
+    "lon": 106.7276363
+  },
+  {
+    "name": "Trường Tiểu học Trang Tấn Khương",
+    "lat": 10.6416314,
+    "lon": 106.7305987
+  },
+  {
+    "name": "Trường Trung học phổ thông Phước Kiển",
+    "lat": 10.7026938,
+    "lon": 106.7051002
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Thành Công",
+    "lat": 10.7118134,
+    "lon": 106.6971565
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Việt Hồng",
+    "lat": 10.6951433,
+    "lon": 106.7282972
+  },
+  {
+    "name": "Trường Tiểu học Phạm Hùng",
+    "lat": 10.7163273,
+    "lon": 106.6835152
+  },
+  {
+    "name": "Trường Trung học phổ thông Trần Văn Giàu",
+    "lat": 10.8312216,
+    "lon": 106.6989428
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Lợi Trung",
+    "lat": 10.8305903,
+    "lon": 106.7010759
+  },
+  {
+    "name": "Trường Tiểu học Bình Lợi Trung",
+    "lat": 10.8273222,
+    "lon": 106.704865
+  },
+  {
+    "name": "Trường Tiểu Học Trần Quốc Toản",
+    "lat": 10.8266655,
+    "lon": 106.6885432
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Trỗi - cơ sở 2",
+    "lat": 10.8195746,
+    "lon": 106.6861365
+  },
+  {
+    "name": "Trường Trung học cơ sở Gò Vấp",
+    "lat": 10.8254065,
+    "lon": 106.6854396
+  },
+  {
+    "name": "Trường Tiểu học Lê Đức Thọ",
+    "lat": 10.8496479,
+    "lon": 106.6749756
+  },
+  {
+    "name": "Trường Tiểu học Võ Thị Sáu",
+    "lat": 10.8451447,
+    "lon": 106.6691474
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Du",
+    "lat": 10.844294,
+    "lon": 106.6623857
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Tây Hồ",
+    "lat": 10.8475004,
+    "lon": 106.6631545
+  },
+  {
+    "name": "Trường Tiểu học Phan Chu Trinh - cơ sở 1",
+    "lat": 10.8495821,
+    "lon": 106.6623651
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Trung Trực",
+    "lat": 10.8477802,
+    "lon": 106.6692319
+  },
+  {
+    "name": "Trường Tiểu học Lê Văn Thọ",
+    "lat": 10.8525129,
+    "lon": 106.6597464
+  },
+  {
+    "name": "Trường Tiểu học Lê Quý Đôn",
+    "lat": 10.855013,
+    "lon": 106.6475438
+  },
+  {
+    "name": "Trường Trung học cơ sở Huỳnh Văn Nghệ",
+    "lat": 10.8557138,
+    "lon": 106.6477083
+  },
+  {
+    "name": "Trường Tiểu học An Hội",
+    "lat": 10.8442565,
+    "lon": 106.6412971
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Văn Chiêu",
+    "lat": 10.8444374,
+    "lon": 106.6418279
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Công Trứ",
+    "lat": 10.838979,
+    "lon": 106.6532156
+  },
+  {
+    "name": "Trường Trung học cơ sở Thông Tây Hội",
+    "lat": 10.8355612,
+    "lon": 106.6627402
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Minh Khai",
+    "lat": 10.8346961,
+    "lon": 106.6626267
+  },
+  {
+    "name": "Trường Tiểu học Bình Hòa",
+    "lat": 10.8167475,
+    "lon": 106.7019854
+  },
+  {
+    "name": "Trường Trung học cơ sở Rạng Đông",
+    "lat": 10.8170363,
+    "lon": 106.7024871
+  },
+  {
+    "name": "Trường Trung học phổ thông Thanh Đa",
+    "lat": 10.8160023,
+    "lon": 106.7079023
+  },
+  {
+    "name": "Trường Tiểu Học Chu Văn An",
+    "lat": 10.8125516,
+    "lon": 106.7059532
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Văn Tám",
+    "lat": 10.8096181,
+    "lon": 106.708523
+  },
+  {
+    "name": "Trường Tiểu học Cửu Long",
+    "lat": 10.790085,
+    "lon": 106.714589
+  },
+  {
+    "name": "Trường Trung học cơ sở Cửu Long",
+    "lat": 10.7915357,
+    "lon": 106.7147342
+  },
+  {
+    "name": "Trường Trung học cơ sở Cù Chính Lan",
+    "lat": 10.8157884,
+    "lon": 106.7174107
+  },
+  {
+    "name": "Trường Tiểu Học Thanh Đa",
+    "lat": 10.8167682,
+    "lon": 106.7194315
+  },
+  {
+    "name": "Trường Trung học cơ sở Thanh Đa",
+    "lat": 10.8133981,
+    "lon": 106.7199647
+  },
+  {
+    "name": "Trường Tiểu học Tầm Vu",
+    "lat": 10.8142894,
+    "lon": 106.7162025
+  },
+  {
+    "name": "Trường Tiểu học Lam Sơn",
+    "lat": 10.8504682,
+    "lon": 106.6522693
+  },
+  {
+    "name": "Trường Trung học cơ sở Lê Lợi",
+    "lat": 10.8135953,
+    "lon": 106.6217883
+  },
+  {
+    "name": "Trường Trung học phổ thông Tây Thạnh",
+    "lat": 10.8141075,
+    "lon": 106.6219541
+  },
+  {
+    "name": "Trường Tiểu học Lê Lai",
+    "lat": 10.8126858,
+    "lon": 106.6217319
+  },
+  {
+    "name": "Trường Tiểu học Lê Minh Xuân 2",
+    "lat": 10.7221341,
+    "lon": 106.5348894
+  },
+  {
+    "name": "Trung tâm Chính trị phường Xuân Hòa",
+    "lat": 10.7793486,
+    "lon": 106.6898198
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7901501,
+    "lon": 106.7171279
+  },
+  {
+    "name": "Trường Mầm Non Tây Úc",
+    "lat": 10.7901945,
+    "lon": 106.7172595
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7902449,
+    "lon": 106.7172147
+  },
+  {
+    "name": "Trường Tiểu học Phan Đình Phùng",
+    "lat": 10.7689477,
+    "lon": 106.6820953
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Sơn Hà",
+    "lat": 10.7702228,
+    "lon": 106.6814544
+  },
+  {
+    "name": "Trường Trung học phổ thông Năng Khiếu Thể Dục Thể Thao",
+    "lat": 10.7910685,
+    "lon": 106.6986189
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Nhân Văn",
+    "lat": 10.8042641,
+    "lon": 106.6276924
+  },
+  {
+    "name": "Trường Trung học phổ thông Vĩnh Viễn",
+    "lat": 10.8048377,
+    "lon": 106.6303777
+  },
+  {
+    "name": "Trường Tiểu Học Dân Lập Quốc Tế Việt Úc",
+    "lat": 10.7969374,
+    "lon": 106.6922212
+  },
+  {
+    "name": "Trường Tiểu học Bình Phước",
+    "lat": 10.6426993,
+    "lon": 106.7870966
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Khánh",
+    "lat": 10.6420716,
+    "lon": 106.7873517
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Khánh",
+    "lat": 10.6412238,
+    "lon": 106.7879233
+  },
+  {
+    "name": "Trường Trung học phổ thông An Nghĩa",
+    "lat": 10.5896327,
+    "lon": 106.830603
+  },
+  {
+    "name": "Trường Tiểu học An Nghĩa",
+    "lat": 10.5895742,
+    "lon": 106.8290817
+  },
+  {
+    "name": "Trường Trung học cơ sở Hiệp Phước",
+    "lat": 10.6043076,
+    "lon": 106.7401543
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Tạo",
+    "lat": 10.6042285,
+    "lon": 106.7416662
+  },
+  {
+    "name": "Trường Tiểu học Dương Văn Lịch",
+    "lat": 10.6310634,
+    "lon": 106.7338094
+  },
+  {
+    "name": "Trường Mầm non Sơn Ca",
+    "lat": 10.7855605,
+    "lon": 106.6621444
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Phú",
+    "lat": 11.0573681,
+    "lon": 106.6567403
+  },
+  {
+    "name": "Trường Trung học phổ thông An Mỹ",
+    "lat": 11.016363,
+    "lon": 106.6820333
+  },
+  {
+    "name": "Trường Trung học phổ thông Bàu Bàng",
+    "lat": 11.2497097,
+    "lon": 106.634516
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình An",
+    "lat": 10.9013561,
+    "lon": 106.8069043
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Đình Chiểu",
+    "lat": 10.9996799,
+    "lon": 106.6483224
+  },
+  {
+    "name": "Trường Trung học phổ thông Lý Thái Tổ",
+    "lat": 10.9632163,
+    "lon": 106.7290123
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Thị Minh Khai",
+    "lat": 10.928534,
+    "lon": 106.7681486
+  },
+  {
+    "name": "Trường Trung học phổ thông Thái Hoà",
+    "lat": 10.9764449,
+    "lon": 106.7581369
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Quang Diệu",
+    "lat": 11.3326467,
+    "lon": 106.7482333
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Huệ",
+    "lat": 11.3357949,
+    "lon": 106.7558993
+  },
+  {
+    "name": "Trường Trung học cơ sở-Trung học phổ thông Minh Hoà",
+    "lat": 11.4387248,
+    "lon": 106.4794481
+  },
+  {
+    "name": "Trường Tiểu học Minh Hoà",
+    "lat": 11.4458865,
+    "lon": 106.4879372
+  },
+  {
+    "name": "Trường Trung học phổ thông Phước Hoà",
+    "lat": 11.2284143,
+    "lon": 106.7291555
+  },
+  {
+    "name": "Trường Trung học cơ sở Phú An",
+    "lat": 11.0763728,
+    "lon": 106.5696956
+  },
+  {
+    "name": "Trường Trung học phổ thông Tây Sơn",
+    "lat": 11.3262102,
+    "lon": 106.6745637
+  },
+  {
+    "name": "Trường Tiểu học Tân Long",
+    "lat": 11.3266701,
+    "lon": 106.6752016
+  },
+  {
+    "name": "Trường Trung học cơ sở Bùi Thị Xuân",
+    "lat": 11.3288984,
+    "lon": 106.6760519
+  },
+  {
+    "name": "Trường Tiểu học Bến Súc",
+    "lat": 11.1627058,
+    "lon": 106.445554
+  },
+  {
+    "name": "Trường Trung học phổ thông Thanh Tuyền",
+    "lat": 11.1634947,
+    "lon": 106.4454652
+  },
+  {
+    "name": "Trường Trung học phổ thông Thường Tân",
+    "lat": 11.036392,
+    "lon": 106.8571137
+  },
+  {
+    "name": "Trường Tiểu học Trần Phú",
+    "lat": 10.9759306,
+    "lon": 106.6627989
+  },
+  {
+    "name": "Trường Tiểu học Chánh Nghĩa",
+    "lat": 10.9625224,
+    "lon": 106.663298
+  },
+  {
+    "name": "Trường Trung học cơ sở Định Hoà",
+    "lat": 11.0352004,
+    "lon": 106.6489024
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Hữu Cảnh",
+    "lat": 10.3846665,
+    "lon": 107.1112571
+  },
+  {
+    "name": "Trường Tiểu học Tây Bắc Lân",
+    "lat": 10.8466629,
+    "lon": 106.6044433
+  },
+  {
+    "name": "Trường Trung học cơ sở Bùi Văn Thủ",
+    "lat": 10.8334506,
+    "lon": 106.5980161
+  },
+  {
+    "name": "Trường Trung học cơ sở Khánh Bình",
+    "lat": 10.7425032,
+    "lon": 106.6844616
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thanh Tuyền",
+    "lat": 10.7857037,
+    "lon": 106.6878774
+  },
+  {
+    "name": "Trường Tiểu học Đặng Văn Ngữ",
+    "lat": 10.7946843,
+    "lon": 106.6702083
+  },
+  {
+    "name": "Trường Trung học cơ sở Thông Tây Hội (cơ sở 2)",
+    "lat": 10.8342984,
+    "lon": 106.6624546
+  },
+  {
+    "name": "Trường Tiểu học Chi Lăng",
+    "lat": 10.8344819,
+    "lon": 106.6600874
+  },
+  {
+    "name": "Trường Trung học cơ sở Tô Ngọc Vân",
+    "lat": 10.8918834,
+    "lon": 106.682996
+  },
+  {
+    "name": "Trung tâm Giáo dục thường xuyên quận 7",
+    "lat": 10.7398223,
+    "lon": 106.7246734
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Hiền",
+    "lat": 10.7397665,
+    "lon": 106.7256503
+  },
+  {
+    "name": "Trung tâm giáo dục thường xuyên Thị xã Phú Mỹ",
+    "lat": 10.5979348,
+    "lon": 107.0569091
+  },
+  {
+    "name": "Trường Trung Tiểu học Marie Curie",
+    "lat": 11.0130209,
+    "lon": 106.6394183
+  },
+  {
+    "name": "Trường mầm non Mạ Non",
+    "lat": 10.6784333,
+    "lon": 106.7378103
+  },
+  {
+    "name": "Trường Quốc tế The American School",
+    "lat": 10.794322,
+    "lon": 106.7626937
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Hương",
+    "lat": 10.6715869,
+    "lon": 106.7321566
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bình (cơ sở 2)",
+    "lat": 10.6706281,
+    "lon": 106.7317941
+  },
+  {
+    "name": "Trường Tiểu học Kỳ Đồng",
+    "lat": 10.7823514,
+    "lon": 106.6813008
+  },
+  {
+    "name": "Trường Tiểu học Tân Định",
+    "lat": 11.1721847,
+    "lon": 106.8639568
+  },
+  {
+    "name": "Trường Tiểu học Tân Thành",
+    "lat": 11.1400724,
+    "lon": 106.8440986
+  },
+  {
+    "name": "Trường Trung học phổ thông Lê Lợi",
+    "lat": 11.1363899,
+    "lon": 106.8394889
+  },
+  {
+    "name": "Unknown School",
+    "lat": 11.0278197,
+    "lon": 106.6883853
+  },
+  {
+    "name": "Trường Trung học cơ sở Thái Hoà",
+    "lat": 10.9824838,
+    "lon": 106.7626028
+  },
+  {
+    "name": "Trường Trung học phổ thông Thái Hoà",
+    "lat": 10.9828517,
+    "lon": 106.7640862
+  },
+  {
+    "name": "Trường Trung học cơ sở Phước Hòa",
+    "lat": 11.2253234,
+    "lon": 106.7287993
+  },
+  {
+    "name": "Trường Tiểu học Phước Hòa",
+    "lat": 11.2270032,
+    "lon": 106.7285097
+  },
+  {
+    "name": "Trường Tiểu học Lê Quý Đôn",
+    "lat": 10.7049626,
+    "lon": 106.6463238
+  },
+  {
+    "name": "Trường Tiểu học Tân Sơn Nhì",
+    "lat": 10.7984596,
+    "lon": 106.6367921
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thanh Tuyền",
+    "lat": 10.7995936,
+    "lon": 106.6624641
+  },
+  {
+    "name": "Trường Tiểu học Hiệp Phú - Cơ Sở 2",
+    "lat": 10.84563,
+    "lon": 106.7845449
+  },
+  {
+    "name": "Trường Cao đẳng Nghề số 22",
+    "lat": 10.888113,
+    "lon": 106.7453313
+  },
+  {
+    "name": "Trường Tiểu học Thới Thạnh",
+    "lat": 10.9146182,
+    "lon": 106.6484963
+  },
+  {
+    "name": "Trường Trung học cơ sở Đặng Thúc Vịnh",
+    "lat": 10.9154445,
+    "lon": 106.6485292
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Hòa - cơ sở 1",
+    "lat": 10.9493833,
+    "lon": 106.6433587
+  },
+  {
+    "name": "Trường Tiểu học Bình Mỹ 2",
+    "lat": 10.9510576,
+    "lon": 106.6456266
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Hòa",
+    "lat": 10.9656249,
+    "lon": 106.6399748
+  },
+  {
+    "name": "Trường Tiểu học Bình Mỹ 2",
+    "lat": 10.9569057,
+    "lon": 106.6382402
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Trãi",
+    "lat": 10.9757617,
+    "lon": 106.6537163
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Minh Khai",
+    "lat": 10.9646822,
+    "lon": 106.6712053
+  },
+  {
+    "name": "Trường Tiểu học Hưng Định",
+    "lat": 10.9422519,
+    "lon": 106.6915688
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trung Trực",
+    "lat": 10.939541,
+    "lon": 106.6925758
+  },
+  {
+    "name": "Trường Tiểu học Bình Nhâm",
+    "lat": 10.9286997,
+    "lon": 106.6901886
+  },
+  {
+    "name": "Trường Trung cấp Bách khoa Bình Dương",
+    "lat": 10.8816281,
+    "lon": 106.7413983
+  },
+  {
+    "name": "Tiểu Học Tân Đông Hiệp B",
+    "lat": 10.9174611,
+    "lon": 106.7643824
+  },
+  {
+    "name": "Trường Trung học cơ sở Đông Chiêu",
+    "lat": 10.9181758,
+    "lon": 106.7639358
+  },
+  {
+    "name": "TT Giáo Dục Nghề Nghiệp - Giáo Dục Thường Xuyên Thành phố Dĩ An",
+    "lat": 10.9062629,
+    "lon": 106.7674587
+  },
+  {
+    "name": "Trường Trung - Tiểu Học Việt Anh 2",
+    "lat": 10.8890517,
+    "lon": 106.7645909
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Mỹ",
+    "lat": 11.0665255,
+    "lon": 106.8291248
+  },
+  {
+    "name": "Trường Tiểu học Thường Tân",
+    "lat": 11.0382581,
+    "lon": 106.8475033
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Thị Châu",
+    "lat": 11.0523671,
+    "lon": 106.8366283
+  },
+  {
+    "name": "Trường Quân sự Quân đoàn 4",
+    "lat": 10.9038836,
+    "lon": 106.7365158
+  },
+  {
+    "name": "Trung tâm Huấn luyện Thực hành Trường Sĩ quan Công binh",
+    "lat": 11.0740825,
+    "lon": 106.8270728
+  },
+  {
+    "name": "Học viện Hàng không Việt Nam",
+    "lat": 10.7998569,
+    "lon": 106.6546163
+  },
+  {
+    "name": "Trường Quốc tế Bắc Mỹ",
+    "lat": 10.730763,
+    "lon": 106.6876981
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Bình",
+    "lat": 10.7888568,
+    "lon": 106.660094
+  },
+  {
+    "name": "Học viện Kỹ thuật Mật mã",
+    "lat": 10.8007184,
+    "lon": 106.657156
+  },
+  {
+    "name": "Trường Trung học cơ sở Bàn Cờ",
+    "lat": 10.7729241,
+    "lon": 106.6821136
+  },
+  {
+    "name": "Phân hiệu Trung học phổ thông Lê Thị Hồng Gấm",
+    "lat": 10.7842505,
+    "lon": 106.6912904
+  },
+  {
+    "name": "Trường Trung học phổ thông Nam Sài Gòn",
+    "lat": 10.7235849,
+    "lon": 106.7237609
+  },
+  {
+    "name": "The ABC International School",
+    "lat": 10.7211434,
+    "lon": 106.7049955
+  },
+  {
+    "name": "Trường Tiểu học Bùi Văn Ba",
+    "lat": 10.7209699,
+    "lon": 106.6972073
+  },
+  {
+    "name": "Trường Đinh Thiện Lý",
+    "lat": 10.7283814,
+    "lon": 106.7270688
+  },
+  {
+    "name": "Trường Tiểu học Đinh Bộ Lĩnh",
+    "lat": 10.7349987,
+    "lon": 106.7194475
+  },
+  {
+    "name": "Trường Trung học phổ thông Chuyên năng khiếu TDTT Nguyễn Thị Định",
+    "lat": 10.7238592,
+    "lon": 106.6218004
+  },
+  {
+    "name": "Trường Song ngữ Quốc tế EMASI",
+    "lat": 10.8425443,
+    "lon": 106.7132582
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Nhơn",
+    "lat": 10.4726238,
+    "lon": 106.7700448
+  },
+  {
+    "name": "Trường Tiểu học Lý Nhơn",
+    "lat": 10.4758762,
+    "lon": 106.7747788
+  },
+  {
+    "name": "Trường Trung học cơ sở Phan Sào Nam",
+    "lat": 10.7682254,
+    "lon": 106.6752299
+  },
+  {
+    "name": "Trường Tiểu học An Thới Đông",
+    "lat": 10.5900473,
+    "lon": 106.7923865
+  },
+  {
+    "name": "Trường Trung học cơ sở An Thới Đông",
+    "lat": 10.5809609,
+    "lon": 106.8081961
+  },
+  {
+    "name": "Trung tâm Giáo dục nghề nghiệp-Giáo dục thường xuyên thành phố Thủ Đức (cơ sở 2)",
+    "lat": 10.8398321,
+    "lon": 106.7811619
+  },
+  {
+    "name": "Trường Tiểu học Phước An",
+    "lat": 10.4027358,
+    "lon": 107.1315629
+  },
+  {
+    "name": "Trường Tiểu Học Nguyễn Bỉnh Khiêm",
+    "lat": 10.7159111,
+    "lon": 106.6622219
+  },
+  {
+    "name": "Trường Tiểu học Rạch Già",
+    "lat": 10.6604892,
+    "lon": 106.6149172
+  },
+  {
+    "name": "Trường Tiểu học Cầu Kiệu",
+    "lat": 10.7964408,
+    "lon": 106.6819952
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn An Khương",
+    "lat": 10.8267259,
+    "lon": 106.6152198
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Anh Thủ",
+    "lat": 10.8264416,
+    "lon": 106.6160691
+  },
+  {
+    "name": "Trường Trung học cơ sở Văn Thân",
+    "lat": 10.7400793,
+    "lon": 106.6375795
+  },
+  {
+    "name": "Trường Tiểu học Nhật Tảo",
+    "lat": 10.741447,
+    "lon": 106.6388555
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thái Bình",
+    "lat": 10.7364349,
+    "lon": 106.6278183
+  },
+  {
+    "name": "Trường Tiểu học Phạm Văn Chí - Cơ sở 2",
+    "lat": 10.7369366,
+    "lon": 106.6352143
+  },
+  {
+    "name": "Trường Tiểu Học Phan Chu Trinh- Cơ Sở 2",
+    "lat": 10.8479385,
+    "lon": 106.6619726
+  },
+  {
+    "name": "Trường mầm non Hướng Dương",
+    "lat": 10.6800629,
+    "lon": 106.7086319
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Tạo A",
+    "lat": 10.755357,
+    "lon": 106.5847212
+  },
+  {
+    "name": "Trường Tiểu học Bàu Sen",
+    "lat": 10.758456,
+    "lon": 106.6789344
+  },
+  {
+    "name": "Trường Tiểu học Tân Tạo A",
+    "lat": 10.7537039,
+    "lon": 106.5899194
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi",
+    "lat": 10.7835453,
+    "lon": 106.6398978
+  },
+  {
+    "name": "Trường Trung học phổ thông Trí Đức",
+    "lat": 10.7842586,
+    "lon": 106.6402357
+  },
+  {
+    "name": "Trường Tiểu học-Trung học cơ sở Hồng Ngọc",
+    "lat": 10.7839881,
+    "lon": 106.6404867
+  },
+  {
+    "name": "Trường Tiểu học Hàm Tử",
+    "lat": 10.7528516,
+    "lon": 106.6803371
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Kiến Hoa",
+    "lat": 10.751188,
+    "lon": 106.6713912
+  },
+  {
+    "name": "Trường Tiểu học An Phú",
+    "lat": 10.7860816,
+    "lon": 106.7524525
+  },
+  {
+    "name": "Trường Trung học cơ sở Cầu Kiệu",
+    "lat": 10.7992289,
+    "lon": 106.6916483
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Nhược Thị",
+    "lat": 10.7302153,
+    "lon": 106.6340571
+  },
+  {
+    "name": "Trường Tiểu Học Thạnh Phước",
+    "lat": 10.9940227,
+    "lon": 106.7645033
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở Lương Định Của, Thành phố Thủ Đức",
+    "lat": 10.7876267,
+    "lon": 106.7355697
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Bình An, Thành phố Thủ Đức",
+    "lat": 10.7881319,
+    "lon": 106.734203
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở 111 Lương Định Của, Thành phố Thủ Đức",
+    "lat": 10.7875193,
+    "lon": 106.7328282
+  },
+  {
+    "name": "Trường Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở Nguyễn Thị Định, Thành phố Thủ Đức",
+    "lat": 10.7763222,
+    "lon": 106.7655684
+  },
+  {
+    "name": "Trường Mầm Non Pathway Tuệ Đức - Cơ sở Fuji Nam Long, Thành phố Thủ Đức",
+    "lat": 10.8129671,
+    "lon": 106.784509
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Đoàn Kết, Thành phố Thủ Đức",
+    "lat": 10.845086,
+    "lon": 106.7677355
+  },
+  {
+    "name": "Trường Tiểu học Bình Trưng Đông",
+    "lat": 10.7904047,
+    "lon": 106.7723854
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Nhựt",
+    "lat": 10.7071253,
+    "lon": 106.5659265
+  },
+  {
+    "name": "Trường liên cấp VinSchool",
+    "lat": 10.8376499,
+    "lon": 106.8424088
+  },
+  {
+    "name": "Trường liên cấp Vin School Cơ sở 2",
+    "lat": 10.8363568,
+    "lon": 106.8440685
+  },
+  {
+    "name": "Trường Trung học cơ sở Hưng Bình",
+    "lat": 10.8501012,
+    "lon": 106.8306142
+  },
+  {
+    "name": "Trường Trung học phổ thông Phong Phú",
+    "lat": 10.6917217,
+    "lon": 106.6472356
+  },
+  {
+    "name": "Trường Trung học phổ thông Năng Khiếu Thể dục thể thao Bình Chánh",
+    "lat": 10.7772909,
+    "lon": 106.5131813
+  },
+  {
+    "name": "Trường Tiểu học Hoàng Văn Thụ",
+    "lat": 10.7933981,
+    "lon": 106.6586437
+  },
+  {
+    "name": "Trường Tiểu học Bùi Minh Trực",
+    "lat": 10.7322956,
+    "lon": 106.6444228
+  },
+  {
+    "name": "Trường Tiểu học Bình Giã",
+    "lat": 10.793158,
+    "lon": 106.6616226
+  },
+  {
+    "name": "Trường Trung học phổ thông Đa Phước",
+    "lat": 10.6690758,
+    "lon": 106.64829
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Đang",
+    "lat": 10.7861563,
+    "lon": 106.6721588
+  },
+  {
+    "name": "Trường Trung học cơ sở Đa Phước",
+    "lat": 10.6743158,
+    "lon": 106.6512243
+  },
+  {
+    "name": "Trường Trung học phổ thông Hồng Hà",
+    "lat": 10.7989075,
+    "lon": 106.6635768
+  },
+  {
+    "name": "Trường Trung học phổ thông Bình Chánh",
+    "lat": 10.6623542,
+    "lon": 106.5773741
+  },
+  {
+    "name": "Trường Tiểu học Trần Nhân Tôn",
+    "lat": 10.6629368,
+    "lon": 106.5653765
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Chánh",
+    "lat": 10.663143,
+    "lon": 106.5646329
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Quý Tây",
+    "lat": 10.6591628,
+    "lon": 106.6051034
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thái Bình",
+    "lat": 10.7234924,
+    "lon": 106.6525792
+  },
+  {
+    "name": "Trường Trung học cơ sở Vĩnh Lộc B",
+    "lat": 10.7963525,
+    "lon": 106.5671247
+  },
+  {
+    "name": "Trường Mầm non Sen Hồng",
+    "lat": 10.7500859,
+    "lon": 106.4807947
+  },
+  {
+    "name": "Trường Tiểu học Bình Lợi",
+    "lat": 10.750457,
+    "lon": 106.4820833
+  },
+  {
+    "name": "Trường Trung học cơ sở Gò Xoài",
+    "lat": 10.7506572,
+    "lon": 106.4812758
+  },
+  {
+    "name": "Trường Trung học cơ sở Hưng Long",
+    "lat": 10.6512938,
+    "lon": 106.6262842
+  },
+  {
+    "name": "Trường Tiểu Học Hưng Long",
+    "lat": 10.6497985,
+    "lon": 106.6243456
+  },
+  {
+    "name": "Trường Trung học cơ sở Tân Kiên",
+    "lat": 10.7099707,
+    "lon": 106.5916059
+  },
+  {
+    "name": "Trường Tiểu học Tân Quý Tây",
+    "lat": 10.6574353,
+    "lon": 106.5875438
+  },
+  {
+    "name": "Trường Tiểu học Bình Chánh",
+    "lat": 10.6616639,
+    "lon": 106.5671247
+  },
+  {
+    "name": "Trường Tiểu học Cầu Xáng",
+    "lat": 10.7873562,
+    "lon": 106.5170013
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Văn Bánh",
+    "lat": 10.8147574,
+    "lon": 106.5782938
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.6721457,
+    "lon": 106.5738114
+  },
+  {
+    "name": "Trường Tiểu học Lại Hùng Cường",
+    "lat": 10.7934289,
+    "lon": 106.5776771
+  },
+  {
+    "name": "Trường Tiểu học Lê Minh Xuân 3",
+    "lat": 10.7535374,
+    "lon": 106.5181797
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Văn Trân",
+    "lat": 10.6700348,
+    "lon": 106.6494215
+  },
+  {
+    "name": "Trường Tiểu học Qui Đức",
+    "lat": 10.6451517,
+    "lon": 106.6494443
+  },
+  {
+    "name": "Trường Tiểu Học Tân Nhựt 6",
+    "lat": 10.6954785,
+    "lon": 106.5789598
+  },
+  {
+    "name": "Trường Tiểu học Tân Quý Tây 3",
+    "lat": 10.6684049,
+    "lon": 106.5893219
+  },
+  {
+    "name": "Trường Tiểu học Vĩnh Lộc 1",
+    "lat": 10.8081674,
+    "lon": 106.5670341
+  },
+  {
+    "name": "Trường Trung học cơ sở Đặng Trần Côn",
+    "lat": 10.7994662,
+    "lon": 106.6255087
+  },
+  {
+    "name": "Trường Tiểu học An Bình",
+    "lat": 10.8105014,
+    "lon": 106.7537131
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Lê Thị Riêng, Quận 12",
+    "lat": 10.8646643,
+    "lon": 106.6532331
+  },
+  {
+    "name": "Trường Mầm non - Tiểu học Pathway Tuệ Đức - Cơ sở Tân Thới Nhất 17, Quận 12",
+    "lat": 10.825276,
+    "lon": 106.6247765
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Pathway Academy",
+    "lat": 10.8435202,
+    "lon": 106.6276819
+  },
+  {
+    "name": "Trường Tiểu học Pathway Tuệ Đức - Cơ sở Hà Huy Giáp, Quận 12",
+    "lat": 10.851919,
+    "lon": 106.679373
+  },
+  {
+    "name": "Trường Tiểu học Pathway Tuệ Đức - Cơ sở Tân Thới Nhất 6, Quận 12",
+    "lat": 10.8351787,
+    "lon": 106.6097398
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Lê Đức Thọ, Quận Gò Vấp",
+    "lat": 10.8494114,
+    "lon": 106.6697377
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Pathway Tuệ Đức - Cơ sở Nguyễn Sỹ Sách, Quận Tân Bình",
+    "lat": 10.820993,
+    "lon": 106.635267
+  },
+  {
+    "name": "Trường Mầm non Pathway Tuệ Đức - Cơ sở Nguyễn Đình Chiểu, Quận 3",
+    "lat": 10.7829604,
+    "lon": 106.6937983
+  },
+  {
+    "name": "Trường Mầm non - Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở Eco Green, Quận 7",
+    "lat": 10.7489653,
+    "lon": 106.7254246
+  },
+  {
+    "name": "Trường Mầm non - Tiểu học Pathway Tuệ Đức -Cơ sở Bình Hưng, Bình Chánh",
+    "lat": 10.7289482,
+    "lon": 106.6524833
+  },
+  {
+    "name": "Trường Trung học cơ sở Phong Phú",
+    "lat": 10.6925694,
+    "lon": 106.6468919
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Nguyễn Khuyến",
+    "lat": 10.8018639,
+    "lon": 106.6570175
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Thái Bình",
+    "lat": 10.7969227,
+    "lon": 106.6510933
+  },
+  {
+    "name": "Trường Tiểu học chuyên biệt Bình Minh",
+    "lat": 10.7943717,
+    "lon": 106.6374428
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Quang Khải",
+    "lat": 10.7955712,
+    "lon": 106.6335114
+  },
+  {
+    "name": "Trường Tiểu học Thân Nhân Trung",
+    "lat": 10.8062502,
+    "lon": 106.6403801
+  },
+  {
+    "name": "Trường Trung học cơ sở Võ Văn Tần - CS2",
+    "lat": 10.7887517,
+    "lon": 106.6451573
+  },
+  {
+    "name": "Trường Trung học cơ sở Thoại Ngọc Hầu",
+    "lat": 10.7819912,
+    "lon": 106.6413183
+  },
+  {
+    "name": "Trung tâm Giáo dục thường xuyên quận Tân Bình",
+    "lat": 10.7930553,
+    "lon": 106.6495704
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Khuyến",
+    "lat": 10.7932295,
+    "lon": 106.6473448
+  },
+  {
+    "name": "Trường Trung học cơ sở Ngô Quyền",
+    "lat": 10.7943992,
+    "lon": 106.649234
+  },
+  {
+    "name": "Trường Tiểu học Cách Mạng Tháng Tám CS1",
+    "lat": 10.7940016,
+    "lon": 106.6507611
+  },
+  {
+    "name": "Trường Tiểu học Lạc Long Quân",
+    "lat": 10.7864413,
+    "lon": 106.6508049
+  },
+  {
+    "name": "Trường Tiểu học Bình Hưng Hòa",
+    "lat": 10.8152174,
+    "lon": 106.6031618
+  },
+  {
+    "name": "Trường Trung học cơ sở & Trung học phổ thông Chu Văn An",
+    "lat": 10.8194081,
+    "lon": 106.6035136
+  },
+  {
+    "name": "Trường Tiểu học Hoà Lộc",
+    "lat": 11.4353267,
+    "lon": 106.4055173
+  },
+  {
+    "name": "Trường Trung học cơ sở Tăng Bạt Hổ",
+    "lat": 10.7552372,
+    "lon": 106.7134631
+  },
+  {
+    "name": "Trường Tiểu học Phú Hoà Đông",
+    "lat": 11.0213981,
+    "lon": 106.5643936
+  },
+  {
+    "name": "Trường Trung học Cơ sở Phú Hoà Đông",
+    "lat": 11.0186464,
+    "lon": 106.5594777
+  },
+  {
+    "name": "Trường Trung học phổ thông Phú Hoà",
+    "lat": 11.0232604,
+    "lon": 106.5668165
+  },
+  {
+    "name": "Trường Tiểu học Bình Lợi",
+    "lat": 10.7635186,
+    "lon": 106.4946717
+  },
+  {
+    "name": "Trường Chuyên biệt Bình Minh - CS2",
+    "lat": 10.7950821,
+    "lon": 106.6320735
+  },
+  {
+    "name": "Trường Trung học Cơ sở Lai Uyên",
+    "lat": 11.274408,
+    "lon": 106.6351784
+  },
+  {
+    "name": "Pathway Academy - Cơ sở Thạnh Mỹ Lợi",
+    "lat": 10.7649412,
+    "lon": 106.7579976
+  },
+  {
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Pathway Tuệ Đức - Cơ sở Đỗ Xuân Hợp, Thủ Đức",
+    "lat": 10.8144324,
+    "lon": 106.7740114
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Văn Trỗi",
+    "lat": 10.7895995,
+    "lon": 106.7728713
+  },
+  {
+    "name": "Trường Tiểu học Trần Quang Cơ",
+    "lat": 10.76122,
+    "lon": 106.669283
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.7731765,
+    "lon": 106.6368218
+  },
+  {
+    "name": "Trường Quốc tế Việt Úc - Cơ sở Garden Hills",
+    "lat": 10.8231851,
+    "lon": 106.6948999
+  },
+  {
+    "name": "Trường Quốc tế Việt Úc - Cơ sở Riverside",
+    "lat": 10.7368534,
+    "lon": 106.7267846
+  },
+  {
+    "name": "Trường Quốc tế Việt Úc - Cơ sở Sala",
+    "lat": 10.7738857,
+    "lon": 106.7294009
+  },
+  {
+    "name": "Trường Trung học phổ thông Dương Văn Dương",
+    "lat": 10.6795046,
+    "lon": 106.7413044
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Văn Cừ",
+    "lat": 10.8657064,
+    "lon": 106.5497323
+  },
+  {
+    "name": "Trường Trung học phổ thông Hồ Thị Bi",
+    "lat": 10.897316,
+    "lon": 106.5875335
+  },
+  {
+    "name": "Trường Trung học phổ thông Nguyễn Hữu Tiến",
+    "lat": 10.9047099,
+    "lon": 106.6391708
+  },
+  {
+    "name": "Trường Trung học phổ thông Bà Điểm",
+    "lat": 10.8517411,
+    "lon": 106.5999582
+  },
+  {
+    "name": "Trường Trung học phổ thông Trung Lập",
+    "lat": 11.0495542,
+    "lon": 106.4527867
+  },
+  {
+    "name": "Trường Trung học phổ thông Nam Kỳ Khởi Nghĩa",
+    "lat": 10.7574738,
+    "lon": 106.650182
+  },
+  {
+    "name": "Trường Trung học phổ thông Trung Phú",
+    "lat": 10.9820515,
+    "lon": 106.5792397
+  },
+  {
+    "name": "Trường Trung học phổ thông An Nhơn Tây",
+    "lat": 11.082526,
+    "lon": 106.5088798
+  },
+  {
+    "name": "Trường Trung học phổ thông Quang Trung",
+    "lat": 11.0028653,
+    "lon": 106.4248917
+  },
+  {
+    "name": "Trường Trung học phổ thông Tân Thông Hội",
+    "lat": 10.9568283,
+    "lon": 106.5276765
+  },
+  {
+    "name": "Trường Tiểu học Trần Khánh Dư",
+    "lat": 10.7948471,
+    "lon": 106.6917371
+  },
+  {
+    "name": "Trường Tiểu học Đuốc Sống",
+    "lat": 10.7903754,
+    "lon": 106.6919004
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Huệ",
+    "lat": 10.7708629,
+    "lon": 106.6909837
+  },
+  {
+    "name": "Trường Tiểu học Trần Quang Khải (cơ sở 1)",
+    "lat": 10.7932414,
+    "lon": 106.6933558
+  },
+  {
+    "name": "Trường Tiểu học Trần Quang Khải (cơ sở 2)",
+    "lat": 10.7896161,
+    "lon": 106.6934156
+  },
+  {
+    "name": "Trường Tiểu học Phan Văn Trị",
+    "lat": 10.7669102,
+    "lon": 106.6843948
+  },
+  {
+    "name": "Trường Tiểu học Chương Dương",
+    "lat": 10.7585805,
+    "lon": 106.691148
+  },
+  {
+    "name": "Trường Tiểu học Lê Ngọc Hân",
+    "lat": 10.7727936,
+    "lon": 106.6894865
+  },
+  {
+    "name": "Trường Trung học cơ sở Chu Văn An",
+    "lat": 10.7650724,
+    "lon": 106.6898508
+  },
+  {
+    "name": "Trường Trung học cơ sở Huỳnh Khương Ninh",
+    "lat": 10.7893037,
+    "lon": 106.6957511
+  },
+  {
+    "name": "Trường Tiểu học Dương Minh Châu",
+    "lat": 10.7625317,
+    "lon": 106.663795
+  },
+  {
+    "name": "Trường Tiểu học Tô Hiến Thành",
+    "lat": 10.78145,
+    "lon": 106.669921
+  },
+  {
+    "name": "Trường Tiểu học Lê Đình Chinh",
+    "lat": 10.7699284,
+    "lon": 106.6653932
+  },
+  {
+    "name": "Trường Tiểu học Lê Thị Riêng",
+    "lat": 10.7801179,
+    "lon": 106.6719576
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Chí Thanh",
+    "lat": 10.7599714,
+    "lon": 106.6675513
+  },
+  {
+    "name": "Trường Tiểu học Nhật Tảo",
+    "lat": 10.7649809,
+    "lon": 106.6705183
+  },
+  {
+    "name": "Trường Tiểu học Điện Biên",
+    "lat": 10.7743265,
+    "lon": 106.6797789
+  },
+  {
+    "name": "Trường Tiểu học Triệu Thị Trinh",
+    "lat": 10.7782269,
+    "lon": 106.6736171
+  },
+  {
+    "name": "Trường Trung học cơ sở Cách Mạng Tháng Tám",
+    "lat": 10.7784166,
+    "lon": 106.6785333
+  },
+  {
+    "name": "Trường Trung học cơ sở Hòa Hưng",
+    "lat": 10.781747,
+    "lon": 106.6721235
+  },
+  {
+    "name": "Trường Tiểu học Phạm Hữu Lầu",
+    "lat": 10.7005933,
+    "lon": 106.7294012
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Hữu Lầu",
+    "lat": 10.7009817,
+    "lon": 106.7308385
+  },
+  {
+    "name": "Trường Quốc tế Canada",
+    "lat": 10.7139753,
+    "lon": 106.7291777
+  },
+  {
+    "name": "Sedbergh Vietnam BCIS",
+    "lat": 10.7145218,
+    "lon": 106.7281867
+  },
+  {
+    "name": "Trường Trung học cơ sở Thạnh Mỹ Lợi",
+    "lat": 10.7748529,
+    "lon": 106.7708229
+  },
+  {
+    "name": "Trường Tiểu học Phú Thuận",
+    "lat": 10.7365894,
+    "lon": 106.7327703
+  },
+  {
+    "name": "Trường Trung học cơ sở Huỳnh Tấn Phát",
+    "lat": 10.7431884,
+    "lon": 106.7291728
+  },
+  {
+    "name": "Trường Tiểu học Lê Anh Xuân",
+    "lat": 10.7319837,
+    "lon": 106.7367313
+  },
+  {
+    "name": "Trường Song ngữ Quốc tế EMASI Nam Long",
+    "lat": 10.7450177,
+    "lon": 106.734596
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bình (Cơ sở 1)",
+    "lat": 10.6752271,
+    "lon": 106.7417988
+  },
+  {
+    "name": "Trường Tiểu học Đinh Bộ Lĩnh",
+    "lat": 10.7376232,
+    "lon": 106.7085205
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.7482894,
+    "lon": 106.725465
+  },
+  {
+    "name": "Trường tiểu học Nguyễn Trực",
+    "lat": 10.7446642,
+    "lon": 106.6906419
+  },
+  {
+    "name": "Trường Trung học cơ sở Lý Tự Trọng",
+    "lat": 10.8459644,
+    "lon": 106.6707512
+  },
+  {
+    "name": "Trường Giáo dục Chuyên biệt Hy Vọng",
+    "lat": 10.8485133,
+    "lon": 106.671044
+  },
+  {
+    "name": "Unknown School",
+    "lat": 10.8486719,
+    "lon": 106.6685978
+  },
+  {
+    "name": "Trường Mầm non Hồng Nhung",
+    "lat": 10.8216691,
+    "lon": 106.6864663
+  },
+  {
+    "name": "Trường Tiểu học Lương Thế Vinh",
+    "lat": 10.8418099,
+    "lon": 106.650216
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Định",
+    "lat": 10.8305385,
+    "lon": 106.6157592
+  },
+  {
+    "name": "Trường Tiểu học Đinh Công Tráng",
+    "lat": 10.7203852,
+    "lon": 106.6029211
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Trị Đông B",
+    "lat": 10.7563042,
+    "lon": 106.6082766
+  },
+  {
+    "name": "Trường Tiểu học Trần Cao Vân",
+    "lat": 10.7639162,
+    "lon": 106.5704707
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Công Trứ",
+    "lat": 10.7731116,
+    "lon": 106.5965915
+  },
+  {
+    "name": "Trường Tiểu học Hoàng Văn Thụ",
+    "lat": 10.7941563,
+    "lon": 106.5911316
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Thúc Kháng",
+    "lat": 10.8017,
+    "lon": 106.6009825
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Hiền",
+    "lat": 10.8676595,
+    "lon": 106.638825
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Tân",
+    "lat": 10.7220559,
+    "lon": 106.6158638
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thị Nuôi",
+    "lat": 10.8859134,
+    "lon": 106.6055248
+  },
+  {
+    "name": "Trường Trung học cơ sở Tô Ký",
+    "lat": 10.882362,
+    "lon": 106.6045546
+  },
+  {
+    "name": "Trường Tiểu học Ấp Đình",
+    "lat": 10.8822871,
+    "lon": 106.6040494
+  },
+  {
+    "name": "Trường Tiểu học Quang Trung",
+    "lat": 10.8486942,
+    "lon": 106.612781
+  },
+  {
+    "name": "Trường Tiểu học Trần Quang Cơ",
+    "lat": 10.8681625,
+    "lon": 106.6179433
+  },
+  {
+    "name": "Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên Quận 12",
+    "lat": 10.8678475,
+    "lon": 106.6174041
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn An Ninh",
+    "lat": 10.8909611,
+    "lon": 106.5895742
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Thị Minh Khai",
+    "lat": 10.8904787,
+    "lon": 106.5887589
+  },
+  {
+    "name": "Trường Tiểu học Trần Quốc Toản",
+    "lat": 10.8752772,
+    "lon": 106.6504901
+  },
+  {
+    "name": "Trường Tiểu học Bình Lợi Trung - Cơ sở 2",
+    "lat": 10.82571,
+    "lon": 106.7063531
+  },
+  {
+    "name": "Trường Tiểu học Lý Chính Thắng 2",
+    "lat": 10.8925916,
+    "lon": 106.5768288
+  },
+  {
+    "name": "Trường Trung học cơ sở Đặng Công Bỉnh",
+    "lat": 10.904804,
+    "lon": 106.6872547
+  },
+  {
+    "name": "Trường Tiểu học Võ Văn Thặng",
+    "lat": 10.911909,
+    "lon": 106.6742354
+  },
+  {
+    "name": "Trường Trung học cơ sở Đông Thạnh",
+    "lat": 10.9028255,
+    "lon": 106.6235599
+  },
+  {
+    "name": "Trường Tiểu học Tam Đông 2",
+    "lat": 10.8950266,
+    "lon": 106.6086569
+  },
+  {
+    "name": "Trường Trung học cơ sở Phạm Văn Cội",
+    "lat": 11.0317267,
+    "lon": 106.5230518
+  },
+  {
+    "name": "Trường Mầm non Phường 10",
+    "lat": 10.3785832,
+    "lon": 107.1167748
+  },
+  {
+    "name": "Trường Tiểu học Lưu Chí Hiếu",
+    "lat": 10.3779952,
+    "lon": 107.117203
+  },
+  {
+    "name": "Trường Tiểu học Thắng Nhì",
+    "lat": 10.374491,
+    "lon": 107.0793301
+  },
+  {
+    "name": "Trường Tiểu học Đông An (Cơ sở Tân An)",
+    "lat": 10.9087361,
+    "lon": 106.7934249
+  },
+  {
+    "name": "Trường Tiểu học Mỹ Xuân 2",
+    "lat": 10.6107329,
+    "lon": 107.0519255
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Bỉnh Khiêm",
+    "lat": 10.3946499,
+    "lon": 107.1359128
+  },
+  {
+    "name": "Trường Trung học Phổ thông Việt Âu",
+    "lat": 10.8597586,
+    "lon": 106.6440568
+  },
+  {
+    "name": "Trường Trung học cơ sở Bình Hưng Hòa",
+    "lat": 10.8151794,
+    "lon": 106.6000186
+  },
+  {
+    "name": "Trường Tiểu học Trần Văn Ơn",
+    "lat": 10.822384,
+    "lon": 106.6003673
+  },
+  {
+    "name": "Trường Chuyên biệt Bình Tân",
+    "lat": 10.8215372,
+    "lon": 106.600614
+  },
+  {
+    "name": "Trường Tiểu học Thái Hưng (cơ sở 2)",
+    "lat": 10.7487438,
+    "lon": 106.6703619
+  },
+  {
+    "name": "Trường Tiểu học Vàm Cỏ Đông",
+    "lat": 10.7441709,
+    "lon": 106.6742784
+  },
+  {
+    "name": "Trường mầm non Hoa thiên lý 2",
+    "lat": 10.7706244,
+    "lon": 106.5630469
+  },
+  {
+    "name": "Trường Tiểu học Phú Mỹ",
+    "lat": 10.7052568,
+    "lon": 106.7355008
+  },
+  {
+    "name": "Trường Trung học cơ sở Hà Huy Tập",
+    "lat": 10.8283135,
+    "lon": 106.6273125
+  },
+  {
+    "name": "Trường Tiểu học Lý Tự Trọng",
+    "lat": 10.8296859,
+    "lon": 106.6283298
+  },
+  {
+    "name": "Trường Tiểu học Phan Văn Trị",
+    "lat": 10.8201788,
+    "lon": 106.6945135
+  },
+  {
+    "name": "Trung tâm Giáo dục Quốc phòng và An ninh",
+    "lat": 10.8895752,
+    "lon": 106.8020009
+  },
+  {
+    "name": "trường Tiểu học - Trung học cơ sở - Trung học phổ thông Ngô Thời nhiệm Bình Tân",
+    "lat": 10.7169086,
+    "lon": 106.6094636
+  },
+  {
+    "name": "Trường Trung học cơ sở Nguyễn Trãi - Rạch Dừa",
+    "lat": 10.3900053,
+    "lon": 107.1124805
+  },
+  {
+    "name": "Trường Tiểu học Kim Đồng",
+    "lat": 10.3930544,
+    "lon": 107.1106159
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Thái Sơn",
+    "lat": 10.7890552,
+    "lon": 106.6884089
+  },
+  {
+    "name": "Trường Tiểu học Tân Định",
+    "lat": 11.0544122,
+    "lon": 106.6302795
+  },
+  {
+    "name": "Trường Trung học phổ thông Thạnh Lộc",
+    "lat": 10.8759418,
+    "lon": 106.6817281
+  },
+  {
+    "name": "Trường Tiểu học Hòa Bình",
+    "lat": 10.7685442,
+    "lon": 106.6396294
+  },
+  {
+    "name": "Trung tâm Giáo dục Thường xuyên Chu Văn An",
+    "lat": 10.7571673,
+    "lon": 106.6664772
+  },
+  {
+    "name": "Trường Phổ thông Năng khiếu, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "lat": 10.7589559,
+    "lon": 106.6664381
+  },
+  {
+    "name": "Trường Trung học Cơ sở Lý Phong",
+    "lat": 10.7579929,
+    "lon": 106.6712117
+  },
+  {
+    "name": "Trường Trung học phổ thông Hùng Vương",
+    "lat": 10.7562653,
+    "lon": 106.6638297
+  },
+  {
+    "name": "Trường mầm non Phong Lan",
+    "lat": 10.6446773,
+    "lon": 106.6492642
+  },
+  {
+    "name": "Tiểu học Quy Đức",
+    "lat": 10.6478335,
+    "lon": 106.6552873
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Đức Cảnh",
+    "lat": 10.752258,
+    "lon": 106.6541337
+  },
+  {
+    "name": "Trường Trung học Cơ sở Mạch Kiếm Hùng (Điểm học tạm)",
+    "lat": 10.7525522,
+    "lon": 106.6536192
+  },
+  {
+    "name": "Trường Tiểu học Lý Cảnh Hớn",
+    "lat": 10.7512742,
+    "lon": 106.6653617
+  },
+  {
+    "name": "Trường Tiểu học Nguyễn Viết Xuân",
+    "lat": 10.7533198,
+    "lon": 106.6594511
+  },
+  {
+    "name": "Trung tâm Giáo dục Nghề nghiệp - Giáo dục Thường xuyên Quận 5",
+    "lat": 10.7531506,
+    "lon": 106.6593003
+  },
+  {
+    "name": "Trung tâm Giáo dục Nghề nghiệp - Giáo dục Thường xuyên Quận 5 (Cơ sở 2)",
+    "lat": 10.7528746,
+    "lon": 106.6603876
+  },
+  {
+    "name": "Trường Trung học cơ sở Mạch Kiếm Hùng",
+    "lat": 10.753654,
+    "lon": 106.6610948
+  },
+  {
+    "name": "Hoà Phú Middle School",
+    "lat": 11.0703252,
+    "lon": 106.6962382
+  },
+  {
+    "name": "Trường Tiểu học Minh Đạo",
+    "lat": 10.7541879,
+    "lon": 106.6619185
+  },
+  {
+    "name": "Trường Tiểu học Chính Nghĩa",
+    "lat": 10.7539491,
+    "lon": 106.6623269
+  },
+  {
+    "name": "Trường Trung học cơ sở Trần Văn Ơn",
+    "lat": 10.7880646,
+    "lon": 106.6980212
+  },
+  {
+    "name": "Trường Tiểu học Phong Phú",
+    "lat": 10.8330091,
+    "lon": 106.7830194
+  },
+  {
+    "name": "Trường Tiểu học Huỳnh Mẫn Đạt",
+    "lat": 10.7525258,
+    "lon": 106.6769109
+  },
+  {
+    "name": "Trường Trung học cơ sở Kim Đồng",
+    "lat": 10.7544805,
+    "lon": 106.6751565
+  },
+  {
+    "name": "Trường Trung học Cơ sở Thắng Nhì",
+    "lat": 10.3708288,
+    "lon": 107.0759368
+  },
+  {
+    "name": "The British International School, AP2 Campus",
+    "lat": 10.8103237,
+    "lon": 106.7306794
+  },
+  {
+    "name": "Trường Tiểu Học Tân Túc 2",
+    "lat": 10.6924157,
+    "lon": 106.5797889
+  },
+  {
+    "name": "Trường Tiểu học, Trung học Cơ sở, Trung học Phổ thông Albert Einstein",
+    "lat": 10.7161662,
+    "lon": 106.6419571
+  },
+  {
+    "name": "Trường Trung học Phổ thông Trần Hữu Trang",
+    "lat": 10.7527883,
+    "lon": 106.66326
+  },
+  {
+    "name": "Trường Trung Học Cơ Sở Lương Thế Vinh",
+    "lat": 10.8795342,
+    "lon": 106.6776823
+  }
+]
